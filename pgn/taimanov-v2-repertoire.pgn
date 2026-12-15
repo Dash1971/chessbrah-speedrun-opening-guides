@@ -106,7 +106,7 @@
 [TeachingTimestamp "32:44"]
 [StudyId "hook"]
 
-{ G118 / Agussyaah vs manovtai. Chapter 29:48 https://www.youtube.com/watch?v=_qa3jahCbOk&t=1788s Discussion ~32:44 https://www.youtube.com/watch?v=_qa3jahCbOk&t=1964s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be3 a6 7. Be2 Nf6 8. f3 b5 9. Qd2 Bb7 10. g4 Ne5 11. h4 Rc8 12. Bf4 d6 13. h5 { The white pawns have reached h5 and g4. How can the h-pawn meet g5? https://youtu.be/_qa3jahCbOk?t=1964s } 13... h6 { Meet the next pawn push with a capture. } 14. g5 hxg5 15. Bxg5 Rxh5 { The knight on f6 backs up the rook on h5. } 16. Rxh5 Nxh5 17. O-O-O Nc4 { The queen on d2 is attacked. White gives up the e2-bishop for this knight. } *
+{ G118 / Agussyaah vs manovtai. Chapter 29:48 https://www.youtube.com/watch?v=_qa3jahCbOk&t=1788s Discussion ~32:44 https://www.youtube.com/watch?v=_qa3jahCbOk&t=1964s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be3 a6 7. Be2 Nf6 8. f3 b5 9. Qd2 Bb7 10. g4 Ne5 11. h4 Rc8 12. Bf4 d6 13. h5 { The white pawns have reached h5 and g4. How can the h-pawn meet g5? https://youtu.be/_qa3jahCbOk?t=1964s } 13... h6 { Meet the next pawn push with a capture. } 14. g5 hxg5 15. Bxg5 Rxh5 { The knight on f6 backs up the rook on h5. } 16. Rxh5 Nxh5 17. O-O-O Nc4 { The knight on c4 attacks the queen on d2. White can trade the e2-bishop for this knight. } 18. Bxc4 Qxc4 { The rook on c8 backs the queen on c4. The knight on c3 and pawn on c2 still shield White’s king on c1. } *
 
 [Event "The a-file after long castling"]
 [Site "Study excerpt"]
@@ -194,7 +194,7 @@
 [TeachingTimestamp "25:25"]
 [StudyId "battery"]
 
-{ G144 / pikourou vs manovtai. Chapter 24:56 https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1496s Discussion ~25:25 https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1525s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be3 a6 7. Bd3 b5 8. O-O Bb7 9. Nxc6 { White waited until move nine to take on c6. Which recapture places the queen in front of the bishop? https://youtu.be/RMuVyhAfUVE?t=1525s } 9... Qxc6 { The b-pawn has advanced. Both bishop and queen can take. The queen in front creates a direct threat to e4. } 10. Qg4 Nf6 11. Qg3 b4 { Ask the knight on c3 to stop defending e4. } 12. Ne2 Nxe4 13. Bxe4 Qxe4 { The queen is supported from b7. The white knight which started on g1 was traded on c6, leaving f3 clear. } 14. c3 Bd6 15. Qxg7 Be5 { The bishop attacks the queen on g7. White must keep the g-file clear to defend g2. } 16. Ng3 Qxg2# { The b7-bishop protects the queen all the way to g2. } *
+{ G144 / pikourou vs manovtai. Chapter 24:56 https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1496s Discussion ~25:25 https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1525s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be3 a6 7. Bd3 b5 8. O-O Bb7 9. Nxc6 { White waited until move nine to take on c6. Which recapture places the queen in front of the bishop? https://youtu.be/RMuVyhAfUVE?t=1525s } 9... Qxc6 { Both bishop and queen can take. The queen on c6 pressures e4, but the knight on c3 and bishop on d3 still defend the pawn. } 10. Qg4 Nf6 11. Qg3 b4 { Drive the c3-knight away from e4. Black can then capture with the f6-knight and meet Bxe4 with Qxe4. } 12. Ne2 Nxe4 13. Bxe4 Qxe4 { The queen is supported from b7. The white knight which started on g1 was traded on c6, leaving f3 clear. } 14. c3 Bd6 15. Qxg7 Be5 { The bishop attacks the queen on g7. White must keep the g-file clear to defend g2. } 16. Ng3 Qxg2# { The b7-bishop protects the queen all the way to g2. } *
 
 [Event "The knight arrived before the queen moved"]
 [Site "Study excerpt"]
@@ -260,7 +260,7 @@
 [TeachingTimestamp "18:19"]
 [StudyId "bind"]
 
-{ G040 / pogromca_792 vs manovtai. Chapter 17:13 https://www.youtube.com/watch?v=jX2RYCusphU&t=1033s Discussion ~18:19 https://www.youtube.com/watch?v=jX2RYCusphU&t=1099s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nf3 e6 3. c4 Nc6 4. Nc3 Nf6 5. d4 cxd4 6. Nxd4 Bc5 { The bishop attacks d4 and looks past it toward f2. } 7. Nxc6 { White has a pawn on c4 and Black has already developed the bishop to c5. Can you allow the queens to come off? https://youtu.be/jX2RYCusphU?t=1099s } 7... dxc6 { Clearing the d-file allows an immediate queen exchange. } 8. Qxd8+ Kxd8 9. Bg5 e5 { The pawn on e5 controls d4 and cannot be attacked by White’s light-squared bishop. } 10. Bxf6+ gxf6 11. Rd1+ Ke7 { The king leaves the d-file. Black can now use the open g-file. } *
+{ G040 / pogromca_792 vs manovtai. Chapter 17:13 https://www.youtube.com/watch?v=jX2RYCusphU&t=1033s Discussion ~18:19 https://www.youtube.com/watch?v=jX2RYCusphU&t=1099s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nf3 e6 3. c4 Nc6 4. Nc3 Nf6 5. d4 cxd4 6. Nxd4 Bc5 { The bishop attacks d4 and looks past it toward f2. } 7. Nxc6 { White has a pawn on c4 and Black has already developed the bishop to c5. Can you allow the queens to come off? https://youtu.be/jX2RYCusphU?t=1099s } 7... dxc6 { Clearing the d-file allows an immediate queen exchange. } 8. Qxd8+ Kxd8 9. Bg5 e5 { The pawn on e5 controls d4 and cannot be attacked by White’s light-squared bishop. } 10. Bxf6+ gxf6 11. Rd1+ Ke7 { The king leaves the d-file. A rook can use the half-open g-file to target g2. } *
 
 [Event "Do you have time to take on e3?"]
 [Site "Study excerpt"]
@@ -458,7 +458,7 @@
 [TeachingTimestamp "22:16"]
 [StudyId "queen"]
 
-{ G068 / RML4589 vs manovtai. Chapter 22:09 https://www.youtube.com/watch?v=Nk7PqmANDw8&t=1329s Discussion ~22:16 https://www.youtube.com/watch?v=Nk7PqmANDw8&t=1336s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nc3 e6 3. d4 cxd4 4. Qxd4 Nc6 { Develop while attacking the exposed queen. } 5. Qa4 a6 { A queen on a4 deserves a separate calculation before b5. } 6. Qc4 { White retreated from a4 to c4. Why is this a better moment for the pawn advance? https://youtu.be/Nk7PqmANDw8?t=1336s } 6... b5 { Now b5 comes with tempo and the queen no longer looks up the a-file. } 7. Qe2 Bb7 8. Nf3 Rc8 *
+{ G068 / RML4589 vs manovtai. Chapter 22:09 https://www.youtube.com/watch?v=Nk7PqmANDw8&t=1329s Discussion ~22:16 https://www.youtube.com/watch?v=Nk7PqmANDw8&t=1336s Recorded excerpt. Side lines and comments are editorial. } 1. e4 c5 2. Nc3 e6 3. d4 cxd4 4. Qxd4 Nc6 { Develop while attacking the exposed queen. } 5. Qa4 a6 { While the queen looks up the a-file, calculate the cost of moving the a6-pawn. For example, 6.Nf3 b5 7.Bxb5 axb5 8.Qxa8 wins the rook. } 6. Qc4 { White retreated from a4 to c4. Why is this a better moment for the pawn advance? https://youtu.be/Nk7PqmANDw8?t=1336s } 6... b5 { Now b5 comes with tempo and the queen no longer looks up the a-file. } 7. Qe2 Bb7 8. Nf3 Rc8 *
 
 [Event "Make room for the knight before e5"]
 [Site "Study excerpt"]

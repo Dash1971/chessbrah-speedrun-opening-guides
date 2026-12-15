@@ -126,7 +126,7 @@
     "title": "When g4 is already on the board",
     "game": "G118",
     "ply": 25,
-    "through": 34,
+    "through": 36,
     "teaching": 1964,
     "question": "The white pawns have reached h5 and g4. How can the h-pawn meet g5?",
     "fen": "2r1kb1r/1bq2ppp/p2ppn2/1p2n2P/3NPBP1/2N2P2/PPPQB3/R3K2R b KQk - 0 13",
@@ -138,7 +138,8 @@
     "comments": {
       "26": "Meet the next pawn push with a capture.",
       "30": "The knight on f6 backs up the rook on h5.",
-      "34": "The queen on d2 is attacked. White gives up the e2-bishop for this knight."
+      "34": "The knight on c4 attacks the queen on d2. White can trade the e2-bishop for this knight.",
+      "36": "The rook on c8 backs the queen on c4. The knight on c3 and pawn on c2 still shield White’s king on c1."
     },
     "analysis": []
   },
@@ -237,8 +238,8 @@
       "Yg2"
     ],
     "comments": {
-      "18": "The b-pawn has advanced. Both bishop and queen can take. The queen in front creates a direct threat to e4.",
-      "22": "Ask the knight on c3 to stop defending e4.",
+      "18": "Both bishop and queen can take. The queen on c6 pressures e4, but the knight on c3 and bishop on d3 still defend the pawn.",
+      "22": "Drive the c3-knight away from e4. Black can then capture with the f6-knight and meet Bxe4 with Qxe4.",
       "26": "The queen is supported from b7. The white knight which started on g1 was traded on c6, leaving f3 clear.",
       "30": "The bishop attacks the queen on g7. White must keep the g-file clear to defend g2.",
       "32": "The b7-bishop protects the queen all the way to g2."
@@ -305,7 +306,7 @@
       "12": "The bishop attacks d4 and looks past it toward f2.",
       "14": "Clearing the d-file allows an immediate queen exchange.",
       "18": "The pawn on e5 controls d4 and cannot be attacked by White’s light-squared bishop.",
-      "22": "The king leaves the d-file. Black can now use the open g-file."
+      "22": "The king leaves the d-file. A rook can use the half-open g-file to target g2."
     },
     "analysis": []
   },
@@ -523,7 +524,7 @@
     ],
     "comments": {
       "8": "Develop while attacking the exposed queen.",
-      "10": "A queen on a4 deserves a separate calculation before b5.",
+      "10": "While the queen looks up the a-file, calculate the cost of moving the a6-pawn. For example, 6.Nf3 b5 7.Bxb5 axb5 8.Qxa8 wins the rook.",
       "12": "Now b5 comes with tempo and the queen no longer looks up the a-file."
     },
     "analysis": []

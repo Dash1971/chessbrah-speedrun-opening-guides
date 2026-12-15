@@ -23,11 +23,17 @@ For the comparison, positions were matched by piece placement, side to move, cas
 | [G115](taimanov-v2.md#g115) | `8...Nxe4` does not force a pawn win. The search found `9.d5 Qa5+` near level. Only after `9.Qxe4` does the fork on d5 hit both queen and bishop. |
 | [G112](taimanov-v2.md#g112) | `7...d6` is a useful retreat-square example. The engine preferred the immediate check `7...Qh4+ 8.g3`, taking advantage of White’s early f-pawn move. |
 
+## Additional checks on the annotations
+
+- In [G084](taimanov-v2.md#g084), `12...Ne5` attacks the queen on d3 and knight on f3. In the alternative `13.Nxe5 dxe5`, the **pawn** then attacks the bishop on f4. In the game White played `13.Nd4` and lost the queen.
+- In [G107](taimanov-v2.md#g107), the queen on c6 blocks the b7-bishop. After `12...Nxe4`, the hypothetical `13.Bxe4 Qxe4` threatens mate on g2. White actually played `13.Nd4`.
+- In [G068](taimanov-v2.md#g068), the a-file matters while the queen is still on a4. The alternative `6.Nf3 b5 7.Bxb5 axb5 8.Qxa8` illustrates the risk. In the game the queen went to c4 first.
+
 ## Scope and reproduction
 
 Stockfish 18 ran with one thread per search, 96 MiB hash cleared before each search, full game history, single PV and no external tablebases. An initial 40,000-node screen covered 2,212 positions after plies 6 through 28 where a next move existed. The [retained review](taimanov-v2-engine.json) covers 87 searches at a 1,200,000-node limit, including both sides of every diagram decision and selected tactical continuations. Positive centipawns favour White. A score beginning with # denotes mate. Scores before and after a move are independent searches, so small differences can reflect search variation. This is a focused review of the opening material. It does not assess every move of every game.
 
-From the repository root run the following commands. The check works offline. It replays the PGNs, ties search positions to the game scores and compares the generated files byte for byte. Omit `--check` to rebuild the annotated PGNs and SVGs from the archived scores and manifests.
+From the repository root run the following commands. The check works offline. It checks timestamps against chapter bounds, replays the PGNs and the three examples above, verifies the stored engine lines against their source positions and compares the generated files byte for byte. Omit `--check` to rebuild the annotated PGNs and SVGs from the archived scores and manifests.
 
 ```sh
 python3 -m pip install -r scripts/requirements.txt

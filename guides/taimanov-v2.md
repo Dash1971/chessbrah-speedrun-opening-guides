@@ -38,7 +38,7 @@ Each video link goes to a discussion or demonstration, sometimes in the review. 
 
 **Played** · `7...b5 8.a3 Bb7 9.Be3 Rc8 10.Qd2 Nf6`
 
-The pawn buys space and opens b7. White spends a tempo preventing ...b4, so Black has time to put the a8-rook behind the queen. The knight on c6 still blocks both the c-file and the bishop. A later exchange or ...Ne5 can clear both lines at once.
+The pawn buys space and opens b7. White spends a tempo discouraging ...b4, so Black has time to put the a8-rook behind the queen. The knight on c6 still blocks both the c-file and the bishop. A later exchange or ...Ne5 can clear both lines at once.
 
 [G086 · Nooryak](../sources/taimanov-v2.md#g086) · [Part 10 at 15:23](https://www.youtube.com/watch?v=R2ZNByopD7I&t=923s) · [Full game](https://www.chess.com/game/live/5b05298a-a195-11f1-8acf-f45fe701000f)
 
@@ -70,7 +70,7 @@ Move the c6-knight with tempo. After the exchange, the knight that can take on b
 
 **Played** · `8...Bb4 9.Nxc6 bxc6 10.Qd4 c5 11.Qd3 Bb7`
 
-Start one move earlier. After 6.Be3 a6 7.Be2, Aman chose 7...Nf6 in all four games that reached this position. Against 8.O-O the bishop can now lean on c3. This is pressure, not a pin to the castled king. Here the new c6-pawn attacked the queen on its way to c5 and let the bishop out behind it.
+Start one move earlier. After 6.Be3 a6 7.Be2, Aman chose 7...Nf6 in all four games that reached this position. Against 8.O-O the bishop can now lean on c3. With the king on g1, the c3-knight is free to move. Here the new c6-pawn attacked the queen on its way to c5 and let the bishop out behind it.
 
 [G117 · Adhru](../sources/taimanov-v2.md#g117) · [Part 15 at 21:47](https://www.youtube.com/watch?v=_qa3jahCbOk&t=1307s) · [Full game](https://www.chess.com/game/live/e4b5e614-ba97-11f1-9a2c-ece1e601000f)
 
@@ -170,7 +170,7 @@ The difference from the previous game is 9.Qe2 instead of 9.exd5. With e5 suppor
 
 **Played** · `9...Qxc6 10.Qg4 Nf6 11.Qg3 b4 12.Ne2 Nxe4`
 
-Compare the bishop on b7 with the undeveloped one in game G141. Here ...b4 drives away a defender of e4. After 13.Bxe4 Qxe4 the queen looks straight at g2 and the bishop protects her down the diagonal. Watch the finish before assuming a queen on g7 is winning for White.
+Compare the bishop on b7 with the undeveloped one in game G141. At first the knight on c3 and bishop on d3 both guard e4. Black develops the f6-knight and uses ...b4 to drive away one defender. After 13.Bxe4 Qxe4 the queen looks straight at g2 and the bishop protects her down the diagonal. Watch the finish before assuming a queen on g7 is winning for White.
 
 [G144 · pikourou](../sources/taimanov-v2.md#g144) · [Part 19 at 25:25](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1525s) · [Full game](https://www.chess.com/game/live/23359d0e-c367-11f1-9651-fbb1b701000f)
 
@@ -372,7 +372,7 @@ The extra tempo lets White reinforce e5 with f4 in this line. Black is still in 
 
 **Played** · `6...b5 7.Qe2 Bb7 8.Nf3 Rc8`
 
-On a4 the queen looked down the a4–b5–c6 diagonal. After a careless ...b5 and Bxb5, moving the a6-pawn to recapture could expose the a8-rook. Now the queen has left the a-file. Black gains a tempo on c4, develops the bishop and places the rook opposite the c-file.
+On a4 the queen could punish a premature pawn push. Try the alternative `6.Nf3 b5? 7.Bxb5 axb5 8.Qxa8`. The a-pawn has moved out of the way and the rook falls. In the game, `6.Qc4` took the queen off the a-file. Black gained a tempo with ...b5, developed the bishop and put the rook on the c-file.
 
 [G068 · RML4589](../sources/taimanov-v2.md#g068) · [Part 7 at 22:16](https://www.youtube.com/watch?v=Nk7PqmANDw8&t=1336s) · [Full game](https://www.chess.com/game/live/f92de715-9c14-11f1-9e5c-2e6ccd01000f)
 

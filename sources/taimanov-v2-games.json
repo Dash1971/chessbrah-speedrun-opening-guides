@@ -26,7 +26,7 @@
     "topic": "An in-between capture on d4",
     "comments": {
       "16": "White has taken the b-pawn, but the bishop on b5 can wait. Trading the d4-knight first removes one attacker of c6 and draws the e3-bishop onto d4.",
-      "20": "From a5 the queen checks along a5–e1 and attacks the knight on b5. White has to spend another move retreating the knight."
+      "20": "The queen checks along a5–e1 and attacks the knight on b5. White answers both threats by returning the knight to c3."
     }
   },
   {
@@ -134,7 +134,7 @@
     },
     "topic": "Two bishops under attack",
     "comments": {
-      "12": "White left one bishop on c4 to bring the other to g5. Black attacks both at once, at the cost of weakening the king’s diagonal to h4 and taking f6 away from the g8-knight.",
+      "12": "The b5-pawn attacks the bishop on c4 and the f6-pawn attacks its partner on g5. Moving the f-pawn also opens the e8–h5 diagonal toward Black’s king and takes f6 away from the g8-knight.",
       "18": "The vacant c7 and b6 squares let the queen come out with check. The knight on b5 is also in her sights."
     }
   },
@@ -263,7 +263,7 @@
     "topic": "Block a bishop and prepare for e5",
     "comments": {
       "18": "The bishop on f4 attacks the queen along f4–e5–d6–c7. Interposing the pawn also gives Black a way to meet the coming e5 push.",
-      "26": "The f6-knight attacks the queen on e3 and the bishop on f4. The knight on e5 stays protected by the bishop on d6."
+      "26": "The knight from f6 now forks the queen on e3 and the bishop on f4 from d5. The bishop on d6 protects the other knight on e5."
     }
   },
   {
@@ -535,7 +535,7 @@
     "comments": {
       "12": "White has spent a move on d3 and another on c3. Black challenges e4 while the queen and c6-knight both cover e5.",
       "14": "Use the other knight to take the pawn attacking f6. The queen behind it is ready to recapture on e5.",
-      "26": "The bishop exchange leaves an isolated e-pawn. It becomes a target for the queen once the knights come off."
+      "26": "After White recaptures with the f-pawn, the pawn on e3 will be isolated. Watch how the queen reaches it after the knights come off."
     }
   },
   {
@@ -609,7 +609,7 @@
     "comments": {
       "14": "White’s a-pawn attacks b5. Advancing to b4 saves the pawn with tempo against the c3-knight.",
       "26": "Look at both diagonals. The bishop on e5 points to h2 with the queen behind it, while its partner on b7 attacks e4.",
-      "38": "Castling long brings a rook to d8 and leaves the h8-rook free to use the g-file, which the earlier pawn recapture opened."
+      "38": "Castling long brings a rook to d8 and leaves the h8-rook free to use the half-open g-file. White still has a pawn on g2."
     }
   },
   {
@@ -1194,7 +1194,7 @@
     "comments": {
       "20": "The exchanges on d4 have removed the pawns from the c-file. Black puts a rook opposite White’s two bishops while the white king is still on e1.",
       "22": "Attack the bishop blocking the c-file. Its retreat to d3 lets the rook take the other bishop on c1 with check.",
-      "30": "The rook from a8 has taken on c1 and h1. Now it attacks the king on e2 with the queen on e5 behind it."
+      "30": "The rook that captured on c1 and h1 now checks along the e-file. When the king steps aside, the rook can take White’s queen on e5."
     }
   },
   {
@@ -1384,7 +1384,7 @@
     },
     "topic": "A bishop trade before castling",
     "comments": {
-      "12": "The d-pawn occupied d4, but it left e4 unprotected. Black’s bishop reaches it from b7 because the b8-knight has stayed home.",
+      "12": "White built a center with c3 and d4 but left e4 undefended. The bishop can take from b7 because Black has kept the b8-knight off c6.",
       "16": "The b5-pawn supports this attack on the bishop. White retreats to c2, where Black can exchange the active bishop before it gets chased.",
       "24": "Once the queen lands on e4, the d-pawn can defend the rook on a8 by blocking the diagonal with tempo."
     }
@@ -1495,7 +1495,7 @@
     "topic": "Two diagonals to the castled king",
     "comments": {
       "12": "Even with the queen on c7, Black recaptures with the b-pawn. That makes it possible to build the d5 and e6 pawn pair after the coming exchange.",
-      "32": "The bishop pins the queen on d4 to the king. White’s f-pawn left f2 on the previous move, clearing the diagonal.",
+      "32": "The bishop pins the queen on d4 to the king. White’s earlier 15.f4 cleared f2 on the d4–g1 diagonal.",
       "42": "The queen on b7 looks at g2 now that the d-pawn has advanced. Only the knight on e2 blocks the rook’s route to g2, and it is about to move."
     }
   },
@@ -1758,8 +1758,8 @@
     "topic": "Block the attack, then fork",
     "comments": {
       "22": "The bishop attacks the queen on c7. Black blocks with the d-pawn, giving the knight a protected square on e5.",
-      "24": "The c6-knight forks the queen and bishop. The rook on c8 is also one step closer to seeing the castled king on c1.",
-      "28": "After taking the queen, Black plays a second fork. The e-pawn attacks both the knight on d4 and the bishop on f4."
+      "24": "From e5 the knight attacks the queen on d3 and the knight on f3. White could exchange with 13.Nxe5 dxe5, when the pawn attacks the bishop on f4.",
+      "28": "Now the e-pawn forks the knight on d4 and the bishop on f4. White has already lost the queen on d3."
     }
   },
   {
@@ -1837,7 +1837,7 @@
     },
     "topic": "Give the c6-knight a route to e5",
     "comments": {
-      "18": "The bishop has vacated c8. Put the rook there while the queen and knight still cover the entry squares on the c-file.",
+      "18": "The bishop has vacated c8. The rook lines up behind the queen and knight. Moving the c6-knight will also uncover the bishop on b7.",
       "24": "The knight steps out of the rook's way and attacks f3. From e5 it also blocks the f4-c7 diagonal.",
       "30": "The doubled e-pawns have a benefit. The pawn now on e5 hits the knight on d4 and the d-file is clear for a rook."
     }
@@ -2381,7 +2381,7 @@
     "topic": "Stack up on e4",
     "comments": {
       "14": "The queen goes in front of the future b7-bishop. Both will be looking at e4 and, beyond it, the square White has just prepared for the bishop on g2.",
-      "24": "White's knight has gone from c3 to e2. With one defender gone, Black takes e4 and can answer a bishop capture with the b7-bishop."
+      "24": "The knight on e2 has stopped guarding e4. The alternative 13.Bxe4 Qxe4 threatens mate on g2. The b7-bishop supports the queen along the diagonal."
     }
   },
   {
@@ -2497,7 +2497,7 @@
     },
     "topic": "The pawn that was stopping mate",
     "comments": {
-      "14": "The queen has a direct line to g2 through e4. Black still needs a piece behind the queen to make an invasion stick.",
+      "14": "The queen targets e4. If that pawn advances, the diagonal to g2 opens. Black still needs a piece behind the queen to support an invasion.",
       "18": "The bishop supplies that protection. Every time the e4-pawn moves, recalculate the whole diagonal.",
       "24": "White chased the knight and opened the mating line. The bishop on b7 now protects the queen on g2."
     }
@@ -2672,7 +2672,7 @@
     "topic": "The rook on f2 becomes a target",
     "comments": {
       "12": "The e5-pawn denies f6 to the knight. From h6 it can still reach g4 with support from the h-pawn.",
-      "18": "White's rook comes to f2, an awkward spot if Black can open the a7-g1 diagonal.",
+      "18": "After White recaptures on f2 with the rook, look for a way to open the a7–g1 diagonal and pin it to the king.",
       "32": "The c-pawn has cleared c5 for the bishop. The queen supports it from b6, and the rook is pinned against its king."
     }
   },
@@ -2712,7 +2712,7 @@
     "topic": "Use the new c-pawn to gain time",
     "comments": {
       "18": "There is a queen on c7, but the b-pawn takes. It can advance again to chase a queen on d4 and has already freed b7.",
-      "28": "The pawn move to f4 opened the diagonal to g1. Black steps out of the attack with check and adds pressure to e4.",
+      "28": "White cleared f2 with 12.f3 and vacated e3 with 13.Bg5. Now 14.f4 attacks the queen, but she escapes with check on the d4–g1 diagonal.",
       "30": "White's pawn on f4 has stopped guarding e4. Black's knight, queen and b7-bishop now bear down on that pawn against the c3-knight and the queen on d3."
     }
   },
@@ -3054,7 +3054,7 @@
     "comments": {
       "8": "The second knight offers a clean recapture on c6. Watch what it does when White keeps the bishop instead.",
       "16": "The bishop has been pushed to b3 and White just occupied c3. The c-pawn gains one more tempo against the bishop and can capture a two-square d-pawn advance en passant.",
-      "48": "Moving the f-pawn has opened the c7-g3 diagonal. The white queen was lined up with Black's queen behind it."
+      "48": "The pawn on f4 was the last piece between the queens on c7 and g3. Pushing it to f5 left White’s queen exposed."
     }
   },
   {
@@ -3389,7 +3389,7 @@
     },
     "topic": "Turn the c3-pawn into an overloaded defender",
     "comments": {
-      "12": "White's b-pawn recaptures on c3. It will have to support d4 and screen the c-file against Black's queen.",
+      "12": "After 7.bxc3 the pawn on c3 will have two jobs. It must support d4 and screen the c-file against Black’s queen once she reaches c7.",
       "32": "The knight takes the pawn and attacks the bishop behind it on c2. If the c-pawn takes the knight, the queen on c7 gets a clear path to that same bishop.",
       "36": "White has been checking on the kingside, but the c-file tactic still works. Now count the checks against the king on e1 before counting material."
     }

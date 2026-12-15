@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import io
 import json
+import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -44,14 +45,22 @@ def publish(path, data, check):
         path.write_text(data, encoding="utf-8")
 
 
+def verify_tree(original, copy):
+    """Check all branches, including their order, comments and clock tags."""
+    assert original.move == copy.move and original.comment == copy.comment
+    assert original.starting_comment == copy.starting_comment and original.nags == copy.nags
+    assert len(original.variations) == len(copy.variations)
+    for left, right in zip(original.variations, copy.variations):
+        verify_tree(left, right)
+
+
 def export(games, name, check):
     data = "\n\n".join(g.accept(chess.pgn.StringExporter(columns=None)) for g in games) + "\n"
     restored = list(read_games(data))
     assert len(restored) == len(games)
     for original, copy in zip(games, restored):
-        assert original.headers == copy.headers and original.comment == copy.comment
-        assert list(original.mainline_moves()) == list(copy.mainline_moves())
-        assert [n.comment for n in original.mainline()] == [n.comment for n in copy.mainline()]
+        assert original.headers == copy.headers
+        verify_tree(original, copy)
     publish(ROOT / "pgn" / f"taimanov-v2-{name}.pgn", data, check)
 
 
@@ -77,7 +86,11 @@ def annotate(game, row):
         assert 1 <= int(ply) <= len(nodes)
         node = nodes[int(ply) - 1]
         node.comment += " " + text
+    times = list(row["points"].values())
+    assert len(times) == len(set(times))
     for ply, t in row["points"].items():
+        if not start <= t < row["end"]:
+            raise ValueError(f"{row['id']} ply {ply}: board timestamp {t} outside chapter")
         assert 1 <= int(ply) <= len(nodes) and t % 10 == 0
         node = nodes[int(ply) - 1]
         node.comment += f" Board ~{stamp(t)} https://youtu.be/{row['video']}?t={t}s"
@@ -128,6 +141,25 @@ def excerpt(source, row, item, index, check):
     return game
 
 
+def verify_examples(sources, studies):
+    """Replay tactical continuations printed inside otherwise free-text notes."""
+    for game, ply, line in [
+        (sources["G084"][0], 24, "13.Nxe5 dxe5"),
+        (sources["G107"][0], 24, "13.Bxe4 Qxe4"),
+        (studies["queen"], 10, "6.Nf3 b5 7.Bxb5 axb5 8.Qxa8"),
+    ]:
+        node = list(game.mainline())[ply - 1]
+        assert line in node.comment
+        board = node.board()
+        for san in re.sub(r"\d+\.+", "", line).split():
+            board.push_san(san)
+
+    fork = list(sources["G084"][0].mainline())[23].board()
+    assert {chess.D3, chess.F3} <= set(fork.attacks(chess.E5))
+    assert fork.piece_at(chess.D3) == chess.Piece.from_symbol("Q")
+    assert fork.piece_at(chess.F3) == chess.Piece.from_symbol("N")
+
+
 def verify_searches(sources, items):
     results = json.loads((SOURCE / "taimanov-v2-engine.json").read_text())
     checked = set()
@@ -140,6 +172,9 @@ def verify_searches(sources, items):
         for move in moves[:ply]:
             board.push(move)
         assert board.fen() == row["fen"] and board.san(moves[ply]) == row["played"]
+        for san in re.sub(r"\d+\.+", "", row["pv"]).split():
+            board.push_san(san)
+        assert (key, ply) not in checked
         checked.add((key, ply))
     for item in items:
         assert all((item["game"], item["ply"] + offset) in checked for offset in (0, 1))
@@ -149,6 +184,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     check = parser.parse_args().check
+    if not __debug__:
+        parser.error("Run without Python optimization so validation assertions are active.")
     assert hashlib.sha256(RAW.read_bytes()).hexdigest() == DIGEST
     games = list(read_games(RAW.read_text()))
     rows = json.loads((SOURCE / "taimanov-v2-games.json").read_text())
@@ -167,6 +204,7 @@ def main():
     assert len(items) == len({item["id"] for item in items}) == 23
     verify_searches(sources, items)
     studies = [excerpt(*sources[item["game"]], item, i, check) for i, item in enumerate(items, 1)]
+    verify_examples(sources, {g.headers["StudyId"]: g for g in studies})
     export(studies, "repertoire", check)
     print(f"{len(games)} games, {len(studies)} study chapters and diagrams verified.")
 
