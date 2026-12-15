@@ -6,6 +6,7 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 
 ## Guides
 
+- [Aman’s Taimanov V2 — cheat sheet and 23 positions](guides/taimanov-v2.md) · [Print PDF](guides/taimanov-v2-cheat-sheet.pdf) · [What changed from V1](guides/taimanov-v2-comparison.md)
 - [The London System, as Aman Hambleton Plays It](guides/london-system.md)
 - [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
 - [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
@@ -22,6 +23,9 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 
 ## Study material
 
+- [Taimanov V2 — all 101 games from the first 19 public episodes, with YouTube timestamps and move notes](pgn/taimanov-v2-games.pgn)
+- [Taimanov V2 — 23 annotated study chapters](pgn/taimanov-v2-repertoire.pgn)
+- [Taimanov V2 — game and video index](sources/taimanov-v2.md) · [Original Chess.com scores](sources/taimanov-v2-original-games.pgn) · [Stockfish checks](sources/taimanov-v2-validation.md)
 - [Aman’s London — all 130 recovered five-minute games](pgn/london-system-games.pgn)
 - [Aman’s London — 22 annotated study chapters](pgn/london-system-repertoire.pgn)
 - [Aman’s London — unchanged Chess.com source export](sources/london-system-original-games.pgn)
@@ -58,6 +62,7 @@ To regenerate them:
 
 ```sh
 python3 -m pip install -r scripts/requirements.txt
+python3 scripts/build_taimanov_v2.py
 python3 scripts/enrich_london_video_links.py
 python3 scripts/render_london_system_diagrams.py
 python3 scripts/check_london_system.py
