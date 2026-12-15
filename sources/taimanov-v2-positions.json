@@ -1,0 +1,591 @@
+[
+  {
+    "id": "short",
+    "title": "The quiet route after Be2",
+    "game": "G086",
+    "ply": 13,
+    "through": 20,
+    "teaching": 923,
+    "question": "White has castled short. How will you activate the c8-bishop and a8-rook?",
+    "fen": "r1b1kbnr/1pqp1ppp/p1n1p3/8/3NP3/2N5/PPP1BPPP/R1BQ1RK1 b kq - 1 7",
+    "arrows": [
+      "Gb7b5",
+      "Bc8b7",
+      "Yc8"
+    ],
+    "comments": {
+      "14": "This is the run's familiar blitz choice. The quieter alternative is to develop the g8-knight first.",
+      "18": "The rook looks through its own queen and knight. Check what changes when the knight moves.",
+      "20": "The knight attacks e4. Check how well c3 is defended before trading there."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Nf6",
+          "Be3",
+          "Be7",
+          "f4",
+          "d6"
+        ],
+        "note": "Black develops first and keeps the b-pawn at home until White shows more."
+      }
+    ]
+  },
+  {
+    "id": "sacrifice",
+    "title": "An exchange before taking the bishop",
+    "game": "G025",
+    "ply": 15,
+    "through": 22,
+    "teaching": 272,
+    "question": "The bishop just took on b5. Can you make White recapture on d4 before you take it?",
+    "fen": "r1b1kbnr/2qp1ppp/p1n1p3/1B6/3NP3/2N1B3/PPP2PPP/R2QK2R b KQkq - 0 8",
+    "arrows": [
+      "Gc6d4",
+      "Ba6b5",
+      "Ya5"
+    ],
+    "comments": {
+      "16": "Remove the knight which could otherwise join the raid on b5.",
+      "20": "Check and attack the b5-knight. White solves both problems by returning to c3."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Nxd4",
+          "Qxd4",
+          "axb5",
+          "O-O"
+        ],
+        "note": "The queen can recapture too. White gets the king off the checking diagonal instead of taking a second pawn."
+      }
+    ]
+  },
+  {
+    "id": "bishop",
+    "title": "Be3 before Be2 changes the order",
+    "game": "G117",
+    "ply": 15,
+    "through": 22,
+    "teaching": 1307,
+    "question": "White played Be3 and Be2, then castled. Which defender of e4 can Black attack?",
+    "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b kq - 3 8",
+    "arrows": [
+      "Gf8b4",
+      "Rc3",
+      "Ye4"
+    ],
+    "comments": {
+      "14": "The knight eyes e4. Watch where White puts the king.",
+      "16": "The dark-squared bishop challenges the knight guarding e4.",
+      "20": "Now the former b-pawn gains time against the queen."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Be7",
+          "f4",
+          "d6"
+        ],
+        "note": "A conventional alternative. Black prepares to castle and puts a pawn in the way of e5."
+      }
+    ]
+  },
+  {
+    "id": "brake",
+    "title": "Stop the pawn before it moves",
+    "game": "G103",
+    "ply": 21,
+    "through": 30,
+    "teaching": 798,
+    "question": "White has a rook on g1 but the pawn is still on g2. Which square can Black contest?",
+    "fen": "r3k2r/1bqpbppp/p1n1pn2/1p6/3NP3/2N1BP2/PPPQB1PP/2KR2R1 b kq - 3 11",
+    "arrows": [
+      "Gh7h5",
+      "Bh5g4",
+      "Yg4"
+    ],
+    "comments": {
+      "22": "White can still play g4. The point is to change what happens if the pawn advances.",
+      "26": "A pawn on h4 can take a two-square g-pawn advance en passant.",
+      "28": "The pawn has landed on g3 and White's g-pawn has disappeared."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "b4",
+          "Na4",
+          "O-O"
+        ],
+        "note": "A faster counterattack. The knight leaves c3 before White gets the pawn storm moving."
+      }
+    ]
+  },
+  {
+    "id": "hook",
+    "title": "When g4 is already on the board",
+    "game": "G118",
+    "ply": 25,
+    "through": 34,
+    "teaching": 1964,
+    "question": "The white pawns have reached h5 and g4. How can the h-pawn meet g5?",
+    "fen": "2r1kb1r/1bq2ppp/p2ppn2/1p2n2P/3NPBP1/2N2P2/PPPQB3/R3K2R b KQk - 0 13",
+    "arrows": [
+      "Gh7h6",
+      "Bh6g5",
+      "Yc4"
+    ],
+    "comments": {
+      "26": "Meet the next pawn push with a capture.",
+      "30": "The knight on f6 backs up the rook on h5.",
+      "34": "The queen on d2 is attacked. White gives up the e2-bishop for this knight."
+    },
+    "analysis": []
+  },
+  {
+    "id": "race",
+    "title": "The a-file after long castling",
+    "game": "G146",
+    "ply": 17,
+    "through": 36,
+    "teaching": 2163,
+    "question": "White just played f3. What will you do about g4, and what happens if the bishop takes on b5?",
+    "fen": "r1b1kb1r/2qp1ppp/p1n1pn2/1p6/3NP3/2N1BP2/PPPQ2PP/2KR1B1R b kq - 0 9",
+    "arrows": [
+      "Gh7h5",
+      "Yg4",
+      "Rb5"
+    ],
+    "comments": {
+      "18": "A practical brake. White can also develop with Bf4 instead of sacrificing.",
+      "22": "The queen still covers d6 from b8.",
+      "28": "The rook is already threatening to invade on a1.",
+      "32": "Insert the check before collecting the queen.",
+      "34": "The bishop from b4 recovers the queen."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Be7",
+          "g4"
+        ],
+        "note": "Developing instead permits the immediate pawn advance. Black has to be ready to meet it."
+      }
+    ]
+  },
+  {
+    "id": "center",
+    "title": "The queen can take, but should it?",
+    "game": "G141",
+    "ply": 11,
+    "through": 18,
+    "teaching": 635,
+    "question": "The queen is on c7 and the bishop is still on c8. What would a pawn on c6 do for you?",
+    "fen": "r1b1kbnr/ppqp1ppp/2N1p3/8/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq - 0 6",
+    "arrows": [
+      "Gb7c6",
+      "Bd7d5",
+      "Yd5"
+    ],
+    "comments": {
+      "12": "Keep the queen on c7. The former b-pawn can recapture on d5.",
+      "14": "Challenge e4 while White is still developing.",
+      "18": "The pawn on d5 is supported by e6. The b-file is clear for Black's rook."
+    },
+    "analysis": []
+  },
+  {
+    "id": "advance",
+    "title": "The same center with e5 locked in",
+    "game": "G143",
+    "ply": 21,
+    "through": 28,
+    "teaching": 1097,
+    "question": "White kept the e-pawn and advanced it. Do you want to chase the bishop or play on the b-file?",
+    "fen": "r1b1k2r/p1qnbppp/2p1p3/3pP3/5B2/2NB4/PPP1QPPP/R4RK1 b kq - 2 11",
+    "arrows": [
+      "Gg7g5",
+      "Yb8",
+      "Rf4"
+    ],
+    "comments": {
+      "20": "The earlier d-pawn advance vacated this retreat square.",
+      "22": "A commitment. The bishop must decide where to go, but the pawns will not be coming back.",
+      "28": "The rook can swing across the fourth rank. Check its escape before copying the lift."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Rb8"
+        ],
+        "note": "Use the b-file immediately and keep the kingside intact."
+      }
+    ]
+  },
+  {
+    "id": "battery",
+    "title": "The bishop is already on b7",
+    "game": "G144",
+    "ply": 17,
+    "through": 32,
+    "teaching": 1525,
+    "question": "White waited until move nine to take on c6. Which recapture places the queen in front of the bishop?",
+    "fen": "r3kbnr/1bqp1ppp/p1N1p3/1p6/4P3/2NBB3/PPP2PPP/R2Q1RK1 b kq - 0 9",
+    "arrows": [
+      "Gc7c6",
+      "Bb7e4",
+      "Yg2"
+    ],
+    "comments": {
+      "18": "The b-pawn has advanced. Both bishop and queen can take. The queen in front creates a direct threat to e4.",
+      "22": "Ask the knight on c3 to stop defending e4.",
+      "26": "The queen is supported from b7. The white knight which started on g1 was traded on c6, leaving f3 clear.",
+      "30": "The bishop attacks the queen on g7. White must keep the g-file clear to defend g2.",
+      "32": "The b7-bishop protects the queen all the way to g2."
+    },
+    "analysis": []
+  },
+  {
+    "id": "early-knight",
+    "title": "The knight arrived before the queen moved",
+    "game": "G130",
+    "ply": 15,
+    "through": 24,
+    "teaching": 1352,
+    "question": "White played Nb5 on move five and now has pawns on c4 and e4. How do you find a diagonal for your bishop?",
+    "fen": "r1bqkb1r/1p3ppp/p1nppn2/8/2P1P3/N1N5/PP3PPP/R1BQKB1R b KQkq - 1 8",
+    "arrows": [
+      "Gb7b6",
+      "Bc8b7",
+      "Yd6"
+    ],
+    "comments": {
+      "10": "The queen was never attacked. The pawn occupies d6 before the knight can land there.",
+      "16": "The pawn guards c5 and releases the bishop.",
+      "24": "The queen reaches c7 only after Black has castled and White's knight has left a3."
+    },
+    "analysis": []
+  },
+  {
+    "id": "late-knight",
+    "title": "The knight arrived with tempo",
+    "game": "G109",
+    "ply": 11,
+    "through": 22,
+    "teaching": 1080,
+    "question": "Now the queen is on c7. Where can she retreat and still guard d6?",
+    "fen": "r1b1kbnr/ppqp1ppp/2n1p3/1N6/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq - 4 6",
+    "arrows": [
+      "Gc7b8",
+      "Bb8d6",
+      "Yb5"
+    ],
+    "comments": {
+      "12": "The queen still sees d6 through c7.",
+      "16": "Recount the tempi. White moved the same knight twice too.",
+      "22": "The bishop develops with an attack on the queen."
+    },
+    "analysis": []
+  },
+  {
+    "id": "bind",
+    "title": "A d-pawn recapture in the Bind",
+    "game": "G040",
+    "ply": 13,
+    "through": 22,
+    "teaching": 1099,
+    "question": "White has a pawn on c4 and Black has already developed the bishop to c5. Can you allow the queens to come off?",
+    "fen": "r1bqk2r/pp1p1ppp/2N1pn2/2b5/2P1P3/2N5/PP3PPP/R1BQKB1R b KQkq - 0 7",
+    "arrows": [
+      "Gd7c6",
+      "Bd1d8",
+      "Yf2"
+    ],
+    "comments": {
+      "12": "The bishop attacks d4 and looks past it toward f2.",
+      "14": "Clearing the d-file allows an immediate queen exchange.",
+      "18": "The pawn on e5 controls d4 and cannot be attacked by White’s light-squared bishop.",
+      "22": "The king leaves the d-file. Black can now use the open g-file."
+    },
+    "analysis": []
+  },
+  {
+    "id": "experiment",
+    "title": "Do you have time to take on e3?",
+    "game": "G098",
+    "ply": 13,
+    "through": 22,
+    "teaching": 1063,
+    "question": "Your knight on c6 has gone. Can you force the issue somewhere else first?",
+    "fen": "r1b1k1nr/pp1p1ppp/1qN1p3/2b5/2P1P3/4B3/PP3PPP/RN1QKB1R b KQkq - 0 7",
+    "arrows": [
+      "Gc5e3",
+      "Bb6e3",
+      "Yc6"
+    ],
+    "comments": {
+      "10": "The alternative move order starts with Nf6. Here the bishop goes straight after d4.",
+      "14": "The queen on b6 backs up the bishop along the same diagonal.",
+      "16": "The check leaves White no time to save the knight in the game continuation.",
+      "20": "Only now does Black take the knight. Count the pawns."
+    },
+    "analysis": []
+  },
+  {
+    "id": "backup",
+    "title": "Bb5 when the knight is already on c6",
+    "game": "G124",
+    "ply": 7,
+    "through": 16,
+    "teaching": 1662,
+    "question": "The bishop attacks your knight. The d7-pawn still blocks the line to the king. How can you prepare a piece recapture?",
+    "fen": "r1bqkbnr/pp1p1ppp/2n1p3/1Bp5/4P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 3 4",
+    "arrows": [
+      "Gg8e7",
+      "Be7c6",
+      "Ya6"
+    ],
+    "comments": {
+      "8": "The pawn on d7 means there is no pin. Both knights can reach e7. Use the one from g8 to cover c6.",
+      "12": "The replacement knight attacks d4 and the pawn structure is intact.",
+      "16": "Black develops toward castling before committing the queen."
+    },
+    "analysis": []
+  },
+  {
+    "id": "mate",
+    "title": "The defender that must stay on f3",
+    "game": "G104",
+    "ply": 19,
+    "through": 22,
+    "teaching": 1153,
+    "question": "White has castled short. The h-pawn is on h3. Which white piece is still guarding h2?",
+    "fen": "r3kb1r/1bqp1pp1/p1n1pn2/1pp3Bp/4P3/P1NP1N1P/BPP2PP1/R2Q1RK1 b kq - 1 10",
+    "arrows": [
+      "Gf6g4",
+      "Bc7h2",
+      "Rh2"
+    ],
+    "comments": {
+      "18": "Remember this attacking use of h5 as well as its defensive use against g4.",
+      "20": "The h-pawn on h3 attacks this knight. Calculate the opening of the h-file before dismissing the idea.",
+      "22": "The knight on g4 protects the queen. White's knight left f3 one move too soon."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Ng4",
+          "Ne2"
+        ],
+        "note": "The c3-knight can move without abandoning h2."
+      }
+    ]
+  },
+  {
+    "id": "fork",
+    "title": "The center opens after a4",
+    "game": "G115",
+    "ply": 15,
+    "through": 22,
+    "teaching": 625,
+    "question": "White stopped ...b5 with a4, then built a center. Can the knight take a defended pawn?",
+    "fen": "r1bqkb1r/1p3ppp/p1nppn2/8/P1BPP3/5N2/1P2QPPP/RNB1K2R b KQkq - 0 8",
+    "arrows": [
+      "Gf6e4",
+      "Bd6d5",
+      "Yc4"
+    ],
+    "comments": {
+      "10": "The b-pawn stays home. From d6 the pawn can challenge e5 or support a tactical advance.",
+      "16": "Calculate the reply to Qxe4 first.",
+      "18": "The pawn attacks c4 and e4 together.",
+      "22": "Black has exchanged a knight for a bishop. White has lost the c-, d- and e-pawns. Black has lost the c- and d-pawns."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Nxe4",
+          "d5",
+          "Qa5+"
+        ],
+        "note": "An important escape. White pushes past the fork square rather than putting the queen on e4."
+      }
+    ]
+  },
+  {
+    "id": "center-push",
+    "title": "The bishop can be hit from the center",
+    "game": "G088",
+    "ply": 7,
+    "through": 12,
+    "teaching": 266,
+    "question": "White has just played c3 with a bishop on c4. Which pawn move attacks both bishop and center?",
+    "fen": "rnbqkbnr/1p1p1ppp/p3p3/2p5/2B1P3/2PP4/PP3PPP/RNBQK1NR b KQkq - 0 4",
+    "arrows": [
+      "Gd7d5",
+      "Bd5c4",
+      "Ye4"
+    ],
+    "comments": {
+      "6": "Black keeps the option of b5.",
+      "8": "A direct challenge while White has no knight on f3.",
+      "10": "The replacement pawn renews the attack on the bishop."
+    },
+    "analysis": []
+  },
+  {
+    "id": "alapin",
+    "title": "The Alapin starts with an attack on e4",
+    "game": "G036",
+    "ply": 3,
+    "through": 18,
+    "teaching": 658,
+    "question": "White played c3 on move two. How can Black make use of the fact that Nc3 is unavailable?",
+    "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 2",
+    "arrows": [
+      "Gg8f6",
+      "Bf6e4",
+      "Yd5"
+    ],
+    "comments": {
+      "4": "The c-pawn occupies the square White would normally use to develop and defend e4.",
+      "10": "Freeze this position and compare the Morra move order.",
+      "14": "The pawn that remained on e5 has been removed.",
+      "18": "Black accepts the loss of castling rights in a queenless position."
+    },
+    "analysis": []
+  },
+  {
+    "id": "morra",
+    "title": "The same position by a different route",
+    "game": "G121",
+    "ply": 5,
+    "through": 16,
+    "teaching": 396,
+    "question": "White offers a pawn on c3. How do you reach a position you already know?",
+    "fen": "rnbqkbnr/pp1ppppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR b KQkq - 0 3",
+    "arrows": [
+      "Gg8f6",
+      "Bf6d5",
+      "Ye4"
+    ],
+    "comments": {
+      "6": "Attack e4 before deciding what to do with the pawn on d4.",
+      "10": "The Alapin and Smith-Morra have converged.",
+      "12": "Challenge the advanced pawn now."
+    },
+    "analysis": []
+  },
+  {
+    "id": "delay",
+    "title": "What changes if you postpone d6?",
+    "game": "G136",
+    "ply": 9,
+    "through": 16,
+    "teaching": 1252,
+    "question": "You have reached the same position again. What does White gain if you delay the attack on e5?",
+    "fen": "rnbqkb1r/pp1ppppp/8/3nP3/3P4/8/PP3PPP/RNBQKBNR b KQkq - 0 5",
+    "arrows": [
+      "Ge7e6",
+      "Bd7d6",
+      "Yf4"
+    ],
+    "comments": {
+      "10": "A playable move with a cost. The pawn on e5 faces no immediate challenge.",
+      "16": "The pawn on e5 has two pawn defenders, d4 and f4. Black adds pressure on the c-file."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "d6",
+          "Nc3",
+          "Nxc3",
+          "bxc3",
+          "dxe5"
+        ],
+        "note": "The continuation in G121. Black removes the pawn before White reinforces it."
+      }
+    ]
+  },
+  {
+    "id": "queen",
+    "title": "The square the queen just left",
+    "game": "G068",
+    "ply": 11,
+    "through": 16,
+    "teaching": 1336,
+    "question": "White retreated from a4 to c4. Why is this a better moment for the pawn advance?",
+    "fen": "r1bqkbnr/1p1p1ppp/p1n1p3/8/2Q1P3/2N5/PPP2PPP/R1B1KBNR b KQkq - 1 6",
+    "arrows": [
+      "Gb7b5",
+      "Bb5c4",
+      "Ya4"
+    ],
+    "comments": {
+      "8": "Develop while attacking the exposed queen.",
+      "10": "A queen on a4 deserves a separate calculation before b5.",
+      "12": "Now b5 comes with tempo and the queen no longer looks up the a-file."
+    },
+    "analysis": []
+  },
+  {
+    "id": "retreat",
+    "title": "Make room for the knight before e5",
+    "game": "G112",
+    "ply": 13,
+    "through": 22,
+    "teaching": 1778,
+    "question": "White has played f4 behind e4. Where will your knight go if e5 hits it?",
+    "fen": "r2qkbnr/1b1p1ppp/p1n1p3/1pp5/4PP2/P1NP4/BPP3PP/R1BQK1NR b KQkq - 0 7",
+    "arrows": [
+      "Gd7d6",
+      "Bf6d7",
+      "Yd7"
+    ],
+    "comments": {
+      "14": "This clears d7 before the knight commits.",
+      "20": "The pawn blocks the bishop's diagonal from a2.",
+      "22": "Trace the knight's retreat back to move seven."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Qh4+",
+          "g3"
+        ],
+        "note": "The f-pawn has left f2, allowing a check before settling into the normal setup."
+      }
+    ]
+  },
+  {
+    "id": "trap",
+    "title": "The rook can attack sideways",
+    "game": "G074",
+    "ply": 17,
+    "through": 20,
+    "teaching": 802,
+    "question": "White took on g7. The bishop controls g3. How can you chase the queen without moving the king?",
+    "fen": "r1bqk2r/pp3pQ1/2nb1n1p/2pp4/8/2PP3P/PP2BPP1/RNB1K1NR b KQkq - 0 9",
+    "arrows": [
+      "Gh8h7",
+      "Bh7g7",
+      "Yd6"
+    ],
+    "comments": {
+      "14": "The h7-square is now free for a rook.",
+      "18": "The bishop on d6 cuts off g3. Check the other exits too.",
+      "20": "The queen has returned to a square guarded by the bishop."
+    },
+    "analysis": [
+      {
+        "moves": [
+          "Rh7",
+          "Bxh6",
+          "Rxg7",
+          "Bxg7"
+        ],
+        "note": "White gets a rook and pawns for the queen. Black keeps a large material advantage."
+      }
+    ]
+  }
+]

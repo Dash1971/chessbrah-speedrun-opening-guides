@@ -1,0 +1,879 @@
+{
+  "engine": "Stockfish 18",
+  "threads": 1,
+  "hashMiB": 96,
+  "limit": 1200000,
+  "score": "White POV, centipawns or mate (#)",
+  "searches": [
+    {
+      "game": 25,
+      "ply": 14,
+      "played": "Bxb5",
+      "score": "-10",
+      "depth": 22,
+      "nodes": 1200285,
+      "pv": "8. Bd3",
+      "fen": "r1b1kbnr/2qp1ppp/p1n1p3/1p6/2BNP3/2N1B3/PPP2PPP/R2QK2R w KQkq - 0 8"
+    },
+    {
+      "game": 25,
+      "ply": 15,
+      "played": "Nxd4",
+      "score": "-243",
+      "depth": 21,
+      "nodes": 1200145,
+      "pv": "8...Nxd4 9. Qxd4 axb5 10. O-O Qc6 11. b4 Nf6 12. a4 bxa4 13. b5 Qc7 14. e5 Be7 15. Rfb1 Bb7 16. b6",
+      "fen": "r1b1kbnr/2qp1ppp/p1n1p3/1B6/3NP3/2N1B3/PPP2PPP/R2QK2R b KQkq - 0 8"
+    },
+    {
+      "game": 25,
+      "ply": 16,
+      "played": "Bxd4",
+      "score": "-239",
+      "depth": 21,
+      "nodes": 1200060,
+      "pv": "9. Qxd4 axb5 10. O-O Qc6 11. a4 bxa4 12. b4 Nf6 13. b5 Qc7 14. f3 a3 15. b6 Qc6 16. Rfb1 Be7 17. Nb5 O-O 18. c4 Kh8",
+      "fen": "r1b1kbnr/2qp1ppp/p3p3/1B6/3nP3/2N1B3/PPP2PPP/R2QK2R w KQkq - 0 9"
+    },
+    {
+      "game": 25,
+      "ply": 17,
+      "played": "axb5",
+      "score": "-292",
+      "depth": 21,
+      "nodes": 1200339,
+      "pv": "9...axb5 10. O-O Qc6 11. b4 Bxb4 12. Nd5 exd5 13. Bxg7 dxe4 14. Bxh8 Be7 15. Rb1 Bb7 16. Qh5 e3 17. f3 Qg6 18. Qxb5 Bc6 19. Qe5 f6 20. Qxe3 Kf7 21. Qb3+ Kf8",
+      "fen": "r1b1kbnr/2qp1ppp/p3p3/1B6/3BP3/2N5/PPP2PPP/R2QK2R b KQkq - 0 9"
+    },
+    {
+      "game": 36,
+      "ply": 3,
+      "played": "Nf6",
+      "score": "+25",
+      "depth": 22,
+      "nodes": 1200122,
+      "pv": "2...Nf6 3. e5",
+      "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 2"
+    },
+    {
+      "game": 36,
+      "ply": 4,
+      "played": "e5",
+      "score": "+15",
+      "depth": 25,
+      "nodes": 1200246,
+      "pv": "3. e5 Nd5 4. d4 cxd4 5. cxd4 d6 6. Nf3 Nc6 7. Bc4 Nb6 8. Bb3 dxe5 9. d5 Na5 10. Nc3 Nxb3 11. Qxb3 e6 12. Nxe5 Nxd5 13. Qb5+ Bd7 14. Qxb7 Qc8 15. Qxd7+ Qxd7 16. Nxd7 Kxd7 17. Nxd5 exd5 18. Be3 Bb4+ 19. Ke2 Rhc8 20. Rhd1 Rc2+ 21. Kf3",
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq - 1 3"
+    },
+    {
+      "game": 40,
+      "ply": 13,
+      "played": "dxc6",
+      "score": "0",
+      "depth": 32,
+      "nodes": 1200081,
+      "pv": "7...dxc6 8. Qxd8+ Kxd8 9. Bf4 e5 10. O-O-O+ Ke7 11. Bxe5 Ng4 12. Bxg7 Rg8 13. Bd4 Bxd4 14. Rxd4 Nxf2 15. Rg1 Ng4 16. Rh1",
+      "fen": "r1bqk2r/pp1p1ppp/2N1pn2/2b5/2P1P3/2N5/PP3PPP/R1BQKB1R b KQkq - 0 7"
+    },
+    {
+      "game": 40,
+      "ply": 14,
+      "played": "Qxd8+",
+      "score": "-3",
+      "depth": 28,
+      "nodes": 1200159,
+      "pv": "8. Qxd8+ Kxd8 9. Bf4 e5 10. O-O-O+ Ke7 11. Bxe5 Ng4 12. Bxg7 Rg8 13. Bd4 Bxd4 14. Rxd4 Nxf2 15. Rg1 Ng4 16. Rh1 Ne5 17. Nd1 Be6 18. Ne3 Rad8 19. Rd2 Ng4 20. Nxg4 Bxc4",
+      "fen": "r1bqk2r/pp3ppp/2p1pn2/2b5/2P1P3/2N5/PP3PPP/R1BQKB1R w KQkq - 0 8"
+    },
+    {
+      "game": 68,
+      "ply": 9,
+      "played": "a6",
+      "score": "-31",
+      "depth": 22,
+      "nodes": 1200125,
+      "pv": "5...a6",
+      "fen": "r1bqkbnr/pp1p1ppp/2n1p3/8/Q3P3/2N5/PPP2PPP/R1B1KBNR b KQkq - 2 5"
+    },
+    {
+      "game": 68,
+      "ply": 10,
+      "played": "Qc4",
+      "score": "-51",
+      "depth": 20,
+      "nodes": 1200555,
+      "pv": "6. Bb5 Nge7",
+      "fen": "r1bqkbnr/1p1p1ppp/p1n1p3/8/Q3P3/2N5/PPP2PPP/R1B1KBNR w KQkq - 0 6"
+    },
+    {
+      "game": 68,
+      "ply": 11,
+      "played": "b5",
+      "score": "-76",
+      "depth": 20,
+      "nodes": 1200470,
+      "pv": "6...b5 7. Qe2",
+      "fen": "r1bqkbnr/1p1p1ppp/p1n1p3/8/2Q1P3/2N5/PPP2PPP/R1B1KBNR b KQkq - 1 6"
+    },
+    {
+      "game": 68,
+      "ply": 12,
+      "played": "Qe2",
+      "score": "-84",
+      "depth": 21,
+      "nodes": 1200084,
+      "pv": "7. Qe2",
+      "fen": "r1bqkbnr/3p1ppp/p1n1p3/1p6/2Q1P3/2N5/PPP2PPP/R1B1KBNR w KQkq - 0 7"
+    },
+    {
+      "game": 74,
+      "ply": 16,
+      "played": "Qxg7",
+      "score": "-195",
+      "depth": 20,
+      "nodes": 1200378,
+      "pv": "9. Bf4 Bxf4 10. Qxf4 O-O 11. Nf3 Re8 12. Qd2 Qe7 13. Na3 Bf5 14. Nc2 Rad8 15. Rd1 d4 16. cxd4 cxd4 17. Kf1 Be6",
+      "fen": "r1bqk2r/pp3pp1/2nb1n1p/2pp4/8/2PP2QP/PP2BPP1/RNB1K1NR w KQkq - 2 9"
+    },
+    {
+      "game": 74,
+      "ply": 17,
+      "played": "Rh7",
+      "score": "-439",
+      "depth": 19,
+      "nodes": 1200496,
+      "pv": "9...Rh7 10. Qxh6 Rxh6 11. Bxh6 Be6 12. Nf3 Kd7 13. Nbd2 Qh8 14. Bg5 Nh7 15. Be3 d4 16. cxd4 cxd4 17. Bh6 f6 18. Ne4 Bb4+ 19. Kf1 Re8 20. Ned2 Bxd2 21. Bxd2",
+      "fen": "r1bqk2r/pp3pQ1/2nb1n1p/2pp4/8/2PP3P/PP2BPP1/RNB1K1NR b KQkq - 0 9"
+    },
+    {
+      "game": 74,
+      "ply": 18,
+      "played": "Qg3",
+      "score": "-446",
+      "depth": 20,
+      "nodes": 1200629,
+      "pv": "10. Qxh6 Rxh6 11. Bxh6 Bf5 12. Nf3 Kd7 13. Be3 Qh8 14. Na3 Re8 15. Nb5 Bb8 16. O-O-O Kc8 17. g4 Bh7 18. Bxc5",
+      "fen": "r1bqk3/pp3pQr/2nb1n1p/2pp4/8/2PP3P/PP2BPP1/RNB1K1NR w KQq - 1 10"
+    },
+    {
+      "game": 86,
+      "ply": 13,
+      "played": "b5",
+      "score": "+29",
+      "depth": 21,
+      "nodes": 1200062,
+      "pv": "7...Nf6 8. Be3 Be7 9. f4 d6 10. a4 O-O 11. Kh1 Nxd4 12. Bxd4 e5 13. fxe5 dxe5 14. Bg1 Be6 15. Nd5 Qd8 16. Bb6 Qd7 17. Nxf6+ Bxf6 18. a5 Qc6 19. Rxf6 gxf6 20. Bd3 Rac8",
+      "fen": "r1b1kbnr/1pqp1ppp/p1n1p3/8/3NP3/2N5/PPP1BPPP/R1BQ1RK1 b kq - 1 7"
+    },
+    {
+      "game": 86,
+      "ply": 14,
+      "played": "a3",
+      "score": "+53",
+      "depth": 21,
+      "nodes": 1200551,
+      "pv": "8. Nxc6",
+      "fen": "r1b1kbnr/2qp1ppp/p1n1p3/1p6/3NP3/2N5/PPP1BPPP/R1BQ1RK1 w kq - 0 8"
+    },
+    {
+      "game": 86,
+      "ply": 18,
+      "played": "Qd2",
+      "score": "+20",
+      "depth": 23,
+      "nodes": 1200471,
+      "pv": "10. Nxc6 Bxc6 11. Bd4 Nf6 12. e5 Nd5 13. Re1 Qb7 14. Bf1 Ne7 15. Bc5 h5 16. Bb4 Nf5 17. Qd3 Qc7 18. h3 g5 19. Ne4 Bxe4 20. Qxe4 Bxb4 21. Qxb4",
+      "fen": "2r1kbnr/1bqp1ppp/p1n1p3/1p6/3NP3/P1N1B3/1PP1BPPP/R2Q1RK1 w k - 3 10"
+    },
+    {
+      "game": 86,
+      "ply": 19,
+      "played": "Nf6",
+      "score": "-4",
+      "depth": 21,
+      "nodes": 1200275,
+      "pv": "10...Ne5",
+      "fen": "2r1kbnr/1bqp1ppp/p1n1p3/1p6/3NP3/P1N1B3/1PPQBPPP/R4RK1 b k - 4 10"
+    },
+    {
+      "game": 88,
+      "ply": 7,
+      "played": "d5",
+      "score": "-5",
+      "depth": 25,
+      "nodes": 1200331,
+      "pv": "4...b5",
+      "fen": "rnbqkbnr/1p1p1ppp/p3p3/2p5/2B1P3/2PP4/PP3PPP/RNBQK1NR b KQkq - 0 4"
+    },
+    {
+      "game": 88,
+      "ply": 8,
+      "played": "exd5",
+      "score": "+4",
+      "depth": 23,
+      "nodes": 1200565,
+      "pv": "5. Bb3 Nc6",
+      "fen": "rnbqkbnr/1p3ppp/p3p3/2pp4/2B1P3/2PP4/PP3PPP/RNBQK1NR w KQkq - 0 5"
+    },
+    {
+      "game": 98,
+      "ply": 9,
+      "played": "Bc5",
+      "score": "+20",
+      "depth": 22,
+      "nodes": 1200477,
+      "pv": "5...Nf6 6. Nc3",
+      "fen": "r1bqkbnr/pp1p1ppp/2n1p3/8/2PNP3/8/PP3PPP/RNBQKB1R b KQkq - 0 5"
+    },
+    {
+      "game": 98,
+      "ply": 10,
+      "played": "Be3",
+      "score": "+20",
+      "depth": 22,
+      "nodes": 1200350,
+      "pv": "6. Nb3 Bb4+",
+      "fen": "r1bqk1nr/pp1p1ppp/2n1p3/2b5/2PNP3/8/PP3PPP/RNBQKB1R w KQkq - 1 6"
+    },
+    {
+      "game": 98,
+      "ply": 11,
+      "played": "Qb6",
+      "score": "-93",
+      "depth": 23,
+      "nodes": 1200090,
+      "pv": "6...Qb6 7. Nc2",
+      "fen": "r1bqk1nr/pp1p1ppp/2n1p3/2b5/2PNP3/4B3/PP3PPP/RN1QKB1R b KQkq - 2 6"
+    },
+    {
+      "game": 98,
+      "ply": 12,
+      "played": "Nxc6",
+      "score": "-95",
+      "depth": 22,
+      "nodes": 1200582,
+      "pv": "7. Nc2",
+      "fen": "r1b1k1nr/pp1p1ppp/1qn1p3/2b5/2PNP3/4B3/PP3PPP/RN1QKB1R w KQkq - 3 7"
+    },
+    {
+      "game": 98,
+      "ply": 13,
+      "played": "Bxe3",
+      "score": "-153",
+      "depth": 24,
+      "nodes": 1200251,
+      "pv": "7...Bxe3 8. fxe3 Qxe3+ 9. Qe2 Qc1+ 10. Kf2 dxc6 11. Qd2 Qxd2+ 12. Nxd2 c5 13. Be2 Ne7 14. b4 cxb4 15. Rhb1 Nc6 16. a3 bxa3 17. c5 Ne5 18. Ke3 Ke7 19. Rxa3 a6 20. Nf3 Nc6 21. h4 Ra7 22. Nd2 Rd8",
+      "fen": "r1b1k1nr/pp1p1ppp/1qN1p3/2b5/2P1P3/4B3/PP3PPP/RN1QKB1R b KQkq - 0 7"
+    },
+    {
+      "game": 98,
+      "ply": 14,
+      "played": "fxe3",
+      "score": "-172",
+      "depth": 23,
+      "nodes": 1200461,
+      "pv": "8. fxe3 Qxe3+ 9. Be2 dxc6 10. Nc3 e5 11. Qd6 Qf4 12. b4 Qh4+ 13. Kd2 Qe7 14. Qxe7+ Kxe7 15. Ke3 Nf6 16. Rab1 Be6 17. a4 Rhd8 18. b5 Rd4 19. a5 c5 20. a6 b6 21. Nd5+ Nxd5+ 22. exd5",
+      "fen": "r1b1k1nr/pp1p1ppp/1qN1p3/8/2P1P3/4b3/PP3PPP/RN1QKB1R w KQkq - 0 8"
+    },
+    {
+      "game": 103,
+      "ply": 21,
+      "played": "h5",
+      "score": "-108",
+      "depth": 20,
+      "nodes": 1200081,
+      "pv": "11...b4 12. Na4 O-O 13. Nxc6 Bxc6 14. Nb6 Rad8 15. Nc4 d5 16. Bb6 Qb8 17. Bxd8 Rxd8 18. exd5 Nxd5 19. Qe1 a5 20. Nxa5 Ba4 21. Bd3 Bg5+ 22. Kb1 Qa7 23. Nc4",
+      "fen": "r3k2r/1bqpbppp/p1n1pn2/1p6/3NP3/2N1BP2/PPPQB1PP/2KR2R1 b kq - 3 11"
+    },
+    {
+      "game": 103,
+      "ply": 22,
+      "played": "Bf4",
+      "score": "-12",
+      "depth": 21,
+      "nodes": 1200045,
+      "pv": "12. Nxc6 Bxc6",
+      "fen": "r3k2r/1bqpbpp1/p1n1pn2/1p5p/3NP3/2N1BP2/PPPQB1PP/2KR2R1 w kq - 0 12"
+    },
+    {
+      "game": 103,
+      "ply": 26,
+      "played": "g4",
+      "score": "-27",
+      "depth": 20,
+      "nodes": 1200564,
+      "pv": "14. Kb1",
+      "fen": "r3k2r/1bqpbpp1/p3pn2/1p2n3/3NPB1p/2N2P1P/PPPQB1P1/2KR2R1 w kq - 0 14"
+    },
+    {
+      "game": 103,
+      "ply": 27,
+      "played": "hxg3",
+      "score": "-39",
+      "depth": 18,
+      "nodes": 1200123,
+      "pv": "14...b4 15. Na4 d5 16. Bh2 dxe4 17. g5 Nh5 18. g6 O-O 19. gxf7+ Rxf7 20. fxe4 Ng3 21. Bxg3 hxg3 22. Nxe6 Qc6 23. Qd5 Rc8 24. Rd2 Nf3 25. Bxf3 Rxf3 26. Qxc6 Bxc6 27. Nb6 Re8 28. Nd4 Rf2 29. Rxg3",
+      "fen": "r3k2r/1bqpbpp1/p3pn2/1p2n3/3NPBPp/2N2P1P/PPPQB3/2KR2R1 b kq g3 0 14"
+    },
+    {
+      "game": 104,
+      "ply": 18,
+      "played": "Bg5",
+      "score": "+52",
+      "depth": 18,
+      "nodes": 1200612,
+      "pv": "10. a4 b4",
+      "fen": "r3kb1r/1bqp1pp1/p1n1pn2/1pp4p/4P3/P1NP1N1P/BPP2PP1/R1BQ1RK1 w kq - 0 10"
+    },
+    {
+      "game": 104,
+      "ply": 19,
+      "played": "Ng4",
+      "score": "-29",
+      "depth": 19,
+      "nodes": 1200527,
+      "pv": "10...Ng4 11. Ne2",
+      "fen": "r3kb1r/1bqp1pp1/p1n1pn2/1pp3Bp/4P3/P1NP1N1P/BPP2PP1/R2Q1RK1 b kq - 1 10"
+    },
+    {
+      "game": 104,
+      "ply": 20,
+      "played": "Ne1",
+      "score": "-18",
+      "depth": 19,
+      "nodes": 1200092,
+      "pv": "11. Ne2",
+      "fen": "r3kb1r/1bqp1pp1/p1n1p3/1pp3Bp/4P1n1/P1NP1N1P/BPP2PP1/R2Q1RK1 w kq - 2 11"
+    },
+    {
+      "game": 104,
+      "ply": 21,
+      "played": "Qh2#",
+      "score": "#-1",
+      "depth": 245,
+      "nodes": 10799,
+      "pv": "11...Qh2#",
+      "fen": "r3kb1r/1bqp1pp1/p1n1p3/1pp3Bp/4P1n1/P1NP3P/BPP2PP1/R2QNRK1 b kq - 3 11"
+    },
+    {
+      "game": 109,
+      "ply": 11,
+      "played": "Qb8",
+      "score": "+35",
+      "depth": 22,
+      "nodes": 1200171,
+      "pv": "6...Qb8",
+      "fen": "r1b1kbnr/ppqp1ppp/2n1p3/1N6/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq - 4 6"
+    },
+    {
+      "game": 109,
+      "ply": 12,
+      "played": "g3",
+      "score": "+32",
+      "depth": 20,
+      "nodes": 1200079,
+      "pv": "7. Be3",
+      "fen": "rqb1kbnr/pp1p1ppp/2n1p3/1N6/4P3/2N5/PPP2PPP/R1BQKB1R w KQkq - 5 7"
+    },
+    {
+      "game": 109,
+      "ply": 19,
+      "played": "Nxd4",
+      "score": "+32",
+      "depth": 22,
+      "nodes": 1200119,
+      "pv": "10...Nxd4 11. Qxd4 Bc5 12. Bf4 d6 13. Qd2 h6 14. Rad1 e5 15. Be3 Bb4 16. a3 Bxc3 17. Qxc3 Qxc3 18. bxc3 Be6 19. Rxd6 Rc8 20. Rfd1 O-O 21. Bd2 Ne8 22. Rd3",
+      "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N3P1/PPP2PBP/R1BQ1RK1 b kq - 5 10"
+    },
+    {
+      "game": 112,
+      "ply": 13,
+      "played": "d6",
+      "score": "-41",
+      "depth": 20,
+      "nodes": 1200345,
+      "pv": "7...Qh4+ 8. g3",
+      "fen": "r2qkbnr/1b1p1ppp/p1n1p3/1pp5/4PP2/P1NP4/BPP3PP/R1BQK1NR b KQkq - 0 7"
+    },
+    {
+      "game": 112,
+      "ply": 14,
+      "played": "Nf3",
+      "score": "+32",
+      "depth": 22,
+      "nodes": 1200195,
+      "pv": "8. Nge2 Qh4+ 9. g3 Qd8 10. f5 exf5 11. O-O Nf6 12. Nd5 Be7 13. Rxf5 Nxd5 14. Bxd5 O-O 15. Qf1 Qe8 16. Rf2 Rb8 17. Nf4 Bf6 18. c3 Ne7",
+      "fen": "r2qkbnr/1b3ppp/p1npp3/1pp5/4PP2/P1NP4/BPP3PP/R1BQK1NR w KQkq - 0 8"
+    },
+    {
+      "game": 112,
+      "ply": 19,
+      "played": "d5",
+      "score": "+17",
+      "depth": 20,
+      "nodes": 1200228,
+      "pv": "10...O-O 11. Ne2",
+      "fen": "r2qk2r/1b2bppp/p1nppn2/1pp5/4PP2/P1NP1N1P/BPP3P1/R1BQ1RK1 b kq - 0 10"
+    },
+    {
+      "game": 112,
+      "ply": 20,
+      "played": "e5",
+      "score": "+21",
+      "depth": 20,
+      "nodes": 1200563,
+      "pv": "11. e5 Nd7",
+      "fen": "r2qk2r/1b2bppp/p1n1pn2/1ppp4/4PP2/P1NP1N1P/BPP3P1/R1BQ1RK1 w kq - 0 11"
+    },
+    {
+      "game": 112,
+      "ply": 21,
+      "played": "Nd7",
+      "score": "+18",
+      "depth": 22,
+      "nodes": 1200354,
+      "pv": "11...Nd7",
+      "fen": "r2qk2r/1b2bppp/p1n1pn2/1pppP3/5P2/P1NP1N1P/BPP3P1/R1BQ1RK1 b kq - 0 11"
+    },
+    {
+      "game": 115,
+      "ply": 15,
+      "played": "Nxe4",
+      "score": "-9",
+      "depth": 23,
+      "nodes": 1200126,
+      "pv": "8...Nxe4 9. d5",
+      "fen": "r1bqkb1r/1p3ppp/p1nppn2/8/P1BPP3/5N2/1P2QPPP/RNB1K2R b KQkq - 0 8"
+    },
+    {
+      "game": 115,
+      "ply": 16,
+      "played": "Qxe4",
+      "score": "-8",
+      "depth": 24,
+      "nodes": 1200196,
+      "pv": "9. d5 Qa5+",
+      "fen": "r1bqkb1r/1p3ppp/p1npp3/8/P1BPn3/5N2/1P2QPPP/RNB1K2R w KQkq - 0 9"
+    },
+    {
+      "game": 115,
+      "ply": 17,
+      "played": "d5",
+      "score": "-76",
+      "depth": 21,
+      "nodes": 1200471,
+      "pv": "9...d5 10. Qe2 dxc4 11. O-O Na5 12. Nc3 Bd6 13. Rd1 O-O 14. Ne5 Nb3 15. Rb1 Qc7 16. h3 Na5 17. Ne4 b5 18. axb5 axb5 19. Nxd6 Qxd6",
+      "fen": "r1bqkb1r/1p3ppp/p1npp3/8/P1BPQ3/5N2/1P3PPP/RNB1K2R b KQkq - 0 9"
+    },
+    {
+      "game": 115,
+      "ply": 18,
+      "played": "Bxd5",
+      "score": "-72",
+      "depth": 21,
+      "nodes": 1200085,
+      "pv": "10. Qe2 dxc4",
+      "fen": "r1bqkb1r/1p3ppp/p1n1p3/3p4/P1BPQ3/5N2/1P3PPP/RNB1K2R w KQkq - 0 10"
+    },
+    {
+      "game": 115,
+      "ply": 19,
+      "played": "Qxd5",
+      "score": "-89",
+      "depth": 22,
+      "nodes": 1200149,
+      "pv": "10...Qxd5 11. Nc3",
+      "fen": "r1bqkb1r/1p3ppp/p1n1p3/3B4/P2PQ3/5N2/1P3PPP/RNB1K2R b KQkq - 0 10"
+    },
+    {
+      "game": 117,
+      "ply": 13,
+      "played": "Nf6",
+      "score": "+47",
+      "depth": 22,
+      "nodes": 1200003,
+      "pv": "7...b5 8. Nxc6 Qxc6 9. Qd4 Bb7 10. f3 Nf6 11. a4 b4 12. Na2 Qxa4 13. c3 Qa5 14. cxb4 Qc7 15. Nc1 Be7 16. Nb3 Qb8 17. O-O Bc6 18. Na5 Bxb4 19. Nxc6 dxc6",
+      "fen": "r1b1kbnr/1pqp1ppp/p1n1p3/8/3NP3/2N1B3/PPP1BPPP/R2QK2R b KQkq - 1 7"
+    },
+    {
+      "game": 117,
+      "ply": 15,
+      "played": "Bb4",
+      "score": "+41",
+      "depth": 22,
+      "nodes": 1200355,
+      "pv": "8...Be7 9. f4 d6 10. Qe1 Bd7 11. Qg3 O-O 12. Rad1 Kh8 13. a3 b5 14. Kh1 Rad8 15. Bd3 Nxd4 16. Bxd4 Bc6 17. b4 Qb7",
+      "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b kq - 3 8"
+    },
+    {
+      "game": 117,
+      "ply": 16,
+      "played": "Nxc6",
+      "score": "+61",
+      "depth": 22,
+      "nodes": 1200266,
+      "pv": "9. Na4",
+      "fen": "r1b1k2r/1pqp1ppp/p1n1pn2/8/1b1NP3/2N1B3/PPP1BPPP/R2Q1RK1 w kq - 4 9"
+    },
+    {
+      "game": 118,
+      "ply": 19,
+      "played": "Ne5",
+      "score": "-41",
+      "depth": 22,
+      "nodes": 1200531,
+      "pv": "10...h6",
+      "fen": "r3kb1r/1bqp1ppp/p1n1pn2/1p6/3NP1P1/2N1BP2/PPPQB2P/R3K2R b KQkq - 0 10"
+    },
+    {
+      "game": 118,
+      "ply": 25,
+      "played": "h6",
+      "score": "-35",
+      "depth": 20,
+      "nodes": 1200083,
+      "pv": "13...b4 14. Na4 h6 15. Qxb4 d5 16. Qb6 Bd6 17. Qxc7 Rxc7 18. Rf1 Nd3+ 19. Bxd3 Bxf4 20. Ne2 Be3 21. exd5 Nxd5 22. Nac3 Nf6 23. Ng3 Ke7 24. Nge4 Rb8 25. Nxf6 gxf6 26. Ke2 Bf4",
+      "fen": "2r1kb1r/1bq2ppp/p2ppn2/1p2n2P/3NPBP1/2N2P2/PPPQB3/R3K2R b KQk - 0 13"
+    },
+    {
+      "game": 118,
+      "ply": 26,
+      "played": "g5",
+      "score": "-44",
+      "depth": 21,
+      "nodes": 1200048,
+      "pv": "14. a3 d5",
+      "fen": "2r1kb1r/1bq2pp1/p2ppn1p/1p2n2P/3NPBP1/2N2P2/PPPQB3/R3K2R w KQk - 0 14"
+    },
+    {
+      "game": 118,
+      "ply": 27,
+      "played": "hxg5",
+      "score": "-129",
+      "depth": 22,
+      "nodes": 1200023,
+      "pv": "14...hxg5 15. Bxg5",
+      "fen": "2r1kb1r/1bq2pp1/p2ppn1p/1p2n1PP/3NPB2/2N2P2/PPPQB3/R3K2R b KQk - 0 14"
+    },
+    {
+      "game": 118,
+      "ply": 29,
+      "played": "Rxh5",
+      "score": "-134",
+      "depth": 22,
+      "nodes": 1200428,
+      "pv": "15...b4 16. Na4 d5 17. exd5 Nxd5 18. O-O-O Qa5 19. b3 Nc3 20. h6 Rxh6 21. Bxh6 gxh6 22. Rde1 Rd8 23. Qe3 Nxa4 24. bxa4 Qc5 25. Rh5 Rxd4 26. Rxe5 Qc3 27. Qxc3 bxc3 28. a5 Ba3+ 29. Kb1 Ke7 30. Rg1 Bd5 31. Re3 Rb4+ 32. Ka1 Bb2+ 33. Kb1",
+      "fen": "2r1kb1r/1bq2pp1/p2ppn2/1p2n1BP/3NP3/2N2P2/PPPQB3/R3K2R b KQk - 0 15"
+    },
+    {
+      "game": 121,
+      "ply": 5,
+      "played": "Nf6",
+      "score": "-24",
+      "depth": 24,
+      "nodes": 1200077,
+      "pv": "3...dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Be2 d6 7. O-O Nf6 8. Qb3 Be7 9. Rd1 e5 10. Bg5 O-O 11. Rac1 Rb8 12. Bxf6 Bxf6 13. Qa3 Bg4 14. Rxd6 Qe8 15. Nd5 Be7 16. Nxe7+ Qxe7 17. Rd3 Bxf3",
+      "fen": "rnbqkbnr/pp1ppppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR b KQkq - 0 3"
+    },
+    {
+      "game": 121,
+      "ply": 6,
+      "played": "e5",
+      "score": "+15",
+      "depth": 24,
+      "nodes": 1200198,
+      "pv": "4. e5 Nd5 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 Nb6 8. Bb5 dxe5 9. Nxe5 Bd7 10. Nxd7 Qxd7 11. O-O e6 12. Nc3 Rd8 13. Be3 Be7 14. Qf3 a6 15. Bd3 O-O 16. Ne4",
+      "fen": "rnbqkb1r/pp1ppppp/5n2/8/3pP3/2P5/PP3PPP/RNBQKBNR w KQkq - 1 4"
+    },
+    {
+      "game": 124,
+      "ply": 7,
+      "played": "Nge7",
+      "score": "+17",
+      "depth": 24,
+      "nodes": 1200543,
+      "pv": "4...Nd4 5. O-O a6 6. Bd3 Nc6 7. e5 d5 8. exd6 Bxd6 9. Re1 Be7 10. b3 Nf6 11. Bb2 O-O 12. Ne4 Nd5 13. a4 f5 14. Ng3 Bf6 15. Bxf6 Qxf6 16. Bc4 Nf4",
+      "fen": "r1bqkbnr/pp1p1ppp/2n1p3/1Bp5/4P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 3 4"
+    },
+    {
+      "game": 124,
+      "ply": 8,
+      "played": "O-O",
+      "score": "+22",
+      "depth": 22,
+      "nodes": 1200472,
+      "pv": "5. O-O",
+      "fen": "r1bqkb1r/pp1pnppp/2n1p3/1Bp5/4P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 4 5"
+    },
+    {
+      "game": 130,
+      "ply": 9,
+      "played": "d6",
+      "score": "+22",
+      "depth": 26,
+      "nodes": 1200215,
+      "pv": "5...d6",
+      "fen": "r1bqkbnr/pp1p1ppp/2n1p3/1N6/4P3/8/PPP2PPP/RNBQKB1R b KQkq - 2 5"
+    },
+    {
+      "game": 130,
+      "ply": 15,
+      "played": "b6",
+      "score": "+27",
+      "depth": 23,
+      "nodes": 1200044,
+      "pv": "8...Qa5 9. Bd2 Be7 10. Be2 O-O 11. Nc2 Qc7 12. O-O b6 13. f4 Bb7 14. Rc1 Rac8 15. Kh1 Qb8 16. Bd3 b5 17. cxb5",
+      "fen": "r1bqkb1r/1p3ppp/p1nppn2/8/2P1P3/N1N5/PP3PPP/R1BQKB1R b KQkq - 1 8"
+    },
+    {
+      "game": 130,
+      "ply": 16,
+      "played": "Be2",
+      "score": "+25",
+      "depth": 24,
+      "nodes": 1200484,
+      "pv": "9. Be2 Be7",
+      "fen": "r1bqkb1r/5ppp/ppnppn2/8/2P1P3/N1N5/PP3PPP/R1BQKB1R w KQkq - 0 9"
+    },
+    {
+      "game": 134,
+      "ply": 21,
+      "played": "Bf8",
+      "score": "-28",
+      "depth": 21,
+      "nodes": 1200572,
+      "pv": "11...Be7 12. Nd2 Nf6 13. Bf3 d5 14. c4 O-O 15. Rac1 Qd7 16. cxd5 exd5 17. h3 h6 18. Rfd1 Qd8 19. Qb6 Qxb6 20. Bxb6 Re8 21. Nf1",
+      "fen": "r1b1k2r/1p1p1ppp/p1q1p3/8/1b1Qn3/4B3/PPP1BPPP/RN3RK1 b kq - 1 11"
+    },
+    {
+      "game": 136,
+      "ply": 9,
+      "played": "e6",
+      "score": "+19",
+      "depth": 23,
+      "nodes": 1200108,
+      "pv": "5...d6 6. Nf3",
+      "fen": "rnbqkb1r/pp1ppppp/8/3nP3/3P4/8/PP3PPP/RNBQKBNR b KQkq - 0 5"
+    },
+    {
+      "game": 136,
+      "ply": 10,
+      "played": "Nc3",
+      "score": "+35",
+      "depth": 22,
+      "nodes": 1200267,
+      "pv": "6. Nf3 d6",
+      "fen": "rnbqkb1r/pp1p1ppp/4p3/3nP3/3P4/8/PP3PPP/RNBQKBNR w KQkq - 0 6"
+    },
+    {
+      "game": 136,
+      "ply": 14,
+      "played": "f4",
+      "score": "+80",
+      "depth": 21,
+      "nodes": 1200548,
+      "pv": "8. f4 dxe5",
+      "fen": "rnbqkb1r/pp3ppp/3pp3/4P3/3P4/2P5/P4PPP/R1BQKBNR w KQkq - 0 8"
+    },
+    {
+      "game": 141,
+      "ply": 11,
+      "played": "bxc6",
+      "score": "+19",
+      "depth": 21,
+      "nodes": 1200034,
+      "pv": "6...bxc6",
+      "fen": "r1b1kbnr/ppqp1ppp/2N1p3/8/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq - 0 6"
+    },
+    {
+      "game": 141,
+      "ply": 12,
+      "played": "Bd3",
+      "score": "+23",
+      "depth": 21,
+      "nodes": 1200421,
+      "pv": "7. Qg4 Nf6",
+      "fen": "r1b1kbnr/p1qp1ppp/2p1p3/8/4P3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 7"
+    },
+    {
+      "game": 141,
+      "ply": 15,
+      "played": "Nf6",
+      "score": "+29",
+      "depth": 21,
+      "nodes": 1200087,
+      "pv": "8...Nf6 9. Re1 Be7 10. Qf3 O-O 11. Bg5 h6 12. Bh4 Kh8 13. h3 a5 14. Bg3 Qd8 15. exd5 cxd5 16. a4 Bb7 17. Nb5 Ne4 18. Bxe4 dxe4 19. Qh5",
+      "fen": "r1b1kbnr/p1q2ppp/2p1p3/3p4/4P3/2NB4/PPP2PPP/R1BQ1RK1 b kq - 1 8"
+    },
+    {
+      "game": 143,
+      "ply": 21,
+      "played": "g5",
+      "score": "-39",
+      "depth": 22,
+      "nodes": 1200364,
+      "pv": "11...Rb8",
+      "fen": "r1b1k2r/p1qnbppp/2p1p3/3pP3/5B2/2NB4/PPP1QPPP/R4RK1 b kq - 2 11"
+    },
+    {
+      "game": 143,
+      "ply": 22,
+      "played": "Bg3",
+      "score": "-23",
+      "depth": 20,
+      "nodes": 1200194,
+      "pv": "12. Bg3 h5",
+      "fen": "r1b1k2r/p1qnbp1p/2p1p3/3pP1p1/5B2/2NB4/PPP1QPPP/R4RK1 w kq - 0 12"
+    },
+    {
+      "game": 143,
+      "ply": 24,
+      "played": "h3",
+      "score": "-34",
+      "depth": 20,
+      "nodes": 1200133,
+      "pv": "13. h3 g4",
+      "fen": "r1b1k2r/p1qnbp2/2p1p3/3pP1pp/8/2NB2B1/PPP1QPPP/R4RK1 w kq - 0 13"
+    },
+    {
+      "game": 143,
+      "ply": 45,
+      "played": "Rxd3",
+      "score": "+179",
+      "depth": 23,
+      "nodes": 1200619,
+      "pv": "23...Ra4 24. c3 Nc5 25. Bc2 Re4 26. Nd4 Rxe1 27. Rxe1 Bd7 28. b4 Na6 29. Bf4 axb4 30. cxb4 c5 31. bxc5 Nxc5 32. Bg5 Bxg5 33. hxg5 Qe7 34. g6 fxg6 35. Bxg6+ Kf8",
+      "fen": "2bqk2r/3nbp2/2p1p3/p2pP2p/3r2pP/P2B2B1/1PP1NPP1/2Q1RRK1 b - - 11 23"
+    },
+    {
+      "game": 144,
+      "ply": 17,
+      "played": "Qxc6",
+      "score": "+24",
+      "depth": 20,
+      "nodes": 1200355,
+      "pv": "9...Bxc6 10. Re1",
+      "fen": "r3kbnr/1bqp1ppp/p1N1p3/1p6/4P3/2NBB3/PPP2PPP/R2Q1RK1 b kq - 0 9"
+    },
+    {
+      "game": 144,
+      "ply": 18,
+      "played": "Qg4",
+      "score": "+36",
+      "depth": 20,
+      "nodes": 1200413,
+      "pv": "10. Qd2 Nf6 11. f3 Bc5 12. Kh1 O-O 13. e5 Nd5 14. Nxd5 Qxd5 15. Bf4 f6 16. exf6 Rxf6 17. Rfe1 Raf8 18. Be5 Rh6 19. a4",
+      "fen": "r3kbnr/1b1p1ppp/p1q1p3/1p6/4P3/2NBB3/PPP2PPP/R2Q1RK1 w kq - 0 10"
+    },
+    {
+      "game": 144,
+      "ply": 26,
+      "played": "c3",
+      "score": "-174",
+      "depth": 21,
+      "nodes": 1200144,
+      "pv": "14. Nf4 h5 15. h4 Rh6 16. Rad1 Rc8 17. Rfe1 Qf5 18. f3 Rf6 19. c4 bxc3 20. bxc3 Bc6 21. c4 Qe5 22. Bc1 Qc5+ 23. Be3 Qxc4 24. Nxh5 Rg6 25. Bg5 Bb4 26. Nf4 Bxe1 27. Rxe1 Qc5+ 28. Kh2",
+      "fen": "r3kb1r/1b1p1ppp/p3p3/8/1p2q3/4B1Q1/PPP1NPPP/R4RK1 w kq - 0 14"
+    },
+    {
+      "game": 144,
+      "ply": 28,
+      "played": "Qxg7",
+      "score": "-172",
+      "depth": 21,
+      "nodes": 1200501,
+      "pv": "15. Qh3 bxc3 16. Nxc3 Qg6 17. Na4 Bc6 18. Rfd1 Be7 19. Nc5 Rb8 20. Rac1 h5 21. Bd4 Rb5 22. Qg3 Qxg3 23. hxg3",
+      "fen": "r3k2r/1b1p1ppp/p2bp3/8/1p2q3/2P1B1Q1/PP2NPPP/R4RK1 w kq - 1 15"
+    },
+    {
+      "game": 144,
+      "ply": 29,
+      "played": "Be5",
+      "score": "-334",
+      "depth": 20,
+      "nodes": 1200497,
+      "pv": "15...Be5 16. Qg5 h6 17. f3 hxg5 18. fxe4 Rxh2 19. Bxg5 Bxe4 20. Rf2 bxc3 21. Nxc3 Bc6 22. Bf6 Rh5 23. Bxe5 Rxe5 24. Rb1",
+      "fen": "r3k2r/1b1p1pQp/p2bp3/8/1p2q3/2P1B3/PP2NPPP/R4RK1 b kq - 0 15"
+    },
+    {
+      "game": 144,
+      "ply": 30,
+      "played": "Ng3",
+      "score": "-326",
+      "depth": 21,
+      "nodes": 1200320,
+      "pv": "16. Qg5 h6 17. f3 hxg5 18. fxe4 Rxh2 19. Bxg5 Bxe4 20. Rf2 bxc3 21. Nxc3 Bc6 22. Bf6 Rh5 23. Bxe5 Rxe5 24. Raf1 f5 25. b3",
+      "fen": "r3k2r/1b1p1pQp/p3p3/4b3/1p2q3/2P1B3/PP2NPPP/R4RK1 w kq - 1 16"
+    },
+    {
+      "game": 144,
+      "ply": 31,
+      "played": "Qxg2#",
+      "score": "#-1",
+      "depth": 245,
+      "nodes": 11035,
+      "pv": "16...Qxg2#",
+      "fen": "r3k2r/1b1p1pQp/p3p3/4b3/1p2q3/2P1B1N1/PP3PPP/R4RK1 b kq - 2 16"
+    },
+    {
+      "game": 146,
+      "ply": 17,
+      "played": "h5",
+      "score": "+39",
+      "depth": 19,
+      "nodes": 1200296,
+      "pv": "9...Be7 10. g4",
+      "fen": "r1b1kb1r/2qp1ppp/p1n1pn2/1p6/3NP3/2N1BP2/PPPQ2PP/2KR1B1R b kq - 0 9"
+    },
+    {
+      "game": 146,
+      "ply": 18,
+      "played": "Bxb5",
+      "score": "+82",
+      "depth": 22,
+      "nodes": 1200441,
+      "pv": "10. Bf4",
+      "fen": "r1b1kb1r/2qp1pp1/p1n1pn2/1p5p/3NP3/2N1BP2/PPPQ2PP/2KR1B1R w kq - 0 10"
+    },
+    {
+      "game": 146,
+      "ply": 19,
+      "played": "axb5",
+      "score": "-148",
+      "depth": 24,
+      "nodes": 1200026,
+      "pv": "10...Nxd4 11. Qxd4 axb5 12. Nxb5 Qc6 13. Qb6 Qxb6 14. Bxb6 Rb8 15. Nd6+ Bxd6 16. Rxd6 O-O 17. Bf2 Ra8 18. Kb1 Bb7 19. b3 Bc6 20. c4 Rfb8 21. Kb2 Ra5 22. Ra1",
+      "fen": "r1b1kb1r/2qp1pp1/p1n1pn2/1B5p/3NP3/2N1BP2/PPPQ2PP/2KR3R b kq - 0 10"
+    },
+    {
+      "game": 146,
+      "ply": 27,
+      "played": "Rxa2",
+      "score": "-197",
+      "depth": 23,
+      "nodes": 1200268,
+      "pv": "14...gxf6 15. a3 Kf8 16. Qf2 Be7 17. Rd5 d6 18. b3 Be6 19. a4 Na7 20. Rd3 Nxb5 21. Nxb5 Bd7 22. Nc3 f5 23. Nd5 Bd8 24. Qd2 Be6 25. Rd1 h4 26. g3 Qb7 27. Nc3 Qb4 28. Rxd6 Qa3+ 29. Kb1 Ba5",
+      "fen": "rqb1k2r/3p1pp1/2n2B2/1N2p2p/1b2P3/2N2P2/PPPQ2PP/2KR3R b kq - 0 14"
+    },
+    {
+      "game": 146,
+      "ply": 29,
+      "played": "Qxd6",
+      "score": "-315",
+      "depth": 21,
+      "nodes": 1200385,
+      "pv": "15...Qxd6 16. Qxd6 Ra1+ 17. Nb1 Bxd6 18. Bxg7 Rg8 19. Rxd6 Rxg7 20. Rd2 Rg6 21. Re1 Nd4 22. Re3 Rc6 23. Rf2 Rca6 24. Ra3 R1xa3 25. Nxa3 Ke7 26. Nc4 d6",
+      "fen": "1qb1k2r/3p1pp1/2nN1B2/4p2p/1b2P3/2N2P2/rPPQ2PP/2KR3R b k - 1 15"
+    },
+    {
+      "game": 146,
+      "ply": 31,
+      "played": "Ra1+",
+      "score": "-322",
+      "depth": 22,
+      "nodes": 1200161,
+      "pv": "16...Ra1+ 17. Kd2 Rxd1+ 18. Rxd1 Bxd6 19. Nb5 Bb8 20. Bg5 Nd4 21. Nxd4 exd4 22. g3 O-O 23. Be7 Re8 24. Ra1 f5 25. Bc5 fxe4 26. fxe4 Bb7 27. Bxd4 Bc6 28. b4 Rxe4",
+      "fen": "2b1k2r/3p1pp1/2nQ1B2/4p2p/1b2P3/2N2P2/rPP3PP/2KR3R b k - 0 16"
+    }
+  ]
+}
