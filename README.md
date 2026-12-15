@@ -6,7 +6,8 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 
 ## Guides
 
-- [Aman’s Taimanov V2 — cheat sheet and 23 positions](guides/taimanov-v2.md) · [Print PDF](guides/taimanov-v2-cheat-sheet.pdf) · [What changed from V1](guides/taimanov-v2-comparison.md)
+- [The Taimanov, as Aman Hambleton Plays It — V2](guides/taimanov-v2.md)
+- [The Taimanov, as Aman Hambleton Plays It — What Changed in V2?](guides/taimanov-v2-comparison.md)
 - [The London System, as Aman Hambleton Plays It](guides/london-system.md)
 - [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
 - [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
@@ -23,6 +24,7 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 
 ## Study material
 
+- Taimanov V2 — [one-page cheat sheet](guides/taimanov-v2-cheat-sheet.pdf) · [side-by-side comparison](guides/taimanov-v2-comparison.pdf)
 - [Taimanov V2 — all 101 games from the first 19 public episodes, with YouTube timestamps and move notes](pgn/taimanov-v2-games.pgn)
 - [Taimanov V2 — 23 annotated study chapters](pgn/taimanov-v2-repertoire.pgn)
 - [Taimanov V2 — game and video index](sources/taimanov-v2.md) · [Original Chess.com scores](sources/taimanov-v2-original-games.pgn) · [Stockfish checks](sources/taimanov-v2-validation.md)
@@ -56,7 +58,7 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [King's Indian Attack speedrun source index](sources/kings-indian-attack-speedrun.md)
 - [Review notes for the contributed Taimanov draft](REVIEW.md)
 
-Aman’s London guide adds 22 White-oriented, game-derived diagrams and a directly recovered Chess.com corpus. All 130 published games and 22 excerpts include YouTube links in headers and opening comments; timestamps identify verified game/review points rather than exact starts. Its source index explains the historical account rename and the exclusions needed to isolate the five-minute run. Eric’s Caro-Kann guide adds 22 Black-oriented, game-derived diagrams, with Stockfish-checked tactical corrections and explicit distinctions between played moves and editorial analysis. Building Habits V2 adds 15 instructional boards across its four levels; V1 adds 14. The transcript-led Stonewall Attack, Stonewall Defense, and French guides add 41 diagrams: 13 White-oriented Stonewall Attack boards, 13 Black-oriented Stonewall Defense boards, and 15 Black-oriented French boards. The Taimanov guide includes 13 annotated boards; the Queen's Gambit adds 15; the Orangutan and King's Indian Attack add 16 each. The SVGs are built from validated FENs or legal SAN sequences by the reproducible rendering scripts.
+Taimanov V2 has 34 boards in the guide and nine pairs in the comparison. Three boards appear in both documents. Aman’s London guide adds 22 White-oriented, game-derived diagrams and a directly recovered Chess.com corpus. All 130 published games and 22 excerpts include YouTube links in headers and opening comments; timestamps identify verified game/review points rather than exact starts. Its source index explains the historical account rename and the exclusions needed to isolate the five-minute run. Eric’s Caro-Kann guide adds 22 Black-oriented, game-derived diagrams, with Stockfish-checked tactical corrections and explicit distinctions between played moves and editorial analysis. Building Habits V2 adds 15 instructional boards across its four levels; V1 adds 14. The transcript-led Stonewall Attack, Stonewall Defense, and French guides add 41 diagrams: 13 White-oriented Stonewall Attack boards, 13 Black-oriented Stonewall Defense boards, and 15 Black-oriented French boards. The Taimanov guide includes 13 annotated boards; the Queen's Gambit adds 15; the Orangutan and King's Indian Attack add 16 each. The SVGs are built from validated FENs or legal SAN sequences by the reproducible rendering scripts.
 
 To regenerate them:
 
