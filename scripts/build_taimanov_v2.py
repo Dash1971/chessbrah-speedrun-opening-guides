@@ -129,16 +129,73 @@ def excerpt(source, row, item, index, check):
         branch.comment = "Analysis. " + line["note"]
     board = pivot.board()
     assert board.turn == chess.BLACK and board.is_valid() and board.fen() == item["fen"]
-    svg = chess.svg.board(board=board, orientation=chess.BLACK, size=420, coordinates=True,
-                          arrows=[chess.svg.Arrow.from_pgn(a) for a in item["arrows"]],
-                          lastmove=board.peek(), check=board.king(board.turn) if board.is_check() else None)
+    render_board(board, item["id"], item["title"], item["arrows"], row["id"], check)
+    return game
+
+
+def render_board(board, name, title, arrows, source, check):
+    """Use the original Taimanov guide's Black orientation, size and arrow palette."""
+    assert board.is_valid()
+    colours = {"G": "#15781bcc", "B": "#003088cc", "R": "#cc3333cc", "Y": "#e6a700cc"}
+    marks = []
+    for code in arrows:
+        mark = chess.svg.Arrow.from_pgn(code)
+        mark.color = colours[code[0]]
+        marks.append(mark)
+    svg = chess.svg.board(board=board, orientation=chess.BLACK, size=480,
+                          coordinates=True, arrows=marks)
     cut = svg.index(">") + 1
-    desc = (f"<title>{escape(item['title'])}</title><desc>{escape(item['question'])} "
-            f"{row['id']}, ply {item['ply']}. {escape(board.fen())}</desc>"
+    desc = (f"<title>{escape(title)}</title><desc>{source}, ply {board.ply()}. {escape(board.fen())}</desc>"
             "<metadata>Generated with python-chess. Cburnett-derived pieces by "
             "Colin M. L. Burnett, GPL-2.0-or-later. See THIRD_PARTY_NOTICES.md.</metadata>")
-    publish(ROOT / "guides/assets/taimanov-v2" / (item["id"] + ".svg"), svg[:cut] + desc + svg[cut:], check)
-    return game
+    publish(ROOT / "guides/assets/taimanov-v2" / (name + ".svg"), svg[:cut] + desc + svg[cut:], check)
+
+
+# Each guide illustration is anchored to a PGN node. V1 references are model lines.
+# Name, source game or V1 study chapter, ply, last move, markings, description.
+ILLUSTRATIONS = [
+    ("starting-position", "G117", 10, "Qc7", "Ga7a6 Bc7c6 Yd7", "The Taimanov after 5...Qc7"),
+    ("rook", "G086", 23, "Bf3", "Gc6e5 Bb7e4 Rf3", "The knight move that opens two lines"),
+    ("exchange", "G141", 17, "exd5", "Gc6d5 Be6d5 Yd5", "The b-pawn can recapture on d5"),
+    ("battery-finish", "G144", 31, "Ng3", "Bb7e4 Re4g2 Yg3", "The knight blocks its own queen"),
+    ("rook-check", "G146", 31, "Qxd6", "Ga2a1 Bb4d6 Rd6", "Check on a1 before taking the queen"),
+    ("pivot", "G119", 20, "Ne5", "Re5d3 Ge5c4 Bb5c4", "The e5-knight attacks d3 and eyes c4"),
+    ("rook-chase", "G119", 34, "Rxc4", "Bb3a5 Ra5c4 Yc4", "White can chase the rook via a5"),
+    ("bowdler", "G045", 7, "Nc3", "Gb7b5 Ba6b5 Rc4", "Gain time against the early bishop"),
+    ("convergence", "G121", 9, "cxd4", "Gd7d6 Bd6e5 Re5", "The Alapin and Morra reach the same position"),
+    ("ending", "G141", 72, "d4", "Be5d4 Ge5e4 Yd4", "The central pawns advance in the ending"),
+    ("promotion", "G098", 84, "e4", "Be4f3 Gf4f3 Yf1", "The e-pawn supports the advance to f3"),
+    ("v1-wing", "V1-02", 16, "Bb7", "Gb5b4 Rc3 Yb7", "Original study after 8...Bb7"),
+    ("v2-pressure", "G117", 16, "Bb4", "Rb4c3 Bf6e4 Ye4", "V2 after 8...Bb4"),
+    ("v1-queen", "V1-02", 18, "Qxc6", "Bb7c6 Rc6e4 Yg2", "Original study after 9...Qxc6"),
+    ("v2-pawn", "G141", 12, "bxc6", "Gd7d5 Bc6d5 Yc6", "V2 after 6...bxc6"),
+    ("v1-morra", "V1-09", 6, "d3", "Bf1d3 Gb8c6 Yd3", "Original Morra decline after 3...d3"),
+    ("v2-morra", "G121", 6, "Nf6", "Rf6e4 Bf6d5 Yd4", "V2 Morra decline after 3...Nf6"),
+    ("v1-bind", "V1-06", 10, "Nf6", "Rf6e4 Bf8c5 Yd4", "Original Bind after 5...Nf6"),
+    ("v2-bind", "G098", 10, "Bc5", "Rc5d4 Bc6d4 Yg8", "V2 Bind after 5...Bc5"),
+    ("v1-jump", "V1-03", 16, "Ng4", "Rg4e3 Be3f4 Bf4c7", "Original English Attack variation after 8...Ng4"),
+    ("v2-race", "G146", 16, "b5", "Gb5b4 Rc3 Yf6", "V2 English Attack after 8...b5"),
+    ("v1-bb5", "V1-11", 8, "Qc7", "Bc7c6 Rb5c6 Yf4", "Original f4 line after 4...Qc7"),
+    ("v2-bb5", "G124", 8, "Nge7", "Be7c6 Ga7a6 Rb5", "V2 after 4...Nge7"),
+    ("early-b5", "G130", 9, "Nb5", "Gd7d6 Rb5d6 Yd8", "Early Nb5 with the queen at home"),
+    ("cover", "G104", 18, "h5", "Gf6g4 Bh5g4 Yh2", "The h5-pawn supports the jump to g4"),
+    ("mate-in-one", "G104", 21, "Ne1", "Rc7h2 Bg4h2 Yf3", "The knight has left f3 and mate follows"),
+]
+
+
+def illustrate_guides(sources, check):
+    original = list(read_games((ROOT / "pgn/taimanov-sicilian-repertoire.pgn").read_text()))
+    for name, source, ply, san, marks, title in ILLUSTRATIONS:
+        if source.startswith("V1-"):
+            game = original[int(source[3:]) - 1]
+        else:
+            game = sources[source][0]
+        node = list(game.mainline())[ply - 1]
+        if source == "V1-03":  # 8.O-O-O is a variation to 8.f3.
+            node = list(game.mainline())[13]
+            node = node.variation(node.board().parse_san("O-O-O")).next()
+        assert node.ply() == ply and node.san() == san, (source, ply, node.san())
+        render_board(node.board(), name, title, marks.split(), source, check)
 
 
 def verify_examples(sources, studies):
@@ -206,7 +263,9 @@ def main():
     studies = [excerpt(*sources[item["game"]], item, i, check) for i, item in enumerate(items, 1)]
     verify_examples(sources, {g.headers["StudyId"]: g for g in studies})
     export(studies, "repertoire", check)
-    print(f"{len(games)} games, {len(studies)} study chapters and diagrams verified.")
+    illustrate_guides(sources, check)
+    print(f"{len(games)} games, {len(studies)} study chapters and "
+          f"{len(items) + len(ILLUSTRATIONS)} diagrams verified.")
 
 
 if __name__ == "__main__":
