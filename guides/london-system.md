@@ -202,22 +202,24 @@ The [finale discussion](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=670s) ackn
 
 ### Leave the bishop on f4 or play Bg3?
 
-After `6…Bd6`, White had exactly the same setup in both games. **Look at Black’s queenside knight.** Against mblaoc it was still on b8 because Black had played `…a6`. Against Gionabaldo2 it was already on c6.
+**Look at Black’s queenside knight.** White’s pieces were on exactly the same squares after `6…Bd6` in both games. Against mblaoc, Black had spent a move on `…a6` and the knight was still on b8. Aman left his bishop on f4. Against Gionabaldo2, the knight was already on c6 and Aman played his usual `Bg3`.
 
 | [Game 25 vs mblaoc](https://www.chess.com/game/live/50880602409) · **7.Bd3** | [Game 117 vs Gionabaldo2](https://www.chess.com/game/live/54499831195) · **7.Bg3** |
 | :---: | :---: |
 | <img src="assets/london-system/compare-bd3.svg" width="390" alt="After 7.Bd3, Black’s knight is on b8. White is ready to meet Bxf4 with exf4."/> | <img src="assets/london-system/compare-bg3.svg" width="390" alt="After 7.Bg3, Black’s knight is on c6. White is ready to meet Bxg3 with hxg3."/> |
 | **Leave the bishop on f4.** After `7…Bxf4 8.exf4`, the pawns on d4 and f4 both control e5. White can put a rook on the half-open e-file. | **Retreat to g3.** After `7…Bxg3 8.hxg3`, the rook on h1 looks straight at h7. The pawn on e3 still helps defend d4. |
-| [Part 5, 1:50 · Why he allows the trade](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=110s) · [2:11 · The e-file or e4](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=131s) | [Part 17, 1:55 · The main line](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=115s) · [Part 6, 1:43 · Why he likes the h-file](https://www.youtube.com/watch?v=PqFwbmSvm38&t=103s) |
+| [Part 5, 1:50 · Why he allows the trade](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=110s) · [2:11 · The e-file or e4](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=131s) | [Part 17, 1:40 · Watch Bg3](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=100s) · [1:55 · The main line](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=115s) · [Part 6, 1:43 · The h-file](https://www.youtube.com/watch?v=PqFwbmSvm38&t=103s) |
 
 The green arrows show how White **would** recapture. Neither opponent took the bishop. On the left, play continued `7…c4 8.Bc2 b5 9.Bxd6 Qxd6 10.e4`. On the right, Black castled and Aman developed his other bishop with `8.Bd3`.
 
-**Does playing Bd3 mean you’ve decided to leave the bishop on f4?** Listen to [Aman in Part 11, 1:30–1:55](https://www.youtube.com/watch?v=vyxK0vqxowo&t=90s). Against costalseas he’s already played Bd3. He explains that `…Nc6` would bring him back to his usual main line, where he’d play Bg3. You can see both possibilities in the series.
+**Can you play Bd3 now and decide about Bg3 later?** Yes. In [Part 11, 1:30–1:59](https://www.youtube.com/watch?v=vyxK0vqxowo&t=90s), Aman has already played Bd3. He explains that if Black plays `…Nc6`, he’ll be back in his usual main line and will retreat to g3. Two games reached exactly the same position after `7.c3`.
 
-- Against **costalseas**, Black played `7…Qc7`. Aman traded bishops and set up his knight on e5 with `8.Bxd6 Qxd6 9.Ne5 Nbd7 10.f4`.
-- Against **zatonoichi**, Black played `7…Nc6` in exactly the same position. Aman replied `8.Bg3`, just as he’d described. [Watch Part 13 at 53:05](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=3185s).
+- Against [costalseas](https://www.chess.com/game/live/52076442787), Black played `7…Qc7`. Aman traded bishops, put his knight on e5 and supported it with the f-pawn. Play continued `8.Bxd6 Qxd6 9.Ne5 Nbd7 10.f4`.
+- Against [zatonoichi](https://www.chess.com/game/live/52186865013), Black played `7…Nc6`. Aman replied `8.Bg3`, just as he’d described. [Watch Part 13 at 53:05](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=3185s).
 
-**A useful way to remember it.** On c6 the knight joins the c5-pawn in attacking d4. Keeping the e3-pawn at home gives d4 a second pawn defender. Aman chose `7.Bg3` all three times he faced the setup on the right (games 117, 118 and 125).
+**A way to remember the difference** is to count the attacks on d4. On c6 the knight joins the c5-pawn in attacking d4. If you play Bg3 and recapture with the h-pawn, both c3 and e3 still defend d4. Aman played `7.Bg3` in all three games where he faced the setup on the right (117, 118 and 125).
+
+**What if Black takes on g3?** In [game 38 against ramnath246](https://www.chess.com/game/live/50986784559), Aman played `7.Bg3 Bxg3 8.hxg3`. Even after the queens came off with `11…Qxd1+ 12.Rxd1`, White could still attack down the h-file. [Watch from Part 6, 54:30](https://www.youtube.com/watch?v=PqFwbmSvm38&t=3270s) as Aman takes on h7 with check, brings the other rook to h1 and wins with `26.Rh8+`.
 
 ### What changes when you play c4?
 

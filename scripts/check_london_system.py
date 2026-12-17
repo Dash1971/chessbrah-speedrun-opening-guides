@@ -153,6 +153,12 @@ def main():
         board.push_san(capture)
         board.push_san(recapture)
         assert board.is_valid()
+    # In game 38 the trade happened, and the h1-rook took on h7 after the queens came off.
+    attack = list(corpus[37].mainline())
+    assert [node.san() for node in attack[12:15]] == ["Bg3", "Bxg3", "hxg3"]
+    assert not attack[22].board().queens
+    assert attack[44].move.uci() == "h1h7" and attack[44].san() == "Rxh7+"
+    assert attack[48].san() == "Rdh1" and attack[-1].san() == "Rh8+"
     # Check both examples of the Part 11 choice, plus all transpositions at move seven.
     assert board_at(corpus[65], 13).fen() == board_at(corpus[85], 13).fen()
     for number, move, answer in [(66, "Qc7", "Bxd6"), (86, "Nc6", "Bg3")]:
