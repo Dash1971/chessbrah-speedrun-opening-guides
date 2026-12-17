@@ -95,8 +95,8 @@ As soon as the knight leaves f6, the bishop on g7 protects e5. From f4, the knig
 <a id="exchange"></a>
 
 <div>
-  <img src="assets/kings-indian-defense/diagram-05-exchange.svg" alt="Black to move after 12.Be3. Which bishop do you want? The knight attacks e2. If the other bishop takes it, your e-pawn recaptures and frees e5 for your remaining knight." width="480"/>
-  <p><strong>5. After 12.Be3. Which bishop do you want?</strong> The knight attacks e2. If the other bishop takes it, your e-pawn recaptures and frees e5 for your remaining knight. <a href="../sources/kings-indian-defense.md#g051">Game 51</a> · <a href="https://youtu.be/B4CQtns8Vpk?t=1887s">Part 9 at 31:27</a></p>
+  <img src="assets/kings-indian-defense/diagram-05-exchange.svg" alt="Black to move after 12.Be3. Which bishop do you want? The knight attacks the bishop on e2. If the bishop on e3 takes the knight, you can recapture with the e-pawn and free e5 for your other knight." width="480"/>
+  <p><strong>5. After 12.Be3. Which bishop do you want?</strong> The knight attacks the bishop on e2. If the bishop on e3 takes the knight, you can recapture with the e-pawn and free e5 for your other knight. <a href="../sources/kings-indian-defense.md#g051">Game 51</a> · <a href="https://youtu.be/B4CQtns8Vpk?t=1887s">Part 9 at 31:27</a></p>
 </div>
 
 After `12...Nf4`, White played `13.Bxf4` and Aman replied `13...exf4`. White has traded the one bishop that could challenge yours on the dark squares. Your other knight can now use e5.
@@ -265,8 +265,8 @@ The centre has taken on the shape of a Modern Benoni. White still has an impress
 <a id="overreach"></a>
 
 <div>
-  <img src="assets/kings-indian-defense/diagram-17-overreach.svg" alt="Black to move after 11.fxe5. Can you move the knight with a threat? The knight on g4 attacks e5, and leaving f6 uncovers a second attack from the bishop. The rook was already there." width="480"/>
-  <p><strong>17. After 11.fxe5. Can you move the knight with a threat?</strong> The knight on g4 attacks e5, and leaving f6 uncovers a second attack from the bishop. The rook was already there. <a href="../sources/kings-indian-defense.md#g052">Game 52</a> · <a href="https://youtu.be/B4CQtns8Vpk?t=3147s">Part 9 at 52:27</a></p>
+  <img src="assets/kings-indian-defense/diagram-17-overreach.svg" alt="Black to move after 11.fxe5. Can you move the knight with a threat? The knight attacks e5 from g4. Moving it off f6 lets the bishop on g7 attack e5 too. Count the rook on e8 and you have three attackers." width="480"/>
+  <p><strong>17. After 11.fxe5. Can you move the knight with a threat?</strong> The knight attacks e5 from g4. Moving it off f6 lets the bishop on g7 attack e5 too. Count the rook on e8 and you have three attackers. <a href="../sources/kings-indian-defense.md#g052">Game 52</a> · <a href="https://youtu.be/B4CQtns8Vpk?t=3147s">Part 9 at 52:27</a></p>
 </div>
 
 `11...Ng4 12.O-O Nxe5 13.Nxe5 Bxe5 14.Bc4`
@@ -336,8 +336,8 @@ Later in the same game a rook landed on e3. White had played h3. It’s tempting
 <a id="patience"></a>
 
 <div>
-  <img src="assets/kings-indian-defense/diagram-22-patience.svg" alt="Black to move after 17.Qd2. What would you improve before taking on h3? The first rook can take on h3 with check. Put the other rook on e8 so it can follow the first one down the file." width="480"/>
-  <p><strong>22. After 17.Qd2. What would you improve before taking on h3?</strong> The first rook can take on h3 with check. Put the other rook on e8 so it can follow the first one down the file. <a href="../sources/kings-indian-defense.md#g038">Game 38</a> · <a href="https://youtu.be/4qrQ0Oe3Ylk?t=1803s">Part 7 at 30:03</a></p>
+  <img src="assets/kings-indian-defense/diagram-22-patience.svg" alt="Black to move after 17.Qd2. What would you improve before taking on h3? After ...Bxh3 and gxh3, the rook on e3 can take on h3 with check. Play ...Rae8 first so the second rook can replace it on e3." width="480"/>
+  <p><strong>22. After 17.Qd2. What would you improve before taking on h3?</strong> After ...Bxh3 and gxh3, the rook on e3 can take on h3 with check. Play ...Rae8 first so the second rook can replace it on e3. <a href="../sources/kings-indian-defense.md#g038">Game 38</a> · <a href="https://youtu.be/4qrQ0Oe3Ylk?t=1803s">Part 7 at 30:03</a></p>
 </div>
 
 `17...Rae8 18.Rad1 Bxh3 19.gxh3 Rxh3+ 20.Kg2 Ree3`

@@ -3,6 +3,7 @@
 import argparse
 import io
 import json
+import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -160,7 +161,9 @@ def verify_study(games):
         assert h["ChapterName"].startswith(f"{i:02} ")
         original = by_url[h["Site"]]
         assert original.headers["White"] == h["White"]
+        assert original.headers["Black"] == h["Black"] and original.headers["Date"] == h["Date"]
         assert h["Video"] in chapter.end().comment
+        assert h["Video"].partition("?")[0] == original.headers["YouTubeURL"].partition("?")[0]
         moves = list(original.mainline_moves())
         board = original.board()
         for move in moves[:chapter.board().ply()]:
@@ -183,7 +186,34 @@ def verify_study(games):
     assert turns == 186
 
 
+def verify_notation(guide, games, chapters):
+    """Match numbered inline examples, including sidelines, to canonical SAN at that ply."""
+    positions = {}
+    for game in games + chapters:
+        stack = [(game, game.board())]
+        while stack:
+            node, board = stack.pop()
+            for child in node.variations:
+                key = (board.ply(), board.san(child.move))
+                positions.setdefault(key, []).append(child)
+                after = board.copy(stack=False)
+                after.push(child.move)
+                stack.append((child, after))
+    for example in re.findall(r"`(\d+\.[^`\n]+)`", guide):
+        number, dots = re.match(r"(\d+)(\.+)", example).groups()
+        ply = 2 * (int(number) - 1) + int(dots == "...")
+        moves = re.sub(r"\d+\.+", "", example).replace("?", "").split()
+        candidates = positions.get((ply, moves[0]), [])
+        for san in moves[1:]:
+            candidates = [child for parent in candidates for child in parent.variations
+                          if child.san() == san]
+        if not candidates:
+            raise ValueError(f"Unmatched guide line: {example}")
+
+
 def main():
+    if not __debug__:
+        raise RuntimeError("Run without -O so the position and source checks stay enabled.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     check = parser.parse_args().check
@@ -213,10 +243,15 @@ def main():
         guide = (ROOT / "guides" / f"{NAME}.md").read_text(encoding="utf-8")
         index = (SOURCE / f"{NAME}.md").read_text(encoding="utf-8")
         assert STUDY in guide
+        verify_notation(guide, games, chapters)
         for item in items:
             assert guide.count(f"assets/{NAME}/{item['diagram']}") == 1
+            if item["discussion"] is not None:
+                assert video(rows[item["game"] - 1], item["discussion"]) in guide
         for row in rows:
             assert row["url"] in index and row["replay"] in index
+            if row["board"]:
+                assert video(row, row["board"]["seconds"]) in index
     print("86 full games, 29 diagrams and excerpts, 48 interactive lessons verified.")
 
 

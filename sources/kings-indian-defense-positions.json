@@ -118,7 +118,7 @@
       "Ye3"
     ],
     "question": "Which bishop do you want?",
-    "caption": "The knight attacks e2. If the other bishop takes it, your e-pawn recaptures and frees e5 for your remaining knight.",
+    "caption": "The knight attacks the bishop on e2. If the bishop on e3 takes the knight, you can recapture with the e-pawn and free e5 for your other knight.",
     "discussion": 1887,
     "continuation": [
       "Nf4",
@@ -255,7 +255,7 @@
       "Qxd4+"
     ],
     "diagram": "diagram-09-pin.svg",
-    "lesson": "The queen that took the pawn on f4 has now been lost for a bishop. White could have defended differently earlier."
+    "lesson": "White gave up the queen for a bishop. Look back at the position before exf5. The pawn on e4 was blocking the black queen’s path from h4 to d4."
   },
   {
     "id": "closed",
@@ -397,7 +397,7 @@
       "axb4"
     ],
     "diagram": "diagram-14-a-file.svg",
-    "lesson": "The queen must do the job the a-pawn could not. White’s queen is about to become a target on b4.",
+    "lesson": "White can recover the pawn with Qxb4, but the queen will be exposed. Look for a knight fork that would hit both b4 and e1.",
     "analysis": [
       {
         "ply": 16,
@@ -408,6 +408,14 @@
           "Rxa1"
         ],
         "comment": "The rook on a1 is undefended once the a-file opens."
+      },
+      {
+        "ply": 16,
+        "moves": [
+          "b5",
+          "Nc5"
+        ],
+        "comment": "The pawn on b5 no longer controls c5. From c5 the knight attacks both the queen on b3 and the pawn on e4."
       }
     ]
   },
@@ -467,7 +475,7 @@
       "Bg4e5"
     ],
     "question": "Can you move the knight with a threat?",
-    "caption": "The knight on g4 attacks e5, and leaving f6 uncovers a second attack from the bishop. The rook was already there.",
+    "caption": "The knight attacks e5 from g4. Moving it off f6 lets the bishop on g7 attack e5 too. Count the rook on e8 and you have three attackers.",
     "discussion": 3147,
     "continuation": [
       "Ng4",
@@ -618,7 +626,7 @@
       "Yh3"
     ],
     "question": "What would you improve before taking on h3?",
-    "caption": "The first rook can take on h3 with check. Put the other rook on e8 so it can follow the first one down the file.",
+    "caption": "After ...Bxh3 and gxh3, the rook on e3 can take on h3 with check. Play ...Rae8 first so the second rook can replace it on e3.",
     "discussion": 1803,
     "continuation": [
       "Rae8",
@@ -703,10 +711,13 @@
       "Nh5",
       "Nxd7",
       "Nxf4",
-      "Bc2"
+      "Bc2",
+      "Nxg2+",
+      "Kf1",
+      "Bxd7"
     ],
     "diagram": "diagram-25-transposition.svg",
-    "lesson": "White saved the bishop. After the tempting Nxf8 instead, Black takes on d3 with check.",
+    "lesson": "Aman took on g2 with check before recovering the knight on d7. If White takes the knight on g2, look for another check with the queen on g5.",
     "analysis": [
       {
         "ply": 20,
@@ -715,6 +726,13 @@
           "Nxd3+"
         ],
         "comment": "The check is why Black has time to take another bishop."
+      },
+      {
+        "ply": 21,
+        "moves": [
+          "Bxd7"
+        ],
+        "comment": "You can take the knight straight away. In the game Aman first drew the king onto f1 with a check."
       }
     ]
   },

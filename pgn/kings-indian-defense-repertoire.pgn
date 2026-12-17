@@ -96,7 +96,7 @@
 [YouTubeTimestamp "31:27"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 51 against Alimousav. Recorded excerpt. https://www.chess.com/game/live/43014021767 Part 9 near 31:27 https://youtu.be/B4CQtns8Vpk?t=1887s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 Nbd7 7. O-O e5 8. dxe5 dxe5 9. Qc2 c6 10. Rd1 Qe8 11. b4 Nh5 12. Be3 { [%csl Ye3][%cal Gh5f4,Bf4e2] Which bishop do you want? } 12... Nf4 { The knight attacks e2. If the other bishop takes it, your e-pawn recaptures and frees e5 for your remaining knight. } 13. Bxf4 ( 13. Rd6 { Analysis. White can let Black take on e2 instead of immediately trading the dark-squared bishop. } ) 13... exf4 { White no longer has a dark-squared bishop. After the next knight trade, the bishop from g7 will occupy e5 itself. } *
+{ Game 51 against Alimousav. Recorded excerpt. https://www.chess.com/game/live/43014021767 Part 9 near 31:27 https://youtu.be/B4CQtns8Vpk?t=1887s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 Nbd7 7. O-O e5 8. dxe5 dxe5 9. Qc2 c6 10. Rd1 Qe8 11. b4 Nh5 12. Be3 { [%csl Ye3][%cal Gh5f4,Bf4e2] Which bishop do you want? } 12... Nf4 { The knight attacks the bishop on e2. If the bishop on e3 takes the knight, you can recapture with the e-pawn and free e5 for your other knight. } 13. Bxf4 ( 13. Rd6 { Analysis. White can let Black take on e2 instead of immediately trading the dark-squared bishop. } ) 13... exf4 { White no longer has a dark-squared bishop. After the next knight trade, the bishop from g7 will occupy e5 itself. } *
 
 [Event "A rook on the second rank"]
 [Site "Study excerpt"]
@@ -176,7 +176,7 @@
 [YouTubeTimestamp "61:32"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 71 against MN_Thiago_Ribeiro. Recorded excerpt. https://www.chess.com/game/live/43459182179 Part 12 near 61:32 https://youtu.be/oZ7B7_6M3d0?t=3692s } 1. d4 Nf6 2. Nf3 g6 3. c4 Bg7 4. Nc3 O-O 5. e4 d6 6. Bg5 h6 7. Be3 Nbd7 8. h3 e5 9. d5 Nh5 10. Qd2 Kh7 11. Be2 Nf4 { The queen on d2 can recapture on f4 after Bxf4 exf4. Black is playing for the dark squares. } 12. Bxf4 exf4 13. Qxf4 Ne5 14. O-O Bd7 15. Qd2 Nxf3+ 16. Bxf3 Qh4 17. Ne2 Be5 18. Bg4 Bxg4 19. f4 Bxe2 20. Qxe2 Bxf4 21. Rf3 Be5 22. Raf1 Kg7 23. b4 a5 24. b5 b6 25. a4 Rae8 26. Qe3 f5 27. exf5 { [%csl Re3][%cal Ge5d4,Bd4g1] Can you win the queen? } 27... Bd4 { From d4 the bishop pins the queen to the king. The queen on h4 protects the bishop across the fourth rank. } 28. f6+ Rxf6 29. Qxd4 Qxd4+ { The queen that took the pawn on f4 has now been lost for a bishop. White could have defended differently earlier. } *
+{ Game 71 against MN_Thiago_Ribeiro. Recorded excerpt. https://www.chess.com/game/live/43459182179 Part 12 near 61:32 https://youtu.be/oZ7B7_6M3d0?t=3692s } 1. d4 Nf6 2. Nf3 g6 3. c4 Bg7 4. Nc3 O-O 5. e4 d6 6. Bg5 h6 7. Be3 Nbd7 8. h3 e5 9. d5 Nh5 10. Qd2 Kh7 11. Be2 Nf4 { The queen on d2 can recapture on f4 after Bxf4 exf4. Black is playing for the dark squares. } 12. Bxf4 exf4 13. Qxf4 Ne5 14. O-O Bd7 15. Qd2 Nxf3+ 16. Bxf3 Qh4 17. Ne2 Be5 18. Bg4 Bxg4 19. f4 Bxe2 20. Qxe2 Bxf4 21. Rf3 Be5 22. Raf1 Kg7 23. b4 a5 24. b5 b6 25. a4 Rae8 26. Qe3 f5 27. exf5 { [%csl Re3][%cal Ge5d4,Bd4g1] Can you win the queen? } 27... Bd4 { From d4 the bishop pins the queen to the king. The queen on h4 protects the bishop across the fourth rank. } 28. f6+ Rxf6 29. Qxd4 Qxd4+ { White gave up the queen for a bishop. Look back at the position before exf5. The pawn on e4 was blocking the black queen’s path from h4 to d4. } *
 
 [Event "The bishop stays on h4"]
 [Site "Study excerpt"]
@@ -272,7 +272,7 @@
 [YouTubeTimestamp "23:45"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 25 against Cybrus. Recorded excerpt. https://www.chess.com/game/live/42412195627 Part 5 near 23:45 https://youtu.be/8UFM19j-hSE?t=1425s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e3 O-O 5. b4 d6 6. Qb3 e5 7. d5 Nbd7 8. e4 { [%csl Yc5][%cal Ga7a5,Ba5b4] Why doesn’t a3 save the b-pawn? } 8... a5 { After a3, a capture on b4 and a recapture with the a-pawn would leave the rook on a1 undefended on an open file. } 9. Be3 ( 9. a3 axb4 10. axb4 Rxa1 { Analysis. The rook on a1 is undefended once the a-file opens. } ) 9... axb4 { The queen must do the job the a-pawn could not. White’s queen is about to become a target on b4. } *
+{ Game 25 against Cybrus. Recorded excerpt. https://www.chess.com/game/live/42412195627 Part 5 near 23:45 https://youtu.be/8UFM19j-hSE?t=1425s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e3 O-O 5. b4 d6 6. Qb3 e5 7. d5 Nbd7 8. e4 { [%csl Yc5][%cal Ga7a5,Ba5b4] Why doesn’t a3 save the b-pawn? } 8... a5 { After a3, a capture on b4 and a recapture with the a-pawn would leave the rook on a1 undefended on an open file. } 9. Be3 ( 9. a3 axb4 10. axb4 Rxa1 { Analysis. The rook on a1 is undefended once the a-file opens. } ) ( 9. b5 Nc5 { Analysis. The pawn on b5 no longer controls c5. From c5 the knight attacks both the queen on b3 and the pawn on e4. } ) 9... axb4 { White can recover the pawn with Qxb4, but the queen will be exposed. Look for a knight fork that would hit both b4 and e1. } *
 
 [Event "The price of giving up c5"]
 [Site "Study excerpt"]
@@ -332,7 +332,7 @@
 [YouTubeTimestamp "52:27"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 52 against Evgeniy690. Recorded excerpt. https://www.chess.com/game/live/43015267613 Part 9 near 52:27 https://youtu.be/B4CQtns8Vpk?t=3147s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 { White can push e5 with support from f4. Black challenges d4 immediately and is ready to meet d5 with e6. } 7. d5 e6 8. Be2 exd5 9. cxd5 Re8 10. e5 dxe5 11. fxe5 { [%cal Gf6g4,Be8e5,Bg4e5] Can you move the knight with a threat? } 11... Ng4 { The knight on g4 attacks e5, and leaving f6 uncovers a second attack from the bishop. The rook was already there. } 12. O-O Nxe5 13. Nxe5 Bxe5 { The advanced e-pawn is gone and the bishop on e5 is pointing at h2. Check whether White can afford to leave a piece loose on the fourth rank. } *
+{ Game 52 against Evgeniy690. Recorded excerpt. https://www.chess.com/game/live/43015267613 Part 9 near 52:27 https://youtu.be/B4CQtns8Vpk?t=3147s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 { White can push e5 with support from f4. Black challenges d4 immediately and is ready to meet d5 with e6. } 7. d5 e6 8. Be2 exd5 9. cxd5 Re8 10. e5 dxe5 11. fxe5 { [%cal Gf6g4,Be8e5,Bg4e5] Can you move the knight with a threat? } 11... Ng4 { The knight attacks e5 from g4. Moving it off f6 lets the bishop on g7 attack e5 too. Count the rook on e8 and you have three attackers. } 12. O-O Nxe5 13. Nxe5 Bxe5 { The advanced e-pawn is gone and the bishop on e5 is pointing at h2. Check whether White can afford to leave a piece loose on the fourth rank. } *
 
 [Event "One queen move and two threats"]
 [Site "Study excerpt"]
@@ -432,7 +432,7 @@
 [YouTubeTimestamp "30:03"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 38 against pisafra. Recorded excerpt. https://www.chess.com/game/live/42839359781 Part 7 near 30:03 https://youtu.be/4qrQ0Oe3Ylk?t=1803s } 1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e4 Bg7 5. Nf3 O-O 6. c3 Re8 7. Bd3 d5 8. e5 fxe5 9. dxe5 Nc6 10. O-O Nxe5 11. Nxe5 Bxe5 12. Kh1 c6 13. Nd2 Bc7 14. h3 Qd6 15. f4 Re3 16. Nb3 Bd7 17. Qd2 { [%csl Yh3][%cal Ga8e8,Be3h3] What would you improve before taking on h3? } 17... Rae8 { The first rook can take on h3 with check. Put the other rook on e8 so it can follow the first one down the file. } 18. Rad1 Bxh3 19. gxh3 Rxh3+ 20. Kg2 Ree3 { The two rooks now protect each other on White’s third rank. The second rook made the sacrifice much easier to play. } *
+{ Game 38 against pisafra. Recorded excerpt. https://www.chess.com/game/live/42839359781 Part 7 near 30:03 https://youtu.be/4qrQ0Oe3Ylk?t=1803s } 1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e4 Bg7 5. Nf3 O-O 6. c3 Re8 7. Bd3 d5 8. e5 fxe5 9. dxe5 Nc6 10. O-O Nxe5 11. Nxe5 Bxe5 12. Kh1 c6 13. Nd2 Bc7 14. h3 Qd6 15. f4 Re3 16. Nb3 Bd7 17. Qd2 { [%csl Yh3][%cal Ga8e8,Be3h3] What would you improve before taking on h3? } 17... Rae8 { After ...Bxh3 and gxh3, the rook on e3 can take on h3 with check. Play ...Rae8 first so the second rook can replace it on e3. } 18. Rad1 Bxh3 19. gxh3 Rxh3+ 20. Kg2 Ree3 { The two rooks now protect each other on White’s third rank. The second rook made the sacrifice much easier to play. } *
 
 [Event "When a queen trade helps"]
 [Site "Study excerpt"]
@@ -492,7 +492,7 @@
 [YouTubeTimestamp "10:50"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 29 against chaviddan. Recorded excerpt. https://www.chess.com/game/live/42511214717 Part 6 near 10:50 https://youtu.be/LjHNDCaNiNg?t=650s } 1. e4 g6 2. d4 Bg7 3. Nf3 d6 4. c4 Nf6 5. Nc3 O-O 6. Bd3 Nbd7 7. Bf4 e5 8. dxe5 dxe5 9. Nxe5 { [%csl Ye5][%cal Gf6h5,Bh5f4] Which bishop can you attack with tempo? } 9... Nh5 { Move the knight to h5. If White grabs the knight on d7, take on f4 and attack the bishop on d3. } 10. Nxd7 Nxf4 11. Bc2 { White saved the bishop. After the tempting Nxf8 instead, Black takes on d3 with check. } ( 11. Nxf8 Nxd3+ { Analysis. The check is why Black has time to take another bishop. } ) *
+{ Game 29 against chaviddan. Recorded excerpt. https://www.chess.com/game/live/42511214717 Part 6 near 10:50 https://youtu.be/LjHNDCaNiNg?t=650s } 1. e4 g6 2. d4 Bg7 3. Nf3 d6 4. c4 Nf6 5. Nc3 O-O 6. Bd3 Nbd7 7. Bf4 e5 8. dxe5 dxe5 9. Nxe5 { [%csl Ye5][%cal Gf6h5,Bh5f4] Which bishop can you attack with tempo? } 9... Nh5 { Move the knight to h5. If White grabs the knight on d7, take on f4 and attack the bishop on d3. } 10. Nxd7 Nxf4 11. Bc2 ( 11. Nxf8 Nxd3+ { Analysis. The check is why Black has time to take another bishop. } ) 11... Nxg2+ ( 11... Bxd7 { Analysis. You can take the knight straight away. In the game Aman first drew the king onto f1 with a check. } ) 12. Kf1 Bxd7 { Aman took on g2 with check before recovering the knight on d7. If White takes the knight on g2, look for another check with the queen on g5. } *
 
 [Event "Pin the defender of d4"]
 [Site "Study excerpt"]

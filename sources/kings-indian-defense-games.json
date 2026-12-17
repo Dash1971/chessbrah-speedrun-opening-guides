@@ -35,7 +35,7 @@
     "board": null,
     "topic": "An early exception",
     "notes": {
-      "4": "Aman met e4 with e5 here. The opening is a Philidor Defense, so the usual pressure from g7 never arises in the opening."
+      "4": "Aman tried the Philidor here. With his pawn already on e5, he can bring the bishop to e7 and castle without playing ...g6."
     }
   },
   {
@@ -52,7 +52,7 @@
     },
     "topic": "Two jobs for one knight",
     "notes": {
-      "16": "The knight guards c7 against the fork and attacks the bishop on f4. White dealt with neither threat by taking on c5."
+      "16": "White threatened a fork on c7. From d5 the knight guards c7 and attacks the bishop on f4. Can White afford to spend a move taking back on c5?"
     }
   },
   {
@@ -69,7 +69,7 @@
     },
     "topic": "A second move for the bishop",
     "notes": {
-      "16": "The rook has vacated f8. The bishop goes back there so that it can reach g7 despite starting the game on e7."
+      "16": "Castling and ...Re8 cleared f8. The bishop that developed to e7 can now go back to f8 and reach g7 after ...g6."
     }
   },
   {
@@ -148,7 +148,7 @@
     },
     "topic": "Two loose bishops",
     "notes": {
-      "10": "The check also attacks a4 and g5. Blocking with Nc3 saves only the bishop on a4."
+      "10": "The queen checks along the diagonal to e1 and attacks both bishops. After Nc3 blocks the check and protects a4, which bishop is still loose?"
     }
   },
   {
@@ -210,7 +210,7 @@
     },
     "topic": "When the d-pawn advances",
     "notes": {
-      "16": "White pushed past e5. Look at the undefended e4 pawn before choosing a wing to attack."
+      "16": "White’s d-pawn used to guard e4 from d3. Now it’s on d5 and the knight on b1 is still at home. Who’s left to defend e4?"
     }
   },
   {
@@ -323,7 +323,7 @@
     "board": null,
     "topic": "Two knights against e4",
     "notes": {
-      "16": "Both knights attack e4. If the knight on f6 moves, the bishop on g7 can join in too."
+      "16": "Both knights attack e4. The pawn on d3 and the knight on c3 defend it. Count the defenders again after White plays d4."
     }
   },
   {
@@ -430,7 +430,7 @@
     "board": null,
     "topic": "Answer a wing attack",
     "notes": {
-      "10": "White has started with g4 and left the king in the middle. Black claims space while opening the c8 bishop's diagonal."
+      "10": "White has spent a move on g4 with the king still in the centre. Black takes space and opens the diagonal for the bishop on c8."
     }
   },
   {
@@ -503,7 +503,7 @@
     "board": null,
     "topic": "The familiar break",
     "notes": {
-      "14": "White's pawn on c3 limits the knight on c6. From d7 it supports e5 and keeps the queens apart."
+      "14": "White’s c3-pawn guards d4, so a knight on c6 would have a hard time getting there. From d7 the knight supports e5 and keeps the queens apart."
     }
   },
   {
@@ -581,7 +581,7 @@
     "board": null,
     "topic": "Which piece takes back?",
     "notes": {
-      "14": "White's queen recaptures on f3. The d4 pawn has lost a knight defender, so the next move brings a knight to c6."
+      "14": "After Qxf3 the knight that guarded d4 is gone. The bishop on d3 blocks the queen’s old line down the d-file. How can Black develop a piece and attack d4?"
     }
   },
   {
@@ -632,7 +632,7 @@
     },
     "topic": "The hole on d4",
     "notes": {
-      "20": "White's c-pawn is still at home and the knight occupies c3. A pawn cannot chase this knight away from d4 immediately."
+      "20": "The knight on d4 attacks the queen on f3. White can’t chase it with c3 because the other white knight occupies that square."
     }
   },
   {
@@ -789,7 +789,7 @@
     "board": null,
     "topic": "A closed centre",
     "notes": {
-      "24": "The queen has left d8 and the knight has gone to h5. When White takes, watch how Black recaptures to give the rook a half-open g-file."
+      "24": "After exf5, which pawn should take back? Aman chose the g-pawn. That gives him two pawns side by side on e5 and f5 and a half-open g-file."
     }
   },
   {
@@ -828,7 +828,7 @@
     "board": null,
     "topic": "Another Four Pawns Attack",
     "notes": {
-      "14": "White chose Be3 instead of d5. Trading on d4 brings the knight to a square where Black can attack it with e5."
+      "14": "After Nxd4 the knight and bishop will stand on d4 and e3. Watch how ...Ng4 chases the bishop before ...e5 attacks the knight."
     }
   },
   {
@@ -867,7 +867,7 @@
     "board": null,
     "topic": "A rook for the knight",
     "notes": {
-      "20": "The queen on f8 backs the rook on f7. Compare the same opening with a different ninth move by White in game 61."
+      "20": "The queen on f8 protected the rook on f7. Now the rook has taken on f3. If White plays gxf3, look down the f-file and find the bishop move that cuts off the king’s escape to g2."
     }
   },
   {
@@ -1119,7 +1119,7 @@
     "board": null,
     "topic": "Gain time against e3",
     "notes": {
-      "18": "The knight attacks the bishop on e3 and uncovers the bishop on g7. Check where that bishop will look if e5 moves."
+      "18": "The knight attacks the bishop on e3. Now that f6 is clear, the bishop on g7 guards e5. Which white pawn will it attack if the e5-pawn advances?"
     }
   },
   {
@@ -1163,7 +1163,7 @@
     "board": null,
     "topic": "The queen moves early",
     "notes": {
-      "14": "The queen steps off the d-file before Black plays e5. The bishop on d3 will have to reckon with e4."
+      "14": "The queen steps off the d-file before ...e5. If White lets the pawn reach e4, it will fork the bishop on d3 and the knight on f3."
     }
   },
   {
