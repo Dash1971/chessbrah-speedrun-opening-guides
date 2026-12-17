@@ -2,6 +2,8 @@
 
 **A practical White repertoire distilled from Chessbrah's 800–2000 speedrun**
 
+Playing Black? See [Aman’s King’s Indian Defense](kings-indian-defense.md) from the same speedrun.
+
 The King's Indian Attack is not a memorised forcing line. It is a way to reach the same family of positions against many Black setups: White builds a compact centre with `e4` and `d3`, fianchettos with `g3` and `Bg2`, develops the knights to f3 and d2, castles, and then prepares a kingside expansion with `h3`, `Kh2`, `Nh4`, and `f4`.
 
 Aman's speedrun makes the system deliberately repetitive. The value is not that every move is objectively best in every position; it is that the same piece placement, pawn breaks, and tactical questions recur often enough to become practical habits. Across 12 episodes and 88 supplied White games, the durable lesson is: **finish a safe shell, stop Black's central counterplay, then attack on the side where Black's king actually lives.**
