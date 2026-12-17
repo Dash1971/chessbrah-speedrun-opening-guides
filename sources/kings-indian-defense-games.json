@@ -1,0 +1,1224 @@
+[
+  {
+    "game": 1,
+    "white": "MTPEB",
+    "url": "https://www.chess.com/game/live/41911777589",
+    "replay": "https://lichess.org/study/DlBOIurc/E7lyL7hv",
+    "board": null,
+    "topic": "Pressure on f7",
+    "notes": {
+      "8": "The queen on f3 and bishop on c4 both attack f7. The knight blocks the queen's line and makes castling possible."
+    }
+  },
+  {
+    "game": 2,
+    "white": "jtesuque13",
+    "url": "https://www.chess.com/game/live/41912338025",
+    "replay": "https://lichess.org/study/DlBOIurc/SU36KQwd",
+    "board": {
+      "part": 1,
+      "video": "VY8ASpIIHYw",
+      "seconds": 710,
+      "ply": 14,
+      "samples": 26
+    },
+    "topic": "A central retreat",
+    "notes": {
+      "14": "The knight steps into the centre. If the bishop takes it on d5, the queen can take back."
+    }
+  },
+  {
+    "game": 3,
+    "white": "crispy_tea",
+    "url": "https://www.chess.com/game/live/41912388315",
+    "replay": "https://lichess.org/study/DlBOIurc/3vpDTRby",
+    "board": null,
+    "topic": "An early exception",
+    "notes": {
+      "4": "Aman met e4 with e5 here. The opening is a Philidor Defense, so the usual pressure from g7 never arises in the opening."
+    }
+  },
+  {
+    "game": 4,
+    "white": "shomaklein",
+    "url": "https://www.chess.com/game/live/41915334909",
+    "replay": "https://lichess.org/study/DlBOIurc/NF3PkUD7",
+    "board": {
+      "part": 1,
+      "video": "VY8ASpIIHYw",
+      "seconds": 2310,
+      "ply": 12,
+      "samples": 13
+    },
+    "topic": "Two jobs for one knight",
+    "notes": {
+      "16": "The knight guards c7 against the fork and attacks the bishop on f4. White dealt with neither threat by taking on c5."
+    }
+  },
+  {
+    "game": 5,
+    "white": "gandangdyosa",
+    "url": "https://www.chess.com/game/live/41915953987",
+    "replay": "https://lichess.org/study/DlBOIurc/7RL1seRw",
+    "board": {
+      "part": 1,
+      "video": "VY8ASpIIHYw",
+      "seconds": 3030,
+      "ply": 12,
+      "samples": 21
+    },
+    "topic": "A second move for the bishop",
+    "notes": {
+      "16": "The rook has vacated f8. The bishop goes back there so that it can reach g7 despite starting the game on e7."
+    }
+  },
+  {
+    "game": 6,
+    "white": "kikiriki25",
+    "url": "https://www.chess.com/game/live/41916566231",
+    "replay": "https://lichess.org/study/DlBOIurc/GOdQ3URk",
+    "board": null,
+    "topic": "Keep the pawns together",
+    "notes": {
+      "12": "The knight from d7 takes back on f6. The g-pawn can still advance to make a home for the bishop."
+    }
+  },
+  {
+    "game": 7,
+    "white": "Damah3",
+    "url": "https://www.chess.com/game/live/41917126801",
+    "replay": "https://lichess.org/study/DlBOIurc/Jg10QbDx",
+    "board": {
+      "part": 2,
+      "video": "7DHVs24fjic",
+      "seconds": 450,
+      "ply": 12,
+      "samples": 27
+    },
+    "topic": "A blocked diagonal",
+    "notes": {
+      "14": "The knight on f3 blocks the bishop on g2. White has no knight on c3 to take back."
+    }
+  },
+  {
+    "game": 8,
+    "white": "Kilo-23",
+    "url": "https://www.chess.com/game/live/41917175127",
+    "replay": "https://lichess.org/study/DlBOIurc/ppdGvrih",
+    "board": {
+      "part": 2,
+      "video": "7DHVs24fjic",
+      "seconds": 780,
+      "ply": 12,
+      "samples": 16
+    },
+    "topic": "An en passant capture",
+    "notes": {
+      "14": "White took on e6 en passant. The recapture develops the bishop on c8 and removes White's advanced d-pawn."
+    }
+  },
+  {
+    "game": 9,
+    "white": "astraunauts",
+    "url": "https://www.chess.com/game/live/41919531267",
+    "replay": "https://lichess.org/study/DlBOIurc/3tQZiXpZ",
+    "board": {
+      "part": 2,
+      "video": "7DHVs24fjic",
+      "seconds": 2470,
+      "ply": 12,
+      "samples": 11
+    },
+    "topic": "Fork on d5",
+    "notes": {
+      "14": "The knight on e4 and the bishop on c4 are both attacked. Watch what happens to the knight after White castles."
+    }
+  },
+  {
+    "game": 10,
+    "white": "bars31",
+    "url": "https://www.chess.com/game/live/41919569459",
+    "replay": "https://lichess.org/study/DlBOIurc/nhjQvCdV",
+    "board": {
+      "part": 2,
+      "video": "7DHVs24fjic",
+      "seconds": 2600,
+      "ply": 12,
+      "samples": 17
+    },
+    "topic": "Two loose bishops",
+    "notes": {
+      "10": "The check also attacks a4 and g5. Blocking with Nc3 saves only the bishop on a4."
+    }
+  },
+  {
+    "game": 11,
+    "white": "jboorice22",
+    "url": "https://www.chess.com/game/live/41996323581",
+    "replay": "https://lichess.org/study/DlBOIurc/VpykZ16i",
+    "board": {
+      "part": 3,
+      "video": "0bWVf-0QRH8",
+      "seconds": 400,
+      "ply": 14,
+      "samples": 44
+    },
+    "topic": "An exposed king",
+    "notes": {
+      "10": "Black has lost the right to castle, but White has given up a bishop. The king steps back before the h-pawn chases the knight."
+    }
+  },
+  {
+    "game": 12,
+    "white": "vireshmsinha",
+    "url": "https://www.chess.com/game/live/41996404819",
+    "replay": "https://lichess.org/study/DlBOIurc/1VoqM5az",
+    "board": null,
+    "topic": "An open diagonal",
+    "notes": {
+      "16": "After the exchanges on e4, look along the diagonal from g7 to a1. When the knight leaves c3 to recapture, it clears the diagonal to the rook."
+    }
+  },
+  {
+    "game": 13,
+    "white": "coop7774",
+    "url": "https://www.chess.com/game/live/41996998791",
+    "replay": "https://lichess.org/study/DlBOIurc/5LVs78gW",
+    "board": {
+      "part": 3,
+      "video": "0bWVf-0QRH8",
+      "seconds": 850,
+      "ply": 14,
+      "samples": 66
+    },
+    "topic": "The missing knight",
+    "notes": {
+      "8": "The knight on f3 supports d4. It cannot defend e4, and the other knight is still on b1."
+    }
+  },
+  {
+    "game": 14,
+    "white": "luisblumenfeld",
+    "url": "https://www.chess.com/game/live/41998752523",
+    "replay": "https://lichess.org/study/DlBOIurc/ZlXatB5R",
+    "board": {
+      "part": 3,
+      "video": "0bWVf-0QRH8",
+      "seconds": 2160,
+      "ply": 12,
+      "samples": 63
+    },
+    "topic": "When the d-pawn advances",
+    "notes": {
+      "16": "White pushed past e5. Look at the undefended e4 pawn before choosing a wing to attack."
+    }
+  },
+  {
+    "game": 15,
+    "white": "DiegoFedericoC",
+    "url": "https://www.chess.com/game/live/41999368415",
+    "replay": "https://lichess.org/study/DlBOIurc/rwV5Bo1n",
+    "board": {
+      "part": 3,
+      "video": "0bWVf-0QRH8",
+      "seconds": 2870,
+      "ply": 13,
+      "samples": 33
+    },
+    "topic": "Answer a threat with a capture",
+    "notes": {
+      "10": "White attacked the knight on c6. Taking on e5 moves it to safety and removes the advanced pawn."
+    }
+  },
+  {
+    "game": 16,
+    "white": "WillLose4Whiskey",
+    "url": "https://www.chess.com/game/live/42001793811",
+    "replay": "https://lichess.org/study/DlBOIurc/JmV4REtO",
+    "board": {
+      "part": 3,
+      "video": "0bWVf-0QRH8",
+      "seconds": 4410,
+      "ply": 12,
+      "samples": 53
+    },
+    "topic": "Pressure against d4",
+    "notes": {
+      "12": "White spent time on h3 and b3. Black can challenge d4 before the bishop reaches b2."
+    }
+  },
+  {
+    "game": 17,
+    "white": "RGOG",
+    "url": "https://www.chess.com/game/live/42073214707",
+    "replay": "https://lichess.org/study/DlBOIurc/lDoY9kLv",
+    "board": {
+      "part": 4,
+      "video": "OMzyseJXAtI",
+      "seconds": 70,
+      "ply": 14,
+      "samples": 40
+    },
+    "topic": "Check the defenders",
+    "notes": {
+      "10": "White's bishops look active. Neither defends e4, and the knight on b1 has yet to move."
+    }
+  },
+  {
+    "game": 18,
+    "white": "LaurensHeijs",
+    "url": "https://www.chess.com/game/live/42073784273",
+    "replay": "https://lichess.org/study/DlBOIurc/VaC0dMsM",
+    "board": {
+      "part": 4,
+      "video": "OMzyseJXAtI",
+      "seconds": 510,
+      "ply": 12,
+      "samples": 41
+    },
+    "topic": "Doubled pawns and an open file",
+    "notes": {
+      "16": "The rook can use e8. The f6 pawn will support a knight on e5 before stepping forward to release the bishop."
+    }
+  },
+  {
+    "game": 19,
+    "white": "Mu_khalid44",
+    "url": "https://www.chess.com/game/live/42074962945",
+    "replay": "https://lichess.org/study/DlBOIurc/WFU6NqEy",
+    "board": {
+      "part": 4,
+      "video": "OMzyseJXAtI",
+      "seconds": 1010,
+      "ply": 16,
+      "samples": 4
+    },
+    "topic": "Open d-file",
+    "notes": {
+      "10": "The d-pawns have traded on e5 and the knight is still on b8. The queens can come off with check."
+    }
+  },
+  {
+    "game": 20,
+    "white": "Fatah19344",
+    "url": "https://www.chess.com/game/live/42074985563",
+    "replay": "https://lichess.org/study/DlBOIurc/y8scVNpZ",
+    "board": {
+      "part": 4,
+      "video": "OMzyseJXAtI",
+      "seconds": 1180,
+      "ply": 20,
+      "samples": 38
+    },
+    "topic": "Pin the defender",
+    "notes": {
+      "16": "The knight on f3 holds d4 and e5 together. The pin gives Black time to remove it."
+    }
+  },
+  {
+    "game": 21,
+    "white": "Welcome2try",
+    "url": "https://www.chess.com/game/live/42075602669",
+    "replay": "https://lichess.org/study/DlBOIurc/JbQuXpB3",
+    "board": null,
+    "topic": "Two knights against e4",
+    "notes": {
+      "16": "Both knights attack e4. If the knight on f6 moves, the bishop on g7 can join in too."
+    }
+  },
+  {
+    "game": 22,
+    "white": "miltonmucosa",
+    "url": "https://www.chess.com/game/live/42077405385",
+    "replay": "https://lichess.org/study/DlBOIurc/n6wVl5dE",
+    "board": {
+      "part": 4,
+      "video": "OMzyseJXAtI",
+      "seconds": 2290,
+      "ply": 12,
+      "samples": 21
+    },
+    "topic": "A counterattack in the centre",
+    "notes": {
+      "16": "The pawn attacks the bishop on c4. Meanwhile the knight on e4 is close enough to take the g5 pawn."
+    }
+  },
+  {
+    "game": 23,
+    "white": "gavmcbride",
+    "url": "https://www.chess.com/game/live/42410377707",
+    "replay": "https://lichess.org/study/DlBOIurc/DE2m6xus",
+    "board": {
+      "part": 5,
+      "video": "8UFM19j-hSE",
+      "seconds": 670,
+      "ply": 12,
+      "samples": 28
+    },
+    "topic": "A knight from d2",
+    "notes": {
+      "14": "It makes no difference that this knight started on d2 instead of c3. On e4 it can be forked with the bishop on c4."
+    }
+  },
+  {
+    "game": 24,
+    "white": "Ibylatif9",
+    "url": "https://www.chess.com/game/live/42411580949",
+    "replay": "https://lichess.org/study/DlBOIurc/pwpJAZso",
+    "board": {
+      "part": 5,
+      "video": "8UFM19j-hSE",
+      "seconds": 1020,
+      "ply": 15,
+      "samples": 36
+    },
+    "topic": "Escape the pin",
+    "notes": {
+      "20": "The bishop on h4 lost its grip on the knight when the queen moved. Now a trade on d5 can clear f6 for the f-pawn."
+    }
+  },
+  {
+    "game": 25,
+    "white": "Cybrus",
+    "url": "https://www.chess.com/game/live/42412195627",
+    "replay": "https://lichess.org/study/DlBOIurc/ddJ9InNd",
+    "board": {
+      "part": 5,
+      "video": "8UFM19j-hSE",
+      "seconds": 1420,
+      "ply": 14,
+      "samples": 22
+    },
+    "topic": "Win the c5 square",
+    "notes": {
+      "16": "If a3 axb4 axb4, Black has Rxa1. The pawn on b4 cannot count on its neighbour for protection."
+    }
+  },
+  {
+    "game": 26,
+    "white": "NHillbom",
+    "url": "https://www.chess.com/game/live/42412738311",
+    "replay": "https://lichess.org/study/DlBOIurc/2Wb83stP",
+    "board": {
+      "part": 5,
+      "video": "8UFM19j-hSE",
+      "seconds": 1660,
+      "ply": 14,
+      "samples": 44
+    },
+    "topic": "A knight for a bishop",
+    "notes": {
+      "28": "Without the knight on f3, White will find it harder to challenge a black knight that reaches d4."
+    }
+  },
+  {
+    "game": 27,
+    "white": "Mano007",
+    "url": "https://www.chess.com/game/live/42414060867",
+    "replay": "https://lichess.org/study/DlBOIurc/OoC9hZI4",
+    "board": null,
+    "topic": "The centre closes",
+    "notes": {
+      "18": "White's d5 pawn leaves little room in the middle. The knight frees the f-pawn and heads towards f4."
+    }
+  },
+  {
+    "game": 28,
+    "white": "Krono13",
+    "url": "https://www.chess.com/game/live/42415750819",
+    "replay": "https://lichess.org/study/DlBOIurc/e5ohORbq",
+    "board": null,
+    "topic": "Answer a wing attack",
+    "notes": {
+      "10": "White has started with g4 and left the king in the middle. Black claims space while opening the c8 bishop's diagonal."
+    }
+  },
+  {
+    "game": 29,
+    "white": "chaviddan",
+    "url": "https://www.chess.com/game/live/42511214717",
+    "replay": "https://lichess.org/study/DlBOIurc/PbUQnM7m",
+    "board": {
+      "part": 6,
+      "video": "LjHNDCaNiNg",
+      "seconds": 600,
+      "ply": 13,
+      "samples": 56
+    },
+    "topic": "An unexpected target",
+    "notes": {
+      "18": "The bishop on f4 is loose. From f4 the knight will attack the second bishop on d3."
+    }
+  },
+  {
+    "game": 30,
+    "white": "xxcbaileyxx",
+    "url": "https://www.chess.com/game/live/42511811907",
+    "replay": "https://lichess.org/study/DlBOIurc/i3cNsD4M",
+    "board": {
+      "part": 6,
+      "video": "LjHNDCaNiNg",
+      "seconds": 1180,
+      "ply": 13,
+      "samples": 55
+    },
+    "topic": "A knight inside White's position",
+    "notes": {
+      "24": "The c6 knight jumps into d4. Compare this with the games where White has a pawn on c3 to keep it out."
+    }
+  },
+  {
+    "game": 31,
+    "white": "Borismitopov",
+    "url": "https://www.chess.com/game/live/42512994187",
+    "replay": "https://lichess.org/study/DlBOIurc/90trm8RR",
+    "board": {
+      "part": 6,
+      "video": "LjHNDCaNiNg",
+      "seconds": 1770,
+      "ply": 15,
+      "samples": 73
+    },
+    "topic": "Opposite wings",
+    "notes": {
+      "22": "White has advanced the a- and b-pawns. The king has stepped off g8 and the knight has made room for Black's reply."
+    }
+  },
+  {
+    "game": 32,
+    "white": "EliGutierrezBriseno",
+    "url": "https://www.chess.com/game/live/42514732783",
+    "replay": "https://lichess.org/study/DlBOIurc/3dOUpjhq",
+    "board": null,
+    "topic": "Open the centre",
+    "notes": {
+      "14": "The rook on e8 is already looking at e4. The d-pawn adds pressure while White's king is still on e1."
+    }
+  },
+  {
+    "game": 33,
+    "white": "jprn1144",
+    "url": "https://www.chess.com/game/live/42515944525",
+    "replay": "https://lichess.org/study/DlBOIurc/WuMtRgA2",
+    "board": null,
+    "topic": "The familiar break",
+    "notes": {
+      "14": "White's pawn on c3 limits the knight on c6. From d7 it supports e5 and keeps the queens apart."
+    }
+  },
+  {
+    "game": 34,
+    "white": "mk361",
+    "url": "https://www.chess.com/game/live/42516558545",
+    "replay": "https://lichess.org/study/DlBOIurc/1fm5HFXQ",
+    "board": null,
+    "topic": "Only one move",
+    "notes": {
+      "2": "The score ends here. It tells us how Aman answered e4, but nothing about the intended continuation."
+    }
+  },
+  {
+    "game": 35,
+    "white": "Clark0509",
+    "url": "https://www.chess.com/game/live/42835743567",
+    "replay": "https://lichess.org/study/DlBOIurc/YKwisg5l",
+    "board": null,
+    "topic": "The f-pawn takes",
+    "notes": {
+      "14": "White exchanged the f-pawn for Black's e-pawn. Compare the half-open f-file for White with the central foothold Black keeps on e5."
+    }
+  },
+  {
+    "game": 36,
+    "white": "Tayfun4",
+    "url": "https://www.chess.com/game/live/42837067865",
+    "replay": "https://lichess.org/study/DlBOIurc/p2m0iAJm",
+    "board": {
+      "part": 7,
+      "video": "4qrQ0Oe3Ylk",
+      "seconds": 1220,
+      "ply": 20,
+      "samples": 39
+    },
+    "topic": "Win back a piece",
+    "notes": {
+      "14": "White gave up the bishop with Bxd5. Compare game 46, where the bishop retreats and Black takes the knight instead."
+    }
+  },
+  {
+    "game": 37,
+    "white": "IvanDashchenko",
+    "url": "https://www.chess.com/game/live/42838734113",
+    "replay": "https://lichess.org/study/DlBOIurc/vz9pIXJ9",
+    "board": null,
+    "topic": "The bishop retreats",
+    "notes": {
+      "16": "White kept the bishop on b3. Black recovers the piece by taking the knight on e4."
+    }
+  },
+  {
+    "game": 38,
+    "white": "pisafra",
+    "url": "https://www.chess.com/game/live/42839359781",
+    "replay": "https://lichess.org/study/DlBOIurc/eJ8t5l7K",
+    "board": {
+      "part": 7,
+      "video": "4qrQ0Oe3Ylk",
+      "seconds": 1680,
+      "ply": 21,
+      "samples": 38
+    },
+    "topic": "One more attacker",
+    "notes": {
+      "34": "The rook is ready to replace its partner on e3 after a sacrifice on h3. Calculate both rook moves before sacrificing."
+    }
+  },
+  {
+    "game": 39,
+    "white": "Sinbadlivz",
+    "url": "https://www.chess.com/game/live/42841261363",
+    "replay": "https://lichess.org/study/DlBOIurc/EwRAn88Z",
+    "board": null,
+    "topic": "Which piece takes back?",
+    "notes": {
+      "14": "White's queen recaptures on f3. The d4 pawn has lost a knight defender, so the next move brings a knight to c6."
+    }
+  },
+  {
+    "game": 40,
+    "white": "merlinextralight",
+    "url": "https://www.chess.com/game/live/42843051147",
+    "replay": "https://lichess.org/study/DlBOIurc/inWf50qW",
+    "board": {
+      "part": 7,
+      "video": "4qrQ0Oe3Ylk",
+      "seconds": 3260,
+      "ply": 14,
+      "samples": 35
+    },
+    "topic": "An early queen and bishop",
+    "notes": {
+      "10": "The queen on d2 backs the bishop on e3. Chasing the bishop to f4 lets Black attack it again with e5."
+    }
+  },
+  {
+    "game": 41,
+    "white": "marvinious",
+    "url": "https://www.chess.com/game/live/42844778657",
+    "replay": "https://lichess.org/study/DlBOIurc/kkCqFf0g",
+    "board": {
+      "part": 8,
+      "video": "SOEr0eZbqKE",
+      "seconds": 610,
+      "ply": 21,
+      "samples": 26
+    },
+    "topic": "Replacing the central pawns",
+    "notes": {
+      "14": "White has used the c- and f-pawns to rebuild the centre. The knight attacks both pawns that remain."
+    }
+  },
+  {
+    "game": 42,
+    "white": "crispyde",
+    "url": "https://www.chess.com/game/live/42844871461",
+    "replay": "https://lichess.org/study/DlBOIurc/nILvaoJ1",
+    "board": {
+      "part": 8,
+      "video": "SOEr0eZbqKE",
+      "seconds": 920,
+      "ply": 17,
+      "samples": 49
+    },
+    "topic": "The hole on d4",
+    "notes": {
+      "20": "White's c-pawn is still at home and the knight occupies c3. A pawn cannot chase this knight away from d4 immediately."
+    }
+  },
+  {
+    "game": 43,
+    "white": "tufan1466",
+    "url": "https://www.chess.com/game/live/42846651907",
+    "replay": "https://lichess.org/study/DlBOIurc/v8pa08Eg",
+    "board": null,
+    "topic": "Develop with pressure",
+    "notes": {
+      "14": "The bishop on g4 pins the knight to the queen. The new knight attacks the pawn that knight is supposed to defend."
+    }
+  },
+  {
+    "game": 44,
+    "white": "montanul",
+    "url": "https://www.chess.com/game/live/42847854497",
+    "replay": "https://lichess.org/study/DlBOIurc/rJwWGHmZ",
+    "board": {
+      "part": 8,
+      "video": "SOEr0eZbqKE",
+      "seconds": 2290,
+      "ply": 13,
+      "samples": 33
+    },
+    "topic": "Trade queens under attack",
+    "notes": {
+      "18": "The h-file stayed closed. With the queens off and White's king on d1, the pawn on h5 is much less dangerous."
+    }
+  },
+  {
+    "game": 45,
+    "white": "Donotafraid",
+    "url": "https://www.chess.com/game/live/42848450237",
+    "replay": "https://lichess.org/study/DlBOIurc/n4prg5aR",
+    "board": {
+      "part": 8,
+      "video": "SOEr0eZbqKE",
+      "seconds": 2810,
+      "ply": 15,
+      "samples": 30
+    },
+    "topic": "A different recapture",
+    "notes": {
+      "14": "White already has a pawn on f4. After gxf3 the two f-pawns are doubled. Look for the exposed d4 pawn when the knight has gone."
+    }
+  },
+  {
+    "game": 46,
+    "white": "SamTheEagle76",
+    "url": "https://www.chess.com/game/live/43008611169",
+    "replay": "https://lichess.org/study/DlBOIurc/KXq0i79E",
+    "board": {
+      "part": 9,
+      "video": "B4CQtns8Vpk",
+      "seconds": 100,
+      "ply": 20,
+      "samples": 46
+    },
+    "topic": "White keeps both bishops",
+    "notes": {
+      "16": "White saved the bishop with Bd3. After Bxe4, use the knight on c6 and the bishop on g7 against d4."
+    }
+  },
+  {
+    "game": 47,
+    "white": "santiago2227",
+    "url": "https://www.chess.com/game/live/43009246151",
+    "replay": "https://lichess.org/study/DlBOIurc/YODkMfGq",
+    "board": {
+      "part": 9,
+      "video": "B4CQtns8Vpk",
+      "seconds": 660,
+      "ply": 14,
+      "samples": 47
+    },
+    "topic": "A clear path to b2",
+    "notes": {
+      "14": "The knight on f6 has been traded. The bishop that recaptured there can now reach b2 in a single move."
+    }
+  },
+  {
+    "game": 48,
+    "white": "karikozhambu",
+    "url": "https://www.chess.com/game/live/43009838187",
+    "replay": "https://lichess.org/study/DlBOIurc/nMpLXVSf",
+    "board": null,
+    "topic": "The knight escapes",
+    "notes": {
+      "16": "The knight has left e4 for c5. That leaves the bishop on c4 as the other target of the fork."
+    }
+  },
+  {
+    "game": 49,
+    "white": "JoyRdBeast",
+    "url": "https://www.chess.com/game/live/43012164211",
+    "replay": "https://lichess.org/study/DlBOIurc/6fhBfCfZ",
+    "board": null,
+    "topic": "The same centre again",
+    "notes": {
+      "16": "The knight on f3 defends both pawns. This time White meets the pin with Bb5, pinning the knight on c6 to the king."
+    }
+  },
+  {
+    "game": 50,
+    "white": "GaryJaz",
+    "url": "https://www.chess.com/game/live/43013386229",
+    "replay": "https://lichess.org/study/DlBOIurc/UlYhxKqz",
+    "board": null,
+    "topic": "Gain time against a knight",
+    "notes": {
+      "20": "The pawn on e4 attacks f3. Before moving the knight, White has to consider where the bishop on h4 will go."
+    }
+  },
+  {
+    "game": 51,
+    "white": "Alimousav",
+    "url": "https://www.chess.com/game/live/43014021767",
+    "replay": "https://lichess.org/study/DlBOIurc/Cy1FbErE",
+    "board": {
+      "part": 9,
+      "video": "B4CQtns8Vpk",
+      "seconds": 1820,
+      "ply": 16,
+      "samples": 36
+    },
+    "topic": "Trade for the dark squares",
+    "notes": {
+      "24": "The knight attacks the bishop on e2 and invites the other bishop to take it. The recapture clears e5 for Black's pieces."
+    }
+  },
+  {
+    "game": 52,
+    "white": "Evgeniy690",
+    "url": "https://www.chess.com/game/live/43015267613",
+    "replay": "https://lichess.org/study/DlBOIurc/giQnGRdJ",
+    "board": {
+      "part": 9,
+      "video": "B4CQtns8Vpk",
+      "seconds": 3140,
+      "ply": 15,
+      "samples": 17
+    },
+    "topic": "Four Pawns Attack",
+    "notes": {
+      "12": "White can push e5 with support from f4. Black challenges d4 immediately and is ready to meet d5 with e6."
+    }
+  },
+  {
+    "game": 53,
+    "white": "Stokmel",
+    "url": "https://www.chess.com/game/live/43017054743",
+    "replay": "https://lichess.org/study/DlBOIurc/2Y8j3Bpy",
+    "board": null,
+    "topic": "A closed centre",
+    "notes": {
+      "24": "The queen has left d8 and the knight has gone to h5. When White takes, watch how Black recaptures to give the rook a half-open g-file."
+    }
+  },
+  {
+    "game": 54,
+    "white": "olimacanorav",
+    "url": "https://www.chess.com/game/live/43018726033",
+    "replay": "https://lichess.org/study/DlBOIurc/zSS1z0g8",
+    "board": null,
+    "topic": "A different central break",
+    "notes": {
+      "20": "With the knight back on e2, Black advances the d-pawn and challenges the pawn on e4 directly."
+    }
+  },
+  {
+    "game": 55,
+    "white": "petru1346",
+    "url": "https://www.chess.com/game/live/43019352735",
+    "replay": "https://lichess.org/study/DlBOIurc/ruWk8pLd",
+    "board": {
+      "part": 10,
+      "video": "LkSzlala8EE",
+      "seconds": 970,
+      "ply": 16,
+      "samples": 35
+    },
+    "topic": "Which knight takes?",
+    "notes": {
+      "20": "The knight from g4 takes on e5. Its partner stays between the queens on the open d-file."
+    }
+  },
+  {
+    "game": 56,
+    "white": "lossmoose",
+    "url": "https://www.chess.com/game/live/43020566811",
+    "replay": "https://lichess.org/study/DlBOIurc/7FQ6V7Qy",
+    "board": null,
+    "topic": "Another Four Pawns Attack",
+    "notes": {
+      "14": "White chose Be3 instead of d5. Trading on d4 brings the knight to a square where Black can attack it with e5."
+    }
+  },
+  {
+    "game": 57,
+    "white": "Babi1955",
+    "url": "https://www.chess.com/game/live/43021246043",
+    "replay": "https://lichess.org/study/DlBOIurc/4h8jMX4l",
+    "board": null,
+    "topic": "Check the pawn on c2",
+    "notes": {
+      "12": "The f-pawn has advanced, but the c-pawn is still at home. White can answer this challenge with c3."
+    }
+  },
+  {
+    "game": 58,
+    "white": "NASER_1969",
+    "url": "https://www.chess.com/game/live/43021843635",
+    "replay": "https://lichess.org/study/DlBOIurc/TYNMYEbh",
+    "board": {
+      "part": 10,
+      "video": "LkSzlala8EE",
+      "seconds": 2160,
+      "ply": 13,
+      "samples": 69
+    },
+    "topic": "A central counterattack",
+    "notes": {
+      "20": "White’s knight is on g5 and the h-pawn has advanced to h4. Black seeks counterplay in the centre. This game ended in a draw."
+    }
+  },
+  {
+    "game": 59,
+    "white": "Ernestoquewey",
+    "url": "https://www.chess.com/game/live/43022958197",
+    "replay": "https://lichess.org/study/DlBOIurc/mm6nwi9T",
+    "board": null,
+    "topic": "A rook for the knight",
+    "notes": {
+      "20": "The queen on f8 backs the rook on f7. Compare the same opening with a different ninth move by White in game 61."
+    }
+  },
+  {
+    "game": 60,
+    "white": "omet5362",
+    "url": "https://www.chess.com/game/live/43023000247",
+    "replay": "https://lichess.org/study/DlBOIurc/SOzAN2my",
+    "board": {
+      "part": 10,
+      "video": "LkSzlala8EE",
+      "seconds": 2930,
+      "ply": 15,
+      "samples": 45
+    },
+    "topic": "Both bishops on the long diagonal",
+    "notes": {
+      "14": "Black's pawn on e5 controls d4. The knight supports it and leaves c6 free for a pawn."
+    }
+  },
+  {
+    "game": 61,
+    "white": "George_E2-E4",
+    "url": "https://www.chess.com/game/live/43178949925",
+    "replay": "https://lichess.org/study/DlBOIurc/z3ABNhPZ",
+    "board": {
+      "part": 11,
+      "video": "E8PImgGik5I",
+      "seconds": 2150,
+      "ply": 21,
+      "samples": 50
+    },
+    "topic": "An intermediate check",
+    "notes": {
+      "14": "White chose Bxf7+ before taking the knight on e4. The bishop has disappeared, so a pawn on d5 would no longer fork two pieces."
+    }
+  },
+  {
+    "game": 62,
+    "white": "GrAlAl",
+    "url": "https://www.chess.com/game/live/43179556373",
+    "replay": "https://lichess.org/study/DlBOIurc/R7a8lhIV",
+    "board": {
+      "part": 11,
+      "video": "E8PImgGik5I",
+      "seconds": 2660,
+      "ply": 23,
+      "samples": 43
+    },
+    "topic": "Bring out the last bishop",
+    "notes": {
+      "20": "White reinforced d4 with c3. Black develops the bishop with an attack on the knight on e4."
+    }
+  },
+  {
+    "game": 63,
+    "white": "kayraff",
+    "url": "https://www.chess.com/game/live/43181348621",
+    "replay": "https://lichess.org/study/DlBOIurc/Qs6B7myx",
+    "board": null,
+    "topic": "Pressure on the d-file",
+    "notes": {
+      "14": "The d-pawn recaptures on c5 and opens the d-file for the queen against the bishop on d3. White pushes e5 with an attack on the knight."
+    }
+  },
+  {
+    "game": 64,
+    "white": "PBR_Noerrebro",
+    "url": "https://www.chess.com/game/live/43181940785",
+    "replay": "https://lichess.org/study/DlBOIurc/0HTarv1j",
+    "board": {
+      "part": 11,
+      "video": "E8PImgGik5I",
+      "seconds": 3130,
+      "ply": 13,
+      "samples": 18
+    },
+    "topic": "No immediate castle by White",
+    "notes": {
+      "14": "Black puts pressure on d4 while the bishop on g4 bears down on f3. White is preparing to castle long."
+    }
+  },
+  {
+    "game": 65,
+    "white": "catalind1970",
+    "url": "https://www.chess.com/game/live/43182010269",
+    "replay": "https://lichess.org/study/NaetWxWZ/194dNLlL",
+    "board": null,
+    "topic": "Prepare a central reply",
+    "notes": {
+      "14": "The pawn controls d5. After White pushes to f5, Black uses that support to advance the d-pawn."
+    }
+  },
+  {
+    "game": 66,
+    "white": "HighTestLad",
+    "url": "https://www.chess.com/game/live/43183266407",
+    "replay": "https://lichess.org/study/NaetWxWZ/pvD9ioNM",
+    "board": null,
+    "topic": "A different knight route",
+    "notes": {
+      "18": "After White saves the bishop and takes on e4, Black develops to d7. Compare the immediate pressure on d4 in game 46."
+    }
+  },
+  {
+    "game": 67,
+    "white": "OrlandoVUbaldo",
+    "url": "https://www.chess.com/game/live/43452549825",
+    "replay": "https://lichess.org/study/NaetWxWZ/DTNg59z3",
+    "board": {
+      "part": 12,
+      "video": "oZ7B7_6M3d0",
+      "seconds": 80,
+      "ply": 15,
+      "samples": 64
+    },
+    "topic": "A tempo on the bishop",
+    "notes": {
+      "12": "Black attacks the bishop on c4 and the pawn on e4. After exd5 the knight comes to the centre."
+    }
+  },
+  {
+    "game": 68,
+    "white": "jupyter58",
+    "url": "https://www.chess.com/game/live/43455006349",
+    "replay": "https://lichess.org/study/NaetWxWZ/0RUYnGSX",
+    "board": {
+      "part": 12,
+      "video": "oZ7B7_6M3d0",
+      "seconds": 2440,
+      "ply": 13,
+      "samples": 67
+    },
+    "topic": "Retreat with a destination",
+    "notes": {
+      "16": "White's pawn has left d4. The knight can travel through d7 to c5 without being chased away by that pawn."
+    }
+  },
+  {
+    "game": 69,
+    "white": "dede2014",
+    "url": "https://www.chess.com/game/live/43456221411",
+    "replay": "https://lichess.org/study/NaetWxWZ/Eycq5DXu",
+    "board": {
+      "part": 12,
+      "video": "oZ7B7_6M3d0",
+      "seconds": 3210,
+      "ply": 22,
+      "samples": 25
+    },
+    "topic": "Challenge the pawn chain",
+    "notes": {
+      "8": "White has already supported d4 with c3. The exchange will bring that supporting pawn onto d4."
+    }
+  },
+  {
+    "game": 70,
+    "white": "08ben09",
+    "url": "https://www.chess.com/game/live/43456818341",
+    "replay": "https://lichess.org/study/NaetWxWZ/7igVDAJj",
+    "board": null,
+    "topic": "Two knights under attack",
+    "notes": {
+      "16": "White attacked the knight on f6 with e5. Black took on c3 and then captured on d2 with check."
+    }
+  },
+  {
+    "game": 71,
+    "white": "MN_Thiago_Ribeiro",
+    "url": "https://www.chess.com/game/live/43459182179",
+    "replay": "https://lichess.org/study/NaetWxWZ/pL2SOsiz",
+    "board": {
+      "part": 12,
+      "video": "oZ7B7_6M3d0",
+      "seconds": 3470,
+      "ply": 19,
+      "samples": 36
+    },
+    "topic": "Would you give up a pawn?",
+    "notes": {
+      "22": "The queen on d2 can recapture on f4 after Bxf4 exf4. Black is playing for the dark squares."
+    }
+  },
+  {
+    "game": 72,
+    "white": "farouk65",
+    "url": "https://www.chess.com/game/live/43459746715",
+    "replay": "https://lichess.org/study/NaetWxWZ/uRZtce93",
+    "board": null,
+    "topic": "Two pins",
+    "notes": {
+      "18": "The bishop on b5 pins the knight on c6. The a-pawn forces a decision while the bishop on g4 still pins the knight on f3."
+    }
+  },
+  {
+    "game": 73,
+    "white": "AndyBrez777",
+    "url": "https://www.chess.com/game/live/43460361507",
+    "replay": "https://lichess.org/study/NaetWxWZ/oCCWsi1c",
+    "board": {
+      "part": 12,
+      "video": "oZ7B7_6M3d0",
+      "seconds": 3830,
+      "ply": 14,
+      "samples": 38
+    },
+    "topic": "Make room for the knight",
+    "notes": {
+      "16": "The knight avoids a retreat to d7, where e6 would be awkward. On d5 it attacks c3 and clears the diagonal for the bishop."
+    }
+  },
+  {
+    "game": 74,
+    "white": "BOSSI335",
+    "url": "https://www.chess.com/game/live/43696005521",
+    "replay": "https://lichess.org/study/NaetWxWZ/xDRJ5t35",
+    "board": null,
+    "topic": "A sacrifice on f7",
+    "notes": {
+      "12": "Count the pieces that come off on f7. Black gives up a rook and a pawn for two minor pieces."
+    }
+  },
+  {
+    "game": 75,
+    "white": "jarjunco",
+    "url": "https://www.chess.com/game/live/43697162995",
+    "replay": "https://lichess.org/study/NaetWxWZ/134osnqi",
+    "board": null,
+    "topic": "A mirrored fianchetto",
+    "notes": {
+      "14": "The knight on e2 leaves the f-pawn free. Watch how White uses it to challenge the centre."
+    }
+  },
+  {
+    "game": 76,
+    "white": "NulloZero",
+    "url": "https://www.chess.com/game/live/43697800803",
+    "replay": "https://lichess.org/study/NaetWxWZ/fteO2jX1",
+    "board": null,
+    "topic": "The quiet London",
+    "notes": {
+      "14": "White has played e3 and c3. Black attacks d4 with the c-pawn and develops the other bishop to b7."
+    }
+  },
+  {
+    "game": 77,
+    "white": "ManFishManFish",
+    "url": "https://www.chess.com/game/live/43699512353",
+    "replay": "https://lichess.org/study/NaetWxWZ/2cXpCg51",
+    "board": null,
+    "topic": "Gain time against e3",
+    "notes": {
+      "18": "The knight attacks the bishop on e3 and uncovers the bishop on g7. Check where that bishop will look if e5 moves."
+    }
+  },
+  {
+    "game": 78,
+    "white": "markanik79",
+    "url": "https://www.chess.com/game/live/43700161347",
+    "replay": "https://lichess.org/study/NaetWxWZ/l3tIogIn",
+    "board": null,
+    "topic": "A mirrored start",
+    "notes": {
+      "12": "The e-pawn claims space while the bishop on g2 is still blocked by the knight on f3."
+    }
+  },
+  {
+    "game": 79,
+    "white": "hipopotamus1250",
+    "url": "https://www.chess.com/game/live/43701971351",
+    "replay": "https://lichess.org/study/NaetWxWZ/vqmK4xIx",
+    "board": null,
+    "topic": "An outpost with a price",
+    "notes": {
+      "16": "After Bxd4 exd4, White can take on d4 with the queen. Look for counterplay before deciding to give up the pawn."
+    }
+  },
+  {
+    "game": 80,
+    "white": "Ljubabg",
+    "url": "https://www.chess.com/game/live/43703150617",
+    "replay": "https://lichess.org/study/NaetWxWZ/AIUBCSLb",
+    "board": null,
+    "topic": "Against the Orangutan",
+    "notes": {
+      "12": "The bishop on b2 faces a centre that Black has been allowed to build without opposition from a white d-pawn."
+    }
+  },
+  {
+    "game": 81,
+    "white": "BlackiSK",
+    "url": "https://www.chess.com/game/live/43704335269",
+    "replay": "https://lichess.org/study/NaetWxWZ/yL9pxk27",
+    "board": null,
+    "topic": "The queen moves early",
+    "notes": {
+      "14": "The queen steps off the d-file before Black plays e5. The bishop on d3 will have to reckon with e4."
+    }
+  },
+  {
+    "game": 82,
+    "white": "naharoyah",
+    "url": "https://www.chess.com/game/live/43704399921",
+    "replay": "https://lichess.org/study/NaetWxWZ/MvvR54HV",
+    "board": null,
+    "topic": "Back to the starting square",
+    "notes": {
+      "16": "Compare game 68. This time the knight heads back while White is preparing to push the f-pawn."
+    }
+  },
+  {
+    "game": 83,
+    "white": "amstar13",
+    "url": "https://www.chess.com/game/live/43706188863",
+    "replay": "https://lichess.org/study/NaetWxWZ/Ad7A4dvZ",
+    "board": null,
+    "topic": "A different answer to Be2",
+    "notes": {
+      "12": "Compare game 51. Black develops the bishop before the b8-knight and is willing to give it up for the knight on f3."
+    }
+  },
+  {
+    "game": 84,
+    "white": "jiraann",
+    "url": "https://www.chess.com/game/live/43707982181",
+    "replay": "https://lichess.org/study/NaetWxWZ/TpfiG4jN",
+    "board": null,
+    "topic": "A loss in the later games",
+    "notes": {
+      "14": "White has prepared queenside castling. Compare the timing of the central exchanges with game 86."
+    }
+  },
+  {
+    "game": 85,
+    "white": "Galotx",
+    "url": "https://www.chess.com/game/live/43709646723",
+    "replay": "https://lichess.org/study/NaetWxWZ/KgIbEzSw",
+    "board": null,
+    "topic": "White castles long",
+    "notes": {
+      "12": "Black immediately attacks d4 and keeps the option of moving the knight to d4 if White advances."
+    }
+  },
+  {
+    "game": 86,
+    "white": "BoiseStateBroncos",
+    "url": "https://www.chess.com/game/live/43709781655",
+    "replay": "https://lichess.org/study/NaetWxWZ/gciOhyEm",
+    "board": null,
+    "topic": "Open the centre",
+    "notes": {
+      "16": "White has castled on the queenside. The exchange on d4 brings the knight from e2 into the centre."
+    }
+  }
+]

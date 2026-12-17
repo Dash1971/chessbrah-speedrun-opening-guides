@@ -1,0 +1,466 @@
+[
+  {
+    "id": "start",
+    "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ - 3 6",
+    "played": "Nbd7",
+    "free": {
+      "score_white": "+58",
+      "pv": "6...e5",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "+71",
+      "pv": "6...Nbd7",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "loose-e4",
+    "fen": "r1bq1rk1/pppnppbp/3p1np1/8/2PPP3/5NP1/PP3PBP/RNBQ1RK1 b - - 0 7",
+    "played": "Nxe4",
+    "free": {
+      "score_white": "-65",
+      "pv": "7...Nxe4 8. Re1",
+      "depth": 18
+    },
+    "forced_first_move": {
+      "score_white": "-63",
+      "pv": "7...Nxe4 8. Re1 Nef6 9. Nc3 Re8 10. h3 c6 11. Be3",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "break",
+    "fen": "r1bq1rk1/pppnppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 5 7",
+    "played": "e5",
+    "free": {
+      "score_white": "+79",
+      "pv": "7...e5 8. Be3",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "+74",
+      "pv": "7...e5 8. Be3 Ng4 9. Bg5 Ngf6 10. Qc1 exd4 11. Nxd4",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "open-file",
+    "fen": "r1bq1rk1/pp1n1pbp/2p2np1/4p3/2P1P3/2N2N2/PPQ1BPPP/R1BR2K1 b - - 1 10",
+    "played": "Qe8",
+    "free": {
+      "score_white": "+37",
+      "pv": "10...Qe7",
+      "depth": 17
+    },
+    "forced_first_move": {
+      "score_white": "+99",
+      "pv": "10...Qe8 11. b4",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "exchange",
+    "fen": "r1b1qrk1/pp1n1pbp/2p3p1/4p2n/1PP1P3/2N1BN2/P1Q1BPPP/R2R2K1 b - - 2 12",
+    "played": "Nf4",
+    "free": {
+      "score_white": "+66",
+      "pv": "12...Nf4 13. Rd6 Nxe2+ 14. Nxe2 a5 15. b5 cxb5 16. Nc3",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "+69",
+      "pv": "12...Nf4",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "invasion",
+    "fen": "1rb1qrk1/5p1p/2p3p1/p1N1b3/2P1Pp2/8/P1Q1BPPP/2RR2K1 b - - 3 19",
+    "played": "Rb2",
+    "free": {
+      "score_white": "-347",
+      "pv": "19...Rb2 20. Qd3 Qe7 21. Na4 Rxa2 22. Nc3 Ra3 23. Qd2",
+      "depth": 17
+    },
+    "forced_first_move": {
+      "score_white": "-356",
+      "pv": "19...Rb2 20. Qd3 Qe7 21. Na4 Rxa2 22. Nc3 Ra3 23. Qd2",
+      "depth": 16
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "shelter",
+    "fen": "r1bq1rk1/pppn1pb1/3p2pp/3Pp2n/2P1P3/2N1BN1P/PP1Q1PP1/R3KB1R b KQ - 2 10",
+    "played": "Kh7",
+    "free": {
+      "score_white": "+81",
+      "pv": "10...Kh7 11. g3 Nc5 12. b4 Nd7 13. Be2 a5 14. b5",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "+86",
+      "pv": "10...Kh7",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "pawn-offer",
+    "fen": "r1bq1r2/pppn1pbk/3p2pp/3P4/2P1PQ2/2N2N1P/PP2BPP1/R3K2R b KQ - 0 13",
+    "played": "Ne5",
+    "free": {
+      "score_white": "+38",
+      "pv": "13...Ne5 14. Nxe5 Bxe5 15. Qd2 f5 16. exf5 Bxf5 17. O-O",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "+36",
+      "pv": "13...Ne5",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "pin",
+    "fen": "4rr2/2p3k1/1p1p2pp/pP1PbP2/P1P4q/4QR1P/6P1/5RK1 b - - 0 27",
+    "played": "Bd4",
+    "free": {
+      "score_white": "-724",
+      "pv": "27...Bd4 28. Qxd4+ Qxd4+ 29. R3f2 gxf5 30. Kh2 f4 31. Ra2",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "-731",
+      "pv": "27...Bd4 28. Qxd4+ Qxd4+ 29. R3f2 gxf5 30. Kh2 f4 31. Rf3",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "closed",
+    "fen": "r1b1qrk1/1ppn1pb1/p2p2pp/3Pp2n/2P1P2B/2NB1N2/PP3PPP/2RQ1RK1 b - - 5 12",
+    "played": "f5",
+    "free": {
+      "score_white": "-42",
+      "pv": "12...f5",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "-33",
+      "pv": "12...f5 13. exf5 gxf5 14. Bc2 Ndf6 15. Kh1 b5 16. a3",
+      "depth": 21
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "clear-f6",
+    "fen": "r1b1qrk1/pp1n1pb1/2pp1npp/3Pp3/2P4B/2NBPN2/PPQ2PPP/R4RK1 b - - 0 11",
+    "played": "cxd5",
+    "free": {
+      "score_white": "+30",
+      "pv": "11...Nc5 12. Nd2",
+      "depth": 17
+    },
+    "forced_first_move": {
+      "score_white": "+25",
+      "pv": "11...cxd5 12. cxd5",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "bishop-trap",
+    "fen": "r1b1qrk1/3n2b1/p2p2pp/1p1Ppp2/7B/1B2PN2/PPQ2PPP/R4RK1 b - - 1 16",
+    "played": "g5",
+    "free": {
+      "score_white": "-242",
+      "pv": "16...Nc5 17. h3 g5 18. Bg3 f4 19. Bh2 e4 20. Nd2",
+      "depth": 18
+    },
+    "forced_first_move": {
+      "score_white": "-207",
+      "pv": "16...g5 17. Bxg5 hxg5 18. Qc6 Ra7 19. Nxg5 Nc5 20. Qxd6",
+      "depth": 22
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "last-bishop",
+    "fen": "r1b2rk1/2Q5/p2p2q1/1p1Pb3/5p2/1B6/PP3PPP/4R1K1 b - - 1 24",
+    "played": "Bh3",
+    "free": {
+      "score_white": "-1098",
+      "pv": "24...Bh3 25. Qh7+ Kxh7 26. Bc2 Qxc2 27. b4 Kg8 28. a4",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "#-9",
+      "pv": "24...Bh3 25. Qh7+ Kxh7 26. g3 fxg3 27. hxg3 Bxg3 28. Bc2",
+      "depth": 31
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "a-file",
+    "fen": "r1bq1rk1/pppn1pbp/3p1np1/3Pp3/1PP1P3/1QN5/P4PPP/R1B1KBNR b KQ - 0 8",
+    "played": "a5",
+    "free": {
+      "score_white": "-94",
+      "pv": "8...a5 9. b5 c6 10. bxc6 bxc6 11. dxc6 Nc5 12. Qc2",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "-81",
+      "pv": "8...a5",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "fork",
+    "fen": "r1bq1rk1/1pp3bp/3p2p1/2nPpp2/1QP1P1B1/2N5/P2B1PPP/R3K1NR b KQ - 0 13",
+    "played": "Nd3+",
+    "free": {
+      "score_white": "-614",
+      "pv": "13...Nd3+ 14. Kd1 Nxb4 15. exf5 Nd3 16. Nh3 Nc5 17. Ng5",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "-610",
+      "pv": "13...Nd3+ 14. Kd1 Nxb4 15. exf5 gxf5 16. Bh5 Nd3 17. Nh3",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "four-pawns",
+    "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPPP2/2N2N2/PP4PP/R1BQKB1R b KQ - 2 6",
+    "played": "c5",
+    "free": {
+      "score_white": "+25",
+      "pv": "6...c5",
+      "depth": 17
+    },
+    "forced_first_move": {
+      "score_white": "+33",
+      "pv": "6...c5 7. d5",
+      "depth": 21
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "overreach",
+    "fen": "rnbqr1k1/pp3pbp/5np1/2pPP3/8/2N2N2/PP2B1PP/R1BQK2R b KQ - 0 11",
+    "played": "Ng4",
+    "free": {
+      "score_white": "+24",
+      "pv": "11...Ng4",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "+36",
+      "pv": "11...Ng4 12. e6",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "double-attack",
+    "fen": "rnbqr1k1/pp3p1p/6p1/2pPb3/2B5/2N5/PP4PP/R1BQ1RK1 b - - 1 14",
+    "played": "Qh4",
+    "free": {
+      "score_white": "-415",
+      "pv": "14...Qh4 15. h3 Bxh3 16. Qf3 Bd4+ 17. Rf2 Bxf2+ 18. Qxf2",
+      "depth": 18
+    },
+    "forced_first_move": {
+      "score_white": "-446",
+      "pv": "14...Qh4 15. h3 Bxh3 16. Qf3 Bd4+ 17. Rf2 Bxf2+ 18. Qxf2",
+      "depth": 19
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "stonewall",
+    "fen": "r1bq1rk1/pppn1pbp/6p1/4P3/2P3n1/2N1PN2/PP2B1PP/R1BQ1RK1 b - - 2 10",
+    "played": "Ngxe5",
+    "free": {
+      "score_white": "-106",
+      "pv": "10...Ngxe5",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "-109",
+      "pv": "10...Ngxe5 11. e4 Nxf3+ 12. gxf3 c6 13. Kh1 Qe7 14. Qe1",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "jobava",
+    "fen": "r3qr2/pp3pkp/2p2np1/2n1p3/4P1b1/2N2N1P/PPPQBPP1/R4RK1 b - - 0 14",
+    "played": "Bxf3",
+    "free": {
+      "score_white": "-72",
+      "pv": "14...Bxf3 15. Bxf3 Qe7 16. Qe3 Ne6 17. a3 Nd4 18. Rac1",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "-73",
+      "pv": "14...Bxf3 15. Bxf3 Qe7 16. Rad1 Ne6 17. a3 Rfd8 18. Qe3",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "doubled",
+    "fen": "r1bq1rk1/ppp1ppbp/2n2Bp1/8/3P4/2N2N2/PPP2PPP/R2QKB1R b KQ - 0 8",
+    "played": "exf6",
+    "free": {
+      "score_white": "-114",
+      "pv": "8...Bxf6 9. d5 Nb4 10. Bc4 c6 11. dxc6 Nxc6 12. O-O",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "-114",
+      "pv": "8...exf6 9. d5 Ne7 10. Bc4 Bg4 11. h3 Bxf3 12. Qxf3",
+      "depth": 20
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "patience",
+    "fen": "r5k1/ppbb1p1p/2pq2p1/3p4/5P2/1NPBr2P/PP1Q2P1/R4R1K b - - 4 17",
+    "played": "Rae8",
+    "free": {
+      "score_white": "-321",
+      "pv": "17...Rae8 18. Nd4 c5 19. Nc2 R3e6 20. Rf2 Bb6 21. c4",
+      "depth": 18
+    },
+    "forced_first_move": {
+      "score_white": "-334",
+      "pv": "17...Rae8 18. Nd4 c5 19. Nc2 R3e7 20. Rf2 Bc6 21. Raf1",
+      "depth": 15
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "queens",
+    "fen": "rnbqk2r/ppp1pp2/5b1p/4P1pP/8/5N2/PPP2PP1/RN1QKB1R b KQkq - 0 9",
+    "played": "Qxd1+",
+    "free": {
+      "score_white": "-188",
+      "pv": "9...Qxd1+ 10. Kxd1 Bg7 11. Nbd2 g4 12. Ne1 Bxe5 13. Nd3",
+      "depth": 18
+    },
+    "forced_first_move": {
+      "score_white": "-189",
+      "pv": "9...Qxd1+ 10. Kxd1 Bg7 11. Nbd2 g4 12. Ne1 Bxe5 13. Nd3",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "english",
+    "fen": "r1bq1r2/pppn1pbk/3p2pp/4p2n/PPP5/1QNP2P1/3NPPBP/R1B2RK1 b - - 2 11",
+    "played": "f5",
+    "free": {
+      "score_white": "+74",
+      "pv": "11...a5 12. b5 Nc5 13. Qc2 Rb8 14. Ba3 f5 15. Rae1",
+      "depth": 21
+    },
+    "forced_first_move": {
+      "score_white": "+89",
+      "pv": "11...f5 12. a5",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "transposition",
+    "fen": "r1bq1rk1/pppn1pbp/5np1/4N3/2P1PB2/2NB4/PP3PPP/R2QK2R b KQ - 0 9",
+    "played": "Nh5",
+    "free": {
+      "score_white": "-339",
+      "pv": "9...Nh5 10. Nxg6 fxg6 11. Be3 Bxc3+ 12. bxc3 Ne5 13. Bc2",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "-346",
+      "pv": "9...Nh5 10. Nxg6 fxg6 11. Be3 Ne5 12. Be2 Be6 13. O-O",
+      "depth": 19
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "modern",
+    "fen": "r1bqk1nr/pp2ppbp/2n3p1/4P3/3P4/5N2/PP4PP/RNBQKB1R b KQkq - 2 8",
+    "played": "Bg4",
+    "free": {
+      "score_white": "-73",
+      "pv": "8...Bg4 9. Bb5",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "-79",
+      "pv": "8...Bg4 9. Bb5 Nh6 10. d5 a6 11. h3 Bxf3 12. Qxf3",
+      "depth": 21
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "pirc",
+    "fen": "rnbq1rk1/ppp1ppbp/3p2p1/8/2BPN3/5N2/PPP2PPP/R1BQ1RK1 b - - 0 7",
+    "played": "d5",
+    "free": {
+      "score_white": "+20",
+      "pv": "7...d5",
+      "depth": 21
+    },
+    "forced_first_move": {
+      "score_white": "+29",
+      "pv": "7...d5 8. Bd3",
+      "depth": 21
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "check",
+    "fen": "rnbq1rk1/ppp1pBbp/3p2p1/8/3Pn3/2N2N2/PPP2PPP/R1BQ1RK1 b - - 0 7",
+    "played": "Rxf7",
+    "free": {
+      "score_white": "-2",
+      "pv": "7...Rxf7",
+      "depth": 19
+    },
+    "forced_first_move": {
+      "score_white": "-6",
+      "pv": "7...Rxf7",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  },
+  {
+    "id": "retreat",
+    "fen": "r1bq1rk1/ppp2pbp/2np1np1/3Pp3/4P3/2N1BN1P/PPP1BPP1/R2QK2R b KQ - 0 8",
+    "played": "Nb8",
+    "free": {
+      "score_white": "+39",
+      "pv": "8...Ne7 9. Qd2 Bd7 10. Bg5 a6 11. a4 Qe8 12. a5",
+      "depth": 20
+    },
+    "forced_first_move": {
+      "score_white": "+110",
+      "pv": "8...Nb8 9. Nh2 Nbd7 10. Ng4 Kh8 11. Nxf6 Nxf6 12. g4",
+      "depth": 18
+    },
+    "engine": "Stockfish 18"
+  }
+]

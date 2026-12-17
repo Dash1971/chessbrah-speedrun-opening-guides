@@ -20,6 +20,7 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [The Taimanov, as Aman Hambleton Plays It](guides/taimanov-sicilian.md)
 - [The Queen's Gambit, as Aman Hambleton Plays It](guides/queens-gambit.md)
 - [The Orangutan, as Aman Hambleton Plays It](guides/orangutan.md)
+- [The King's Indian Defense, as Aman Hambleton Plays It](guides/kings-indian-defense.md)
 - [The King's Indian Attack, as Aman Hambleton Plays It](guides/kings-indian-attack.md)
 
 ## Study material
@@ -54,9 +55,14 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [Queen's Gambit speedrun source index](sources/queens-gambit-speedrun.md)
 - [Annotated Orangutan repertoire PGN](pgn/orangutan-repertoire.pgn)
 - [Orangutan speedrun source index](sources/orangutan-speedrun.md)
+- King's Indian Defense — [one-page cheat sheet](guides/kings-indian-defense-cheat-sheet.pdf) · [29 annotated positions](pgn/kings-indian-defense-repertoire.pgn) · [86 complete games](pgn/kings-indian-defense-games.pgn)
+- [King's Indian Defense — game and video index](sources/kings-indian-defense.md) · [Original Chess.com scores](sources/kings-indian-defense-original-games.pgn) · [Stockfish checks](sources/kings-indian-defense-validation.md)
+- [King's Indian Defense — 48 interactive lessons on Lichess](https://lichess.org/study/BL5xxc3A) · [Editable study PGN](pgn/kings-indian-defense-lichess.pgn)
 - [Annotated King's Indian Attack repertoire PGN](pgn/kings-indian-attack-repertoire.pgn)
 - [King's Indian Attack speedrun source index](sources/kings-indian-attack-speedrun.md)
 - [Review notes for the contributed Taimanov draft](REVIEW.md)
+
+The King’s Indian Defense guide follows Black through 29 positions. The game index links 46 games to verified positions in the 12 videos and provides replays for all 86, including 13 played after the finale.
 
 Taimanov V2 has 34 boards in the guide and nine pairs in the comparison. Three boards appear in both documents. Aman’s London guide adds 22 White-oriented, game-derived diagrams and a directly recovered Chess.com corpus. All 130 published games and 22 excerpts include YouTube links in headers and opening comments; timestamps identify verified game/review points rather than exact starts. Its source index explains the historical account rename and the exclusions needed to isolate the five-minute run. Eric’s Caro-Kann guide adds 22 Black-oriented, game-derived diagrams, with Stockfish-checked tactical corrections and explicit distinctions between played moves and editorial analysis. Building Habits V2 adds 15 instructional boards across its four levels; V1 adds 14. The transcript-led Stonewall Attack, Stonewall Defense, and French guides add 41 diagrams: 13 White-oriented Stonewall Attack boards, 13 Black-oriented Stonewall Defense boards, and 15 Black-oriented French boards. The Taimanov guide includes 13 annotated boards; the Queen's Gambit adds 15; the Orangutan and King's Indian Attack add 16 each. The SVGs are built from validated FENs or legal SAN sequences by the reproducible rendering scripts.
 
@@ -73,6 +79,8 @@ python3 scripts/render_taimanov_diagrams.py
 python3 scripts/render_queens_gambit_diagrams.py
 python3 scripts/render_orangutan_diagrams.py
 python3 scripts/render_kings_indian_attack_diagrams.py
+python3 scripts/build_kings_indian_defense.py
+python3 scripts/build_kings_indian_defense.py --check
 python3 scripts/render_stonewall_french_speedrun_diagrams.py
 python3 scripts/render_building_habits_v1_diagrams.py
 python3 scripts/render_building_habits_v2_diagrams.py
