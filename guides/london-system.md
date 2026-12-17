@@ -6,12 +6,12 @@ A practical guide to Aman's London speedrun: develop the f4-bishop, choose the r
 
 **Corpus and scope.** The games were recovered directly from Chess.com's public archives. Aman used **systemplayer** in the videos; the historical account is now **systematic**. This collection contains the 130 five-minute games with White from the matched first game on June 30, 2022 through the finale game on August 18. It excludes 23 earlier games before the rating reset, an intervening bullet session, Black's games and later activity. The archive records 2498 after the last game. Full provenance, episode windows and the limits of video matching are in the source index.
 
-The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. All 22 boards are actual game positions, shown from White's side. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
+The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. The 22 study diagrams and the two side-by-side boards show actual game positions from White's side. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
 
 ## Guide map
 
 - **First decisions:** [the opening tree](#1-the-first-decision-is-blacks-centre), [piece placement and move order](#2-the-pieces-have-jobs-and-the-order-matters).
-- **Main structures:** [c3](#3-c3-hold-d4-and-prepare-a-central-break), [c4](#4-c4-challenge-black-instead-of-building-a-smaller-centre), [early queen pressure](#5-qb6-identify-which-position-you-actually-have), [recaptures](#6-a-recapture-is-a-structural-decision).
+- **Main structures:** [c3](#3-c3-hold-d4-and-prepare-a-central-break), [c4](#4-c4-challenge-black-instead-of-building-a-smaller-centre), [early queen pressure](#5-qb6-identify-which-position-you-actually-have), [recaptures](#6-a-recapture-is-a-structural-decision), [Bf4 or Bg3?](#leave-the-bishop-on-f4-or-play-bg3).
 - **Making it work:** [the bishop](#7-preserve-the-bishop-when-it-is-worth-preserving), [e4 and e5](#8-pawn-breaks-turn-development-into-play), [fianchettos](#9-d5-and-g6-nc3-and-a-different-kingside-plan), [d6 and g6](#10-d6-and-g6-the-e4-centre-and-queenside-castling), [coordination](#11-choose-the-queen-and-rook-squares-for-the-position), [sacrifices](#12-two-sacrifices-with-different-lessons).
 - **Practice:** [non-London boundaries](#13-two-first-moves-that-change-the-repertoire), [study route](#14-a-practical-study-route), [checklist](#15-your-between-moves-checklist).
 
@@ -200,7 +200,28 @@ The [finale discussion](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=670s) ackn
 
 ## 6. A recapture is a structural decision
 
-Aman changes his advice when the c-pawn changes square. This is one of the most transferable lessons in the series. [Part 7 contrasts the structures.](https://www.youtube.com/watch?v=-guvn4tkgmU&t=46s)
+### Leave the bishop on f4 or play Bg3?
+
+After `6…Bd6`, White had exactly the same setup in both games. **Look at Black’s queenside knight.** Against mblaoc it was still on b8 because Black had played `…a6`. Against Gionabaldo2 it was already on c6.
+
+| [Game 25 vs mblaoc](https://www.chess.com/game/live/50880602409) · **7.Bd3** | [Game 117 vs Gionabaldo2](https://www.chess.com/game/live/54499831195) · **7.Bg3** |
+| :---: | :---: |
+| <img src="assets/london-system/compare-bd3.svg" width="390" alt="After 7.Bd3, Black’s knight is on b8. White is ready to meet Bxf4 with exf4."/> | <img src="assets/london-system/compare-bg3.svg" width="390" alt="After 7.Bg3, Black’s knight is on c6. White is ready to meet Bxg3 with hxg3."/> |
+| **Leave the bishop on f4.** After `7…Bxf4 8.exf4`, the pawns on d4 and f4 both control e5. White can put a rook on the half-open e-file. | **Retreat to g3.** After `7…Bxg3 8.hxg3`, the rook on h1 looks straight at h7. The pawn on e3 still helps defend d4. |
+| [Part 5, 1:50 · Why he allows the trade](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=110s) · [2:11 · The e-file or e4](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=131s) | [Part 17, 1:55 · The main line](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=115s) · [Part 6, 1:43 · Why he likes the h-file](https://www.youtube.com/watch?v=PqFwbmSvm38&t=103s) |
+
+The green arrows show how White **would** recapture. Neither opponent took the bishop. On the left, play continued `7…c4 8.Bc2 b5 9.Bxd6 Qxd6 10.e4`. On the right, Black castled and Aman developed his other bishop with `8.Bd3`.
+
+**Does playing Bd3 mean you’ve decided to leave the bishop on f4?** Listen to [Aman in Part 11, 1:30–1:55](https://www.youtube.com/watch?v=vyxK0vqxowo&t=90s). Against costalseas he’s already played Bd3. He explains that `…Nc6` would bring him back to his usual main line, where he’d play Bg3. You can see both possibilities in the series.
+
+- Against **costalseas**, Black played `7…Qc7`. Aman traded bishops and set up his knight on e5 with `8.Bxd6 Qxd6 9.Ne5 Nbd7 10.f4`.
+- Against **zatonoichi**, Black played `7…Nc6` in exactly the same position. Aman replied `8.Bg3`, just as he’d described. [Watch Part 13 at 53:05](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=3185s).
+
+**A useful way to remember it.** On c6 the knight joins the c5-pawn in attacking d4. Keeping the e3-pawn at home gives d4 a second pawn defender. Aman chose `7.Bg3` all three times he faced the setup on the right (games 117, 118 and 125).
+
+### What changes when you play c4?
+
+In both diagrams the pawn on c3 can still defend d4 after exf4. What if you’ve played c4 and exchanged that pawn? [Aman explains the difference in Part 7 at 1:00](https://www.youtube.com/watch?v=-guvn4tkgmU&t=60s).
 
 | Exchange | What the recapture can give White | What to check |
 | --- | --- | --- |
@@ -211,8 +232,6 @@ Aman changes his advice when the c-pawn changes square. This is one of the most 
 | `…cxd4 cxd4` | Both c-pawns have left their file, opening the c-file and changing the centre. | You have removed c3's support and altered the knight's routes; compare the resulting position. |
 
 For a concrete comparison, in game 14’s position after 6…Bd6, the illustrative line `7.Nf3 Bxf4 8.exf4` leaves d4 isolated: White’s c-pawn has gone and the e-pawn has moved to f4. The game’s Bg3 and hxg3 keep the e3-pawn supporting d4, at the cost of doubled g-pawns.
-
-A rule such as “double the f-pawns” has no value without its condition. Count the central pawns that will remain after the next exchanges. Then decide which piece or file improves.
 
 ## 7. Preserve the bishop when it is worth preserving
 

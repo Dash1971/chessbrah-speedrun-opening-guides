@@ -84,6 +84,12 @@ These links locate caption passages, not independently measured game-start times
 | 17 | [1:55](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=115s), [24:31](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=1471s) | Ne5/f4 plans; active responses to bishop-hunting knights |
 | 18 | [11:10](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=670s), [20:40](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=1240s) | The ...Qxb2 gambit; a correction after ...Ng5 |
 
+### [Bf4 or Bg3 against …Bd6?](../guides/london-system.md#leave-the-bishop-on-f4-or-play-bg3)
+
+- **The two diagrams** show games 25 and 117 after White's seventh move. See [Part 5, 1:50](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=110s) and [2:11](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=131s) for Bd3 and the e-file, and [Part 17, 1:55](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=115s) for Bg3.
+- **The move order** is clearest in game 66, [Part 11, 1:30](https://www.youtube.com/watch?v=vyxK0vqxowo&t=90s). Compare game 86, [Part 13, 53:05](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=3185s). The observation about pressure on d4 is editorial.
+- **The recaptures** are discussed in [Part 6, 1:43](https://www.youtube.com/watch?v=PqFwbmSvm38&t=103s) for hxg3 and [Part 7, 1:00](https://www.youtube.com/watch?v=-guvn4tkgmU&t=60s) for exf4 with c3 or c4.
+
 ## Complete recovered game index
 
 Ratings are preserved as returned by the archive. Game numbers here agree with the guide, manifest, engine records and study excerpts. Each video link is a checked point within the game or review, with precision `game-point`; it is not a game start.

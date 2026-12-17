@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render game-derived boards and annotated excerpts from one audited manifest."""
+"""Render game-derived boards and annotated excerpts for the London guide."""
 import json
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -11,6 +11,14 @@ import chess.svg
 ROOT = Path(__file__).resolve().parents[1]
 
 
+COMPARISON = [
+    dict(game=25, ply=13, diagram="compare-bd3.svg", arrows=["Yb8", "Ge3f4"],
+         title="7.Bd3 against mblaoc", caption="White would meet ...Bxf4 with exf4."),
+    dict(game=117, ply=13, diagram="compare-bg3.svg", arrows=["Yc6", "Gh2g3"],
+         title="7.Bg3 against Gionabaldo2", caption="White would meet ...Bxg3 with hxg3."),
+]
+
+
 def read_games(path):
     games = []
     with path.open(encoding="utf-8-sig") as stream:
@@ -19,6 +27,20 @@ def read_games(path):
                 raise ValueError((path, game.errors))
             games.append(game)
     return games
+
+
+def render_board(output, item, board):
+    svg = chess.svg.board(board=board, orientation=chess.WHITE, size=480,
+                          coordinates=True,
+                          arrows=[chess.svg.Arrow.from_pgn(a) for a in item["arrows"]],
+                          check=board.king(board.turn) if board.is_check() else None,
+                          lastmove=board.peek() if board.move_stack else None)
+    cut = svg.index(">") + 1
+    notice = (f"<title>{escape(item['title'])}</title><desc>{escape(item['caption'])} "
+              f"Source game {item['game']}, ply {item['ply']}. {escape(board.fen())}</desc>"
+              "<metadata>Generated with python-chess. Cburnett-derived pieces by "
+              "Colin M. L. Burnett, GPL-2.0-or-later. See THIRD_PARTY_NOTICES.md.</metadata>")
+    (output / item["diagram"]).write_text(svg[:cut] + notice + svg[cut:], encoding="utf-8")
 
 
 def main():
@@ -62,19 +84,13 @@ def main():
                 branch = next((child for child in branch.variations if child.move == move), None) or branch.add_variation(move)
             branch.comment += " Editorial analysis: " + line["comment"]
         chapters.append(str(game))
-        svg = chess.svg.board(board=board, orientation=chess.WHITE, size=480,
-                              coordinates=True,
-                              arrows=[chess.svg.Arrow.from_pgn(a) for a in item["arrows"]],
-                              check=board.king(board.turn) if board.is_check() else None,
-                              lastmove=board.peek() if board.move_stack else None)
-        cut = svg.index(">") + 1
-        notice = (f"<title>{escape(item['title'])}</title><desc>{escape(item['caption'])} "
-                  f"Source game {item['game']}, ply {item['ply']}. {escape(board.fen())}</desc>"
-                  "<metadata>Generated with python-chess. Cburnett-derived pieces by "
-                  "Colin M. L. Burnett, GPL-2.0-or-later. See THIRD_PARTY_NOTICES.md.</metadata>")
-        (output / item["diagram"]).write_text(svg[:cut] + notice + svg[cut:], encoding="utf-8")
+        render_board(output, item, board)
+    # The two comparison boards illustrate alternatives without adding duplicate study chapters.
+    for item in COMPARISON:
+        node = list(games[item["game"] - 1].mainline())[item["ply"] - 1]
+        render_board(output, item, node.board())
     (ROOT / "pgn/london-system-repertoire.pgn").write_text("\n\n".join(chapters) + "\n", encoding="utf-8")
-    print(f"Rendered {len(items)} boards and annotated excerpts.")
+    print(f"Rendered {len(items)} study boards and annotated excerpts, plus {len(COMPARISON)} comparison boards.")
 
 
 if __name__ == "__main__":
