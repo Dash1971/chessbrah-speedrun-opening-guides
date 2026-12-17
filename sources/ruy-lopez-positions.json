@@ -42,7 +42,7 @@
     ],
     "question": "What do you want on d4 after the exchange?",
     "caption": "With a pawn on c3 you can answer ...exd4 with cxd4. Play d4 straight away and a knight may have to take back instead.",
-    "lesson": "The pawn on c3 supports d4. The rook on e1 protects e4. Now you can advance the d-pawn without giving up the e-pawn.",
+    "lesson": "The rook protects e4 and the c-pawn supports d4. You’re ready to put the two pawns side by side.",
     "arrows": [
       "Gc2c3",
       "Bc3d4",
@@ -94,7 +94,7 @@
       "h6",
       "Nc3"
     ],
-    "question": "Which recapture develops a piece next turn?",
+    "question": "Which recapture clears a square for the knight?",
     "caption": "The c-pawn can take back and leave c3 free for the knight. Compare the position after Nxd4, when the pawn still blocks the knight.",
     "lesson": "The pawn that started on c2 now stands on d4. The knight that waited on b1 has come to c3 and protects e4.",
     "arrows": [
@@ -162,8 +162,8 @@
       "Kxe2"
     ],
     "question": "Is e5 really a free pawn?",
-    "caption": "Here you’re playing against Aman. White took on e5 and missed the double attack from d4. Try castling instead.",
-    "lesson": "Material is level again. White’s king has had to move. Black’s choice of the d-pawn to take on c6 made the queen’s trip possible.",
+    "caption": "Here you’re playing against Aman. White took on e5 and allowed a double attack from d4. Try castling instead.",
+    "lesson": "Material is level again. White’s king has had to move. By taking on c6 with the d-pawn, Black cleared the way for the queen.",
     "arrows": [
       "Gf3e5",
       "Rd8d4",
@@ -194,7 +194,7 @@
       "d6"
     ],
     "question": "Why does Black chase the bishop now?",
-    "caption": "White’s rook guards e4. Aman plays ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5.",
+    "caption": "Re1 protects e4. Aman replies with ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5.",
     "lesson": "After ...d6 the pawn on e5 has another defender. White can get back to preparing d4.",
     "arrows": [
       "Gf1e1",
@@ -572,8 +572,8 @@
       "c6",
       "Qd3"
     ],
-    "question": "Can one pawn move help both bishops?",
-    "caption": "The pawn on b3 chases the knight away from c4 and frees b2 for the bishop on c1. From b3 the pawn also guards a4 and c4.",
+    "question": "How can you chase the knight and develop a bishop?",
+    "caption": "Play b3 to chase the knight off c4. The bishop on c1 can now go to b2, where it will come to life as soon as the d-pawn moves.",
     "lesson": "The queen on d3 and bishop on c2 point towards h7. Your e4-pawn is in the way. On the other diagonal your bishop on b2 runs into d4.",
     "arrows": [
       "Gb2b3",
@@ -860,7 +860,7 @@
       "Nxc3"
     ],
     "question": "Can you save the bishop and keep both threats?",
-    "caption": "Bc2 attacks e4. The pawn on d5 still attacks c6. Black can take on c3, but that gives White’s last knight a way into the game.",
+    "caption": "Bc2 attacks e4. The pawn on d5 still attacks c6. If Black takes on c3, the knight on b1 can develop by taking back.",
     "lesson": "White has traded a rook and two pawns for a bishop and knight. The knight on c3 is already developed and Black’s king is still on e8.",
     "arrows": [
       "Ga4c2",

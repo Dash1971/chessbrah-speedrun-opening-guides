@@ -30,7 +30,7 @@
 [YouTubeTimestamp "1:31:07"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 303. Aman played White. Part 27 (1550-1650 ELO) near 1:31:07 https://youtu.be/x82SIL6XCHI?t=5467s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 { [%cal Gc2c3,Bc3d4,Bd2d4] What do you want on d4 after the exchange? } 5. c3 { With a pawn on c3 you can answer ...exd4 with cxd4. Play d4 straight away and a knight may have to take back instead. } ( 5. d4 exd4 6. Nxd4 { Analysis. White gets an active knight. Compare the pawn centre after preparing the advance with c3. } ) 5... Nf6 6. Re1 { The pawn on c3 supports d4. The rook on e1 protects e4. Now you can advance the d-pawn without giving up the e-pawn. } *
+{ Game 303. Aman played White. Part 27 (1550-1650 ELO) near 1:31:07 https://youtu.be/x82SIL6XCHI?t=5467s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 { [%cal Gc2c3,Bc3d4,Bd2d4] What do you want on d4 after the exchange? } 5. c3 { With a pawn on c3 you can answer ...exd4 with cxd4. Play d4 straight away and a knight may have to take back instead. } ( 5. d4 exd4 6. Nxd4 { Analysis. White gets an active knight. Compare the pawn centre after preparing the advance with c3. } ) 5... Nf6 6. Re1 { The rook protects e4 and the c-pawn supports d4. You’re ready to put the two pawns side by side. } *
 
 [Event "Which piece can defend e4 and clear f1?"]
 [Site "https://lichess.org/study/T7iBA4Wx/QklyyoHd"]
@@ -49,7 +49,7 @@
 
 { Game 303. Aman played White. Part 27 (1550-1650 ELO) near 1:31:15 https://youtu.be/x82SIL6XCHI?t=5475s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. c3 Nf6 { [%csl Yf1][%cal Gf1e1,Be1e4,Rf6e4] Which piece can defend e4 and clear f1? } 6. Re1 { Castling brought the rook to f1. One more step puts it behind the pawn that Black’s knight just attacked. } 6... Be7 7. d4 { White has pawns on d4 and e4. If Black takes, you’ve already arranged for the c-pawn to replace the d-pawn. } *
 
-[Event "Which recapture develops a piece next turn?"]
+[Event "Which recapture clears a square for the knight?"]
 [Site "https://lichess.org/study/T7iBA4Wx/QklyyoHd"]
 [Date "2021.03.21"]
 [Round "4"]
@@ -58,13 +58,13 @@
 [Result "*"]
 [ArchiveID "G303"]
 [Orientation "white"]
-[ChapterName "04  Which recapture develops a piece next turn?"]
+[ChapterName "04  Which recapture clears a square for the knight?"]
 [YouTubeVideo "Part 27 (1550-1650 ELO)"]
 [YouTubeURL "https://youtu.be/x82SIL6XCHI?t=5535s"]
 [YouTubeTimestamp "1:32:15"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 303. Aman played White. Part 27 (1550-1650 ELO) near 1:32:15 https://youtu.be/x82SIL6XCHI?t=5535s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. c3 Nf6 6. Re1 Be7 7. d4 a6 8. Ba4 O-O 9. h3 exd4 { [%csl Ye4][%cal Gc3d4,Bb1c3] Which recapture develops a piece next turn? } 10. cxd4 { The c-pawn can take back and leave c3 free for the knight. Compare the position after Nxd4, when the pawn still blocks the knight. } ( 10. Nxd4 { Analysis. This centralises the knight, but the c-pawn still occupies the square the b1-knight would like to use. } ) 10... h6 11. Nc3 { The pawn that started on c2 now stands on d4. The knight that waited on b1 has come to c3 and protects e4. } *
+{ Game 303. Aman played White. Part 27 (1550-1650 ELO) near 1:32:15 https://youtu.be/x82SIL6XCHI?t=5535s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. c3 Nf6 6. Re1 Be7 7. d4 a6 8. Ba4 O-O 9. h3 exd4 { [%csl Ye4][%cal Gc3d4,Bb1c3] Which recapture clears a square for the knight? } 10. cxd4 { The c-pawn can take back and leave c3 free for the knight. Compare the position after Nxd4, when the pawn still blocks the knight. } ( 10. Nxd4 { Analysis. This centralises the knight, but the c-pawn still occupies the square the b1-knight would like to use. } ) 10... h6 11. Nc3 { The pawn that started on c2 now stands on d4. The knight that waited on b1 has come to c3 and protects e4. } *
 
 [Event "Can you keep the pressure on c6?"]
 [Site "https://lichess.org/study/T7iBA4Wx/psJkpF1L"]
@@ -98,7 +98,7 @@
 [YouTubeTimestamp "05:49"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 93. Aman played Black. Part 9 (700-750 ELO) near 05:49 https://youtu.be/Rf7V3MCOum4?t=349s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 { [%cal Gf3e5,Rd8d4,Rd4e4,Rd4e5] Is e5 really a free pawn? } 5. Nxe5 { Here you’re playing against Aman. White took on e5 and missed the double attack from d4. Try castling instead. } ( 5. O-O { Analysis. The Exchange Variation does not require White to grab e5. Castling keeps the king safe. } ) 5... Qd4 6. Nf3 Qxe4+ 7. Qe2 Qxe2+ 8. Kxe2 { Material is level again. White’s king has had to move. Black’s choice of the d-pawn to take on c6 made the queen’s trip possible. } *
+{ Game 93. Aman played Black. Part 9 (700-750 ELO) near 05:49 https://youtu.be/Rf7V3MCOum4?t=349s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 { [%cal Gf3e5,Rd8d4,Rd4e4,Rd4e5] Is e5 really a free pawn? } 5. Nxe5 { Here you’re playing against Aman. White took on e5 and allowed a double attack from d4. Try castling instead. } ( 5. O-O { Analysis. The Exchange Variation does not require White to grab e5. Castling keeps the king safe. } ) 5... Qd4 6. Nf3 Qxe4+ 7. Qe2 Qxe2+ 8. Kxe2 { Material is level again. White’s king has had to move. By taking on c6 with the d-pawn, Black cleared the way for the queen. } *
 
 [Event "Why does Black chase the bishop now?"]
 [Site "https://lichess.org/study/T7iBA4Wx/UinmxF2K"]
@@ -115,7 +115,7 @@
 [YouTubeTimestamp "1:06:12"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 301. Aman played Black. Part 27 (1550-1650 ELO) near 1:06:12 https://youtu.be/x82SIL6XCHI?t=3972s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 { [%cal Gf1e1,Be1e4,Rb7b5] Why does Black chase the bishop now? } 6. Re1 { White’s rook guards e4. Aman plays ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5. } 6... b5 ( 6... O-O 7. Bxc6 dxc6 8. Nxe5 Qd4 9. Nf3 Qxe4 10. Rxe4 { Analysis. The rook on e1 is the difference. Black cannot use the trick from game 93 to win back the pawn. } ) 7. Bb3 d6 { After ...d6 the pawn on e5 has another defender. White can get back to preparing d4. } *
+{ Game 301. Aman played Black. Part 27 (1550-1650 ELO) near 1:06:12 https://youtu.be/x82SIL6XCHI?t=3972s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 { [%cal Gf1e1,Be1e4,Rb7b5] Why does Black chase the bishop now? } 6. Re1 { Re1 protects e4. Aman replies with ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5. } 6... b5 ( 6... O-O 7. Bxc6 dxc6 8. Nxe5 Qd4 9. Nf3 Qxe4 10. Rxe4 { Analysis. The rook on e1 is the difference. Black cannot use the trick from game 93 to win back the pawn. } ) 7. Bb3 d6 { After ...d6 the pawn on e5 has another defender. White can get back to preparing d4. } *
 
 [Event "Can you gain time while building the centre?"]
 [Site "https://lichess.org/study/T7iBA4Wx/QOtfu1HQ"]
@@ -304,7 +304,7 @@
 
 { Game 305. Aman played White. Part 27 (1550-1650 ELO) near 2:00:35 https://youtu.be/x82SIL6XCHI?t=7235s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. Re1 b5 7. Bb3 Na5 8. d4 Nxb3 9. axb3 exd4 10. Nxd4 Bd7 11. Nc3 Be7 12. Bf4 O-O 13. Qd2 Re8 14. Rad1 Rc8 15. h3 Nh5 16. Be3 Bf6 17. Nd5 Bxd4 18. Qxd4 c5 19. Qd3 Re6 20. Nf4 Nxf4 21. Bxf4 Rg6 22. Bxd6 Be6 23. Bg3 Qxd3 24. Rxd3 h6 25. Red1 Kh7 26. Rd8 Rxd8 27. Rxd8 f5 28. exf5 Bxf5 29. c3 Bc2 30. b4 cxb4 31. cxb4 Bb3 32. Rd6 Rxd6 33. Bxd6 Kg6 34. Be5 h5 35. Kf1 Kf7 36. Ke2 g6 37. Ke3 Ke6 38. Bd4 Kd5 39. Bc3 Bc2 40. Kf4 Bf5 41. f3 Bc2 42. Kg5 Ke6 43. g4 hxg4 44. fxg4 Bd3 45. h4 Bc2 46. h5 gxh5 47. gxh5 Kf7 48. h6 Kg8 { [%csl Ya6,Yb5][%cal Gg5f6,Bf6e5,Be5d6] Which side should your king head for? } 49. Kf6 { Black’s king must stay near the h-pawn. White can defend h6 with the bishop from d2 and send the king to the other wing. } 49... Kh7 50. Bd2 Be4 51. Ke5 Bh1 52. Kd6 Bb7 53. Kc7 Bd5 54. Kb6 { The king has reached both queenside pawns. Every square on the route from f6 to b6 was dark, so the light-squared bishop could never check it there. } *
 
-[Event "Can one pawn move help both bishops?"]
+[Event "How can you chase the knight and develop a bishop?"]
 [Site "https://lichess.org/study/vK3Gxiw1/1RNSKla9"]
 [Date "2021.04.01"]
 [Round "19"]
@@ -313,13 +313,13 @@
 [Result "*"]
 [ArchiveID "G374"]
 [Orientation "white"]
-[ChapterName "19  Can one pawn move help both bishops?"]
+[ChapterName "19  How can you chase the knight and develop a bishop?"]
 [YouTubeVideo "Part 31 (1800-1875 ELO)"]
 [YouTubeURL "https://youtu.be/QJy3p0TOfQw?t=3630s"]
 [YouTubeTimestamp "1:00:30"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 374. Aman played White. Part 31 (1800-1875 ELO) near 1:00:30 https://youtu.be/QJy3p0TOfQw?t=3630s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. c3 Nf6 6. Re1 Be7 7. d4 O-O 8. h3 h6 9. Nbd2 a6 10. Ba4 b5 11. Bb3 Qc8 12. Nf1 exd4 13. cxd4 Na5 14. Bc2 Nc4 { [%cal Gb2b3,Bc1b2,Bb3c4] Can one pawn move help both bishops? } 15. b3 { The pawn on b3 chases the knight away from c4 and frees b2 for the bishop on c1. From b3 the pawn also guards a4 and c4. } 15... Nb6 16. Bb2 c6 17. Qd3 { The queen on d3 and bishop on c2 point towards h7. Your e4-pawn is in the way. On the other diagonal your bishop on b2 runs into d4. } *
+{ Game 374. Aman played White. Part 31 (1800-1875 ELO) near 1:00:30 https://youtu.be/QJy3p0TOfQw?t=3630s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. c3 Nf6 6. Re1 Be7 7. d4 O-O 8. h3 h6 9. Nbd2 a6 10. Ba4 b5 11. Bb3 Qc8 12. Nf1 exd4 13. cxd4 Na5 14. Bc2 Nc4 { [%cal Gb2b3,Bc1b2,Bb3c4] How can you chase the knight and develop a bishop? } 15. b3 { Play b3 to chase the knight off c4. The bishop on c1 can now go to b2, where it will come to life as soon as the d-pawn moves. } 15... Nb6 16. Bb2 c6 17. Qd3 { The queen on d3 and bishop on c2 point towards h7. Your e4-pawn is in the way. On the other diagonal your bishop on b2 runs into d4. } *
 
 [Event "Which pawn should move first?"]
 [Site "https://lichess.org/study/vK3Gxiw1/1RNSKla9"]
@@ -489,7 +489,7 @@
 [YouTubeTimestamp "1:49:52"]
 [LinkPrecision "Teaching passage"]
 
-{ Game 391. Aman played White. Part 32 (1875-1900 ELO) near 1:49:52 https://youtu.be/H53lXaYoavc?t=6592s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bg4 5. h3 Bh5 6. c3 Nf6 7. Re1 a6 8. Ba4 Bg6 9. d4 Bxe4 10. Rxe4 Nxe4 11. d5 b5 { [%cal Ga4c2,Bc2e4,Bd5c6] Can you save the bishop and keep both threats? } 12. Bc2 { Bc2 attacks e4. The pawn on d5 still attacks c6. Black can take on c3, but that gives White’s last knight a way into the game. } 12... Nxc3 13. Nxc3 { White has traded a rook and two pawns for a bishop and knight. The knight on c3 is already developed and Black’s king is still on e8. } *
+{ Game 391. Aman played White. Part 32 (1875-1900 ELO) near 1:49:52 https://youtu.be/H53lXaYoavc?t=6592s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bg4 5. h3 Bh5 6. c3 Nf6 7. Re1 a6 8. Ba4 Bg6 9. d4 Bxe4 10. Rxe4 Nxe4 11. d5 b5 { [%cal Ga4c2,Bc2e4,Bd5c6] Can you save the bishop and keep both threats? } 12. Bc2 { Bc2 attacks e4. The pawn on d5 still attacks c6. If Black takes on c3, the knight on b1 can develop by taking back. } 12... Nxc3 13. Nxc3 { White has traded a rook and two pawns for a bishop and knight. The knight on c3 is already developed and Black’s king is still on e8. } *
 
 [Event "How do you stop Black castling on either side?"]
 [Site "https://lichess.org/study/vK3Gxiw1/I5IUtXPy"]

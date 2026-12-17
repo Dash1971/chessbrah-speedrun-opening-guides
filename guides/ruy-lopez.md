@@ -72,8 +72,8 @@ This is why Aman often plays `Re1` before `d4`. A pawn on d3 could defend e4 too
 <a id="recapture"></a>
 
 <div>
-  <img src="assets/ruy-lopez/diagram-04-recapture.svg" alt="White to move after 9...exd4. Which recapture develops a piece next turn? The c-pawn can take back and leave c3 free for the knight. Compare the position after Nxd4, when the pawn still blocks the knight." width="480"/>
-  <p><strong>4. After 9...exd4. Which recapture develops a piece next turn?</strong> The c-pawn can take back and leave c3 free for the knight. Compare the position after Nxd4, when the pawn still blocks the knight. <a href="../sources/ruy-lopez.md#g303">Game 303 · Aman as White</a> · <a href="https://youtu.be/x82SIL6XCHI?t=5535s">Part 27 at 1:32:15</a></p>
+  <img src="assets/ruy-lopez/diagram-04-recapture.svg" alt="White to move after 9...exd4. Which recapture clears a square for the knight? The c-pawn can take back and leave c3 free for the knight. Compare the position after Nxd4, when the pawn still blocks the knight." width="480"/>
+  <p><strong>4. After 9...exd4. Which recapture clears a square for the knight?</strong> The c-pawn can take back and leave c3 free for the knight. Compare the position after Nxd4, when the pawn still blocks the knight. <a href="../sources/ruy-lopez.md#g303">Game 303 · Aman as White</a> · <a href="https://youtu.be/x82SIL6XCHI?t=5535s">Part 27 at 1:32:15</a></p>
 </div>
 
 After `10.cxd4 h6 11.Nc3`, count how many times the knight from b1 has moved. Just once. You got the pawn through c3 first, so the knight never had to get out of its way.
@@ -100,8 +100,8 @@ Go back to `3...a6` and play `4.Bxc6 dxc6`. This is an earlier game with Aman as
 <a id="exchange"></a>
 
 <div>
-  <img src="assets/ruy-lopez/diagram-06-exchange.svg" alt="White to move after 4...dxc6. Is e5 really a free pawn? Here you’re playing against Aman. White took on e5 and missed the double attack from d4. Try castling instead." width="480"/>
-  <p><strong>6. After 4...dxc6. Is e5 really a free pawn?</strong> Here you’re playing against Aman. White took on e5 and missed the double attack from d4. Try castling instead. <a href="../sources/ruy-lopez.md#g093">Game 93 · Aman as Black</a> · <a href="https://youtu.be/Rf7V3MCOum4?t=349s">Part 9 at 05:49</a></p>
+  <img src="assets/ruy-lopez/diagram-06-exchange.svg" alt="White to move after 4...dxc6. Is e5 really a free pawn? Here you’re playing against Aman. White took on e5 and allowed a double attack from d4. Try castling instead." width="480"/>
+  <p><strong>6. After 4...dxc6. Is e5 really a free pawn?</strong> Here you’re playing against Aman. White took on e5 and allowed a double attack from d4. Try castling instead. <a href="../sources/ruy-lopez.md#g093">Game 93 · Aman as Black</a> · <a href="https://youtu.be/Rf7V3MCOum4?t=349s">Part 9 at 05:49</a></p>
 </div>
 
 `5.Nxe5 Qd4 6.Nf3 Qxe4+ 7.Qe2 Qxe2+ 8.Kxe2`
@@ -115,8 +115,8 @@ In game 301 Aman faced `3...a6 4.Ba4 Nf6 5.O-O Be7`. Keep your eye on e4 as you 
 <a id="chase"></a>
 
 <div>
-  <img src="assets/ruy-lopez/diagram-07-chase.svg" alt="White to move after 5...Be7. Why does Black chase the bishop now? White’s rook guards e4. Aman plays ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5." width="480"/>
-  <p><strong>7. After 5...Be7. Why does Black chase the bishop now?</strong> White’s rook guards e4. Aman plays ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5. <a href="../sources/ruy-lopez.md#g301">Game 301 · Aman as Black</a> · <a href="https://youtu.be/x82SIL6XCHI?t=3972s">Part 27 at 1:06:12</a></p>
+  <img src="assets/ruy-lopez/diagram-07-chase.svg" alt="White to move after 5...Be7. Why does Black chase the bishop now? Re1 protects e4. Aman replies with ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5." width="480"/>
+  <p><strong>7. After 5...Be7. Why does Black chase the bishop now?</strong> Re1 protects e4. Aman replies with ...b5 to drive the bishop off the diagonal to c6 before White can trade and take on e5. <a href="../sources/ruy-lopez.md#g301">Game 301 · Aman as Black</a> · <a href="https://youtu.be/x82SIL6XCHI?t=3972s">Part 27 at 1:06:12</a></p>
 </div>
 
 Suppose Black casually castles after `6.Re1`. Try `6...O-O 7.Bxc6 dxc6 8.Nxe5 Qd4 9.Nf3 Qxe4 10.Rxe4`. The old trick costs Black the queen. In the game Aman played `6...b5 7.Bb3 d6`. [He explains the timing here](https://youtu.be/x82SIL6XCHI?t=3979s).
@@ -169,7 +169,7 @@ Against FFUO, Aman played `8.d4 Nxb3 9.axb3 exd4 10.Nxd4`. Neither a4 nor c4 is 
   <p><strong>11. After 13...Na5. What changed since the last diagram?</strong> The pawn has already travelled from c2 to c3 and on to d4. The bishop can slip back to c2, where it protects e4. <a href="../sources/ruy-lopez.md#g374">Game 374 · Aman as White</a> · <a href="https://youtu.be/QJy3p0TOfQw?t=3617s">Part 31 at 1:00:17</a></p>
 </div>
 
-Against gal70, Aman had already played `12.Nf1 exd4 13.cxd4 Na5`. He could play `14.Bc2` without making any concessions. The bishop looks quiet behind the e4-pawn. Later you’ll see it give check three moves before mate.
+Against gal70, Aman had already played `12.Nf1 exd4 13.cxd4 Na5`. He could play `14.Bc2` and keep both bishops. The bishop looks quiet behind the e4-pawn. Later you’ll see it give check three moves before mate.
 
 ## Breaking the pin
 
@@ -256,13 +256,13 @@ Look at the bishop on d2. From there it protects h6 while the king walks all the
 
 ## How to open both diagonals
 
-Remember the game where the bishop could retreat to c2? After `14.Bc2 Nc4`, the knight threatens b2. Aman found a way to move that pawn and improve a piece at the same time.
+Remember the game where the bishop could retreat to c2? After `14.Bc2 Nc4`, the knight attacks b2. Aman found a way to move that pawn and improve a piece at the same time.
 
 <a id="bishops"></a>
 
 <div>
-  <img src="assets/ruy-lopez/diagram-19-bishops.svg" alt="White to move after 14...Nc4. Can one pawn move help both bishops? The pawn on b3 chases the knight away from c4 and frees b2 for the bishop on c1. From b3 the pawn also guards a4 and c4." width="480"/>
-  <p><strong>19. After 14...Nc4. Can one pawn move help both bishops?</strong> The pawn on b3 chases the knight away from c4 and frees b2 for the bishop on c1. From b3 the pawn also guards a4 and c4. <a href="../sources/ruy-lopez.md#g374">Game 374 · Aman as White</a> · <a href="https://youtu.be/QJy3p0TOfQw?t=3630s">Part 31 at 1:00:30</a></p>
+  <img src="assets/ruy-lopez/diagram-19-bishops.svg" alt="White to move after 14...Nc4. How can you chase the knight and develop a bishop? Play b3 to chase the knight off c4. The bishop on c1 can now go to b2, where it will come to life as soon as the d-pawn moves." width="480"/>
+  <p><strong>19. After 14...Nc4. How can you chase the knight and develop a bishop?</strong> Play b3 to chase the knight off c4. The bishop on c1 can now go to b2, where it will come to life as soon as the d-pawn moves. <a href="../sources/ruy-lopez.md#g374">Game 374 · Aman as White</a> · <a href="https://youtu.be/QJy3p0TOfQw?t=3630s">Part 31 at 1:00:30</a></p>
 </div>
 
 `15.b3 Nb6 16.Bb2 c6 17.Qd3 g6 18.Ng3 c5 19.Rad1 c4 20.Qd2 Kh7`
@@ -373,8 +373,8 @@ It’s easy to stop calculating after the pawn forks the knights. Now your bisho
 <a id="both"></a>
 
 <div>
-  <img src="assets/ruy-lopez/diagram-29-both.svg" alt="White to move after 11...b5. Can you save the bishop and keep both threats? Bc2 attacks e4. The pawn on d5 still attacks c6. Black can take on c3, but that gives White’s last knight a way into the game." width="480"/>
-  <p><strong>29. After 11...b5. Can you save the bishop and keep both threats?</strong> Bc2 attacks e4. The pawn on d5 still attacks c6. Black can take on c3, but that gives White’s last knight a way into the game. <a href="../sources/ruy-lopez.md#g391">Game 391 · Aman as White</a> · <a href="https://youtu.be/H53lXaYoavc?t=6592s">Part 32 at 1:49:52</a></p>
+  <img src="assets/ruy-lopez/diagram-29-both.svg" alt="White to move after 11...b5. Can you save the bishop and keep both threats? Bc2 attacks e4. The pawn on d5 still attacks c6. If Black takes on c3, the knight on b1 can develop by taking back." width="480"/>
+  <p><strong>29. After 11...b5. Can you save the bishop and keep both threats?</strong> Bc2 attacks e4. The pawn on d5 still attacks c6. If Black takes on c3, the knight on b1 can develop by taking back. <a href="../sources/ruy-lopez.md#g391">Game 391 · Aman as White</a> · <a href="https://youtu.be/H53lXaYoavc?t=6592s">Part 32 at 1:49:52</a></p>
 </div>
 
 `12.Bc2 Nxc3 13.Nxc3 Na7`
@@ -398,7 +398,7 @@ Count what came off. White traded a rook and two pawns for two minor pieces. The
 
 - [Board 4](#recapture) — Before taking on d4, name the piece you want to develop next.
 - [Board 13](#reroute) — Find the route for the b1-knight and explain why the rook had to move first.
-- [Board 20](#first) — Try e5 and d5 in turn. Where will the pawn or knight on e5 be standing after the exchange?
+- [Board 20](#first) — Try e5 and d5 in turn. Which piece ends up on e5 each time, and how can you clear the diagonal for the bishop on b2?
 
 Then [play the interactive study](https://lichess.org/study/g42PJebG). The green arrows fade out as you go. In the last three chapters you have to find the moves yourself. To practise in your own study, import the [editable PGN](../pgn/ruy-lopez-lichess.pgn) with White at the bottom and choose **Interactive lesson**.
 

@@ -18,7 +18,7 @@ The guide follows the moves that were played. **Analysis** in the repertoire PGN
 | 1 | [Why leave c3 free?](../guides/ruy-lopez.md#spanish) | `Bb5` | +39 | `Bb5` | +35 |
 | 2 | [What do you want on d4 after the exchange?](../guides/ruy-lopez.md#c-pawn) | `d4` | +56 | `c3` | +55 |
 | 3 | [Which piece can defend e4 and clear f1?](../guides/ruy-lopez.md#rook) | `Re1` | +61 | `Re1` | +55 |
-| 4 | [Which recapture develops a piece next turn?](../guides/ruy-lopez.md#recapture) | `cxd4` | +63 | `cxd4` | +70 |
+| 4 | [Which recapture clears a square for the knight?](../guides/ruy-lopez.md#recapture) | `cxd4` | +63 | `cxd4` | +70 |
 | 5 | [Can you keep the pressure on c6?](../guides/ruy-lopez.md#retreat) | `Ba4` | +39 | `Ba4` | +37 |
 | 6 | [Is e5 really a free pawn?](../guides/ruy-lopez.md#exchange) | `O-O` | 0 | `Nxe5` | -68 |
 | 7 | [Why does Black chase the bishop now?](../guides/ruy-lopez.md#chase) | `Re1` | +38 | `Re1` | +43 |
@@ -33,7 +33,7 @@ The guide follows the moves that were played. **Analysis** in the repertoire PGN
 | 16 | [How can the knight move with a threat?](../guides/ruy-lopez.md#win-pawn) | `g4` | +220 | `Nf4` | +52 |
 | 17 | [Where should the second rook go?](../guides/ruy-lopez.md#file) | `Rd6` | +195 | `Red1` | +108 |
 | 18 | [Which side should your king head for?](../guides/ruy-lopez.md#king) | `Kf6` | +27 | `Kf6` | 0 |
-| 19 | [Can one pawn move help both bishops?](../guides/ruy-lopez.md#bishops) | `e5` | +255 | `b3` | +269 |
+| 19 | [How can you chase the knight and develop a bishop?](../guides/ruy-lopez.md#bishops) | `e5` | +255 | `b3` | +269 |
 | 20 | [Which pawn should move first?](../guides/ruy-lopez.md#first) | `d5` | +263 | `d5` | +267 |
 | 21 | [How do you bring the other bishop into play?](../guides/ruy-lopez.md#second) | `e5` | +290 | `e5` | +376 |
 | 22 | [Would you welcome a queen trade?](../guides/ruy-lopez.md#queens) | `Qd3` | +321 | `Qd3` | +352 |
