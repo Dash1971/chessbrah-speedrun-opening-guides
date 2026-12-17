@@ -135,6 +135,38 @@ def main():
         assert parent.san(last_move) == san, item["id"]
         assert item["caption"] in guide, item["id"]
         assert f'assets/london-system/{item["diagram"]}' in guide
+    # The diagrams show played moves. Only the arrows illustrate hypothetical recaptures.
+    comparisons = [
+        (25, "Bd3", "c4", "Bxf4", "exf4", "compare-bd3.svg"),
+        (117, "Bg3", "O-O", "Bxg3", "hxg3", "compare-bg3.svg"),
+    ]
+    for number, played, reply, capture, recapture, filename in comparisons:
+        source = corpus[number - 1]
+        board = board_at(source, 12)
+        board.push_san(played)
+        assert board.fen() == board_at(source, 13).fen()
+        assert board.san(list(source.mainline_moves())[13]) == reply
+        svg = (ROOT / "guides/assets/london-system" / filename).read_text()
+        assert f"assets/london-system/{filename}" in guide
+        assert board.fen() in svg and svg_pieces(svg) == board.piece_map()
+        piece_placements += len(board.piece_map())
+        board.push_san(capture)
+        board.push_san(recapture)
+        assert board.is_valid()
+    # In game 38 the trade happened, and the h1-rook took on h7 after the queens came off.
+    attack = list(corpus[37].mainline())
+    assert [node.san() for node in attack[12:15]] == ["Bg3", "Bxg3", "hxg3"]
+    assert not attack[22].board().queens
+    assert attack[44].move.uci() == "h1h7" and attack[44].san() == "Rxh7+"
+    assert attack[48].san() == "Rdh1" and attack[-1].san() == "Rh8+"
+    # Check both examples of the Part 11 choice, plus all transpositions at move seven.
+    assert board_at(corpus[65], 13).fen() == board_at(corpus[85], 13).fen()
+    for number, move, answer in [(66, "Qc7", "Bxd6"), (86, "Nc6", "Bg3")]:
+        assert [node.san() for node in list(corpus[number - 1].mainline())[13:15]] == [move, answer]
+    target = board_at(corpus[116], 12).fen().split()[:4]
+    choices = {i: list(g.mainline())[12].san() for i, g in enumerate(corpus, 1)
+               if board_at(g, 12).fen().split()[:4] == target}
+    assert choices == {117: "Bg3", 118: "Bg3", 125: "Bg3"}
     tactical_lines = json.loads((ROOT / "sources/london-system-tactical-lines.json").read_text())
     endings = {}
     for line in tactical_lines:
@@ -227,7 +259,8 @@ def main():
                 quoted_moves = board.move_stack
                 assert any(list(game.mainline_moves())[:len(quoted_moves)] == quoted_moves for game in corpus), literal
                 prose_lines += 1
-    print(json.dumps(dict(corpus_games=len(corpus), diagrams=len(manifest), excerpts=len(excerpts),
+    print(json.dumps(dict(corpus_games=len(corpus), diagrams=len(manifest) + len(comparisons),
+          comparison_boards=len(comparisons), excerpts=len(excerpts),
           repository_games_and_chapters=game_count, legal_moves_including_variations=move_count,
           local_links=local_links, bounded_video_timestamps=video_times,
           complete_initial_position_prose_lines=prose_lines,
