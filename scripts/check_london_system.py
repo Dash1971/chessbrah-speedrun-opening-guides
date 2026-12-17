@@ -135,24 +135,47 @@ def main():
         assert parent.san(last_move) == san, item["id"]
         assert item["caption"] in guide, item["id"]
         assert f'assets/london-system/{item["diagram"]}' in guide
-    # The diagrams show played moves. Only the arrows illustrate hypothetical recaptures.
+    # Check all four comparison boards against the source scores.
     comparisons = [
-        (25, "Bd3", "c4", "Bxf4", "exf4", "compare-bd3.svg"),
-        (117, "Bg3", "O-O", "Bxg3", "hxg3", "compare-bg3.svg"),
+        (25, 13, "Bd3", "c4", "compare-bd3.svg"),
+        (117, 13, "Bg3", "O-O", "compare-bg3.svg"),
+        (57, 6, "e6", "Nd2", "compare-h3-d5.svg"),
+        (7, 6, "e6", "h3", "compare-h3-d6.svg"),
     ]
-    for number, played, reply, capture, recapture, filename in comparisons:
+    for number, ply, played, reply, filename in comparisons:
         source = corpus[number - 1]
-        board = board_at(source, 12)
+        board = board_at(source, ply - 1)
         board.push_san(played)
-        assert board.fen() == board_at(source, 13).fen()
-        assert board.san(list(source.mainline_moves())[13]) == reply
+        assert board.fen() == board_at(source, ply).fen()
+        assert board.san(list(source.mainline_moves())[ply]) == reply
         svg = (ROOT / "guides/assets/london-system" / filename).read_text()
         assert f"assets/london-system/{filename}" in guide
         assert board.fen() in svg and svg_pieces(svg) == board.piece_map()
         piece_placements += len(board.piece_map())
+    for number, capture, recapture in [(25, "Bxf4", "exf4"), (117, "Bxg3", "hxg3")]:
+        board = board_at(corpus[number - 1], 13)
         board.push_san(capture)
         board.push_san(recapture)
         assert board.is_valid()
+    # At move four only the d-pawn differs. Before Nf3 the queen can still take on h5.
+    d5, d6 = (board_at(corpus[n - 1], 6) for n in (57, 7))
+    assert d5.turn == d6.turn == chess.WHITE
+    assert not d5.is_attacked_by(chess.BLACK, chess.E5)
+    assert d6.attackers(chess.BLACK, chess.E5) == chess.SquareSet([chess.D6])
+    for board, square, move in [(d5, chess.D5, "Nd2"), (d6, chess.D6, "h3")]:
+        line = board.copy()
+        for san in [move, "Nh5", "Qxh5"]:
+            line.push_san(san)
+        pawn = board.remove_piece_at(square)
+        assert pawn == chess.Piece(chess.PAWN, chess.BLACK)
+    assert d5 == d6
+    assert chess.H5 in board_at(corpus[56], 13).attacks(chess.D1)
+    for number, start, moves in [(57, 6, "Nd2 Bd6 Ngf3 Nh5 Be5 Bxe5 Nxe5"),
+                                 (7, 6, "h3 Bd7 Nf3"), (7, 16, "Bh2 e5"),
+                                 (26, 8, "h3"), (26, 17, "d6 O-O Nbd7 Bh2 e5"),
+                                 (6, 6, "h3 e5 Bh2")]:
+        nodes = list(corpus[number - 1].mainline())
+        assert [n.san() for n in nodes[start:start + len(moves.split())]] == moves.split(), number
     # In game 38 the trade happened, and the h1-rook took on h7 after the queens came off.
     attack = list(corpus[37].mainline())
     assert [node.san() for node in attack[12:15]] == ["Bg3", "Bxg3", "hxg3"]
