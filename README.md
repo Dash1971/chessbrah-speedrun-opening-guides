@@ -11,6 +11,7 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [The London System, as Aman Hambleton Plays It](guides/london-system.md)
 - [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
 - [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
+- [The Ruy López, as Aman Hambleton Plays It — Building Habits Level 4](guides/ruy-lopez.md)
 - [Building Chess Habits V1, as Aman Hambleton Teaches It](guides/building-habits-v1.md)
 - [The Stonewall Attack, as Aman Hambleton Plays It](guides/stonewall-attack.md)
 - [The Stonewall Defense, as Aman Hambleton Plays It](guides/stonewall-defense.md)
@@ -41,6 +42,9 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [Eric’s Caro-Kann Stockfish findings and reproducible checks](sources/eric-caro-kann-validation.md)
 - [Building Habits V2 — all 527 games](pgn/building-habits-v2-games.pgn)
 - [Building Habits V2 complete source index](sources/building-habits-v2.md)
+- Ruy López — [one-page cheat sheet](guides/ruy-lopez-cheat-sheet.pdf) · [30 annotated positions](pgn/ruy-lopez-repertoire.pgn) · [26 complete games](pgn/ruy-lopez-games.pgn)
+- [Ruy López — game and video index](sources/ruy-lopez.md) · [Stockfish checks](sources/ruy-lopez-validation.md)
+- [Ruy López — 34 interactive lessons on Lichess](https://lichess.org/study/g42PJebG) · [Editable study PGN](pgn/ruy-lopez-lichess.pgn)
 - [Building Habits V1 — all 394 games](pgn/building-habits-v1-games.pgn)
 - [Building Habits V1 complete source index](sources/building-habits-v1.md)
 - [Annotated Stonewall Attack games](pgn/stonewall-attack-annotated-games.pgn)
@@ -61,6 +65,8 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [Annotated King's Indian Attack repertoire PGN](pgn/kings-indian-attack-repertoire.pgn)
 - [King's Indian Attack speedrun source index](sources/kings-indian-attack-speedrun.md)
 - [Review notes for the contributed Taimanov draft](REVIEW.md)
+
+The Ruy López guide follows Aman’s seven games with White from the original Building Habits series. Two of its 30 boards let you play against Aman. The game index includes all 19 games where he faced the opening as Black.
 
 The King’s Indian Defense guide follows Black through 29 positions. The game index links 46 games to verified positions in the 12 videos and provides replays for all 86, including 13 played after the finale.
 
@@ -83,6 +89,8 @@ python3 scripts/build_kings_indian_defense.py
 python3 scripts/build_kings_indian_defense.py --check
 python3 scripts/render_stonewall_french_speedrun_diagrams.py
 python3 scripts/render_building_habits_v1_diagrams.py
+python3 scripts/build_ruy_lopez.py
+python3 scripts/build_ruy_lopez.py --check
 python3 scripts/render_building_habits_v2_diagrams.py
 ```
 

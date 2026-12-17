@@ -1,0 +1,184 @@
+[
+  {
+    "game": 15,
+    "topic": "Two ways to take on c6",
+    "notes": {
+      "8": "The b-pawn took towards the centre. Black’s pawn on d7 still blocks the queen. Compare game 93, where Aman changes his recapture."
+    }
+  },
+  {
+    "game": 21,
+    "topic": "Can the queen reach d4?",
+    "notes": {
+      "9": "White took on e5. With the d-pawn still at home, Black cannot play the double attack with ...Qd4 that you’ll see in game 93."
+    }
+  },
+  {
+    "game": 49,
+    "topic": "A different move order",
+    "notes": {
+      "7": "White started with Nc3 and reached a Four Knights position. To play c3 later, White first had to move this knight to e2."
+    }
+  },
+  {
+    "game": 93,
+    "topic": "The double attack",
+    "notes": {
+      "10": "The queen attacks the knight on e5 and the pawn on e4. If the knight drops back, Black recovers the pawn with check."
+    }
+  },
+  {
+    "game": 121,
+    "topic": "The knight moves twice",
+    "notes": {
+      "19": "A knight on d5 attacks the queen on f6. It has also vacated c3, so White can advance the c-pawn later."
+    }
+  },
+  {
+    "game": 130,
+    "topic": "A counterattack on f7",
+    "notes": {
+      "11": "The queen joins the knight in attacking f7. Black can take on e4 with check and offer a queen trade before White gets a second move."
+    }
+  },
+  {
+    "game": 134,
+    "topic": "The fork on f7",
+    "notes": {
+      "11": "The knight attacks the queen and rook. Count the attackers on f7 before relying on the fork. Black’s king can simply take the knight."
+    }
+  },
+  {
+    "game": 170,
+    "topic": "Taking the queen’s square away",
+    "notes": {
+      "9": "With c3 White controls d4. If the knight takes e5 next, Black will need a different answer from the one in game 93."
+    }
+  },
+  {
+    "game": 181,
+    "topic": "A second pawn on d4",
+    "notes": {
+      "17": "White gave up the light-squared bishop on c6. Now the c-pawn can replace the d-pawn, attacking the bishop on c5 again."
+    }
+  },
+  {
+    "game": 188,
+    "topic": "A retreat to c4",
+    "notes": {
+      "7": "The bishop switches its attention to f7. After Nc3 the opening looks more like an Italian, and the c-pawn has to wait."
+    }
+  },
+  {
+    "game": 200,
+    "topic": "What happens after Nxc6?",
+    "notes": {
+      "11": "White has taken two pawns. Black can take the knight with the b-pawn and keep the queen on d4. Count the material after the recapture."
+    }
+  },
+  {
+    "game": 203,
+    "topic": "Which pawn took back?",
+    "notes": {
+      "25": "There were two ways to recapture with a pawn. White chose the pawn on e3, leaving c3 occupied and the e4-pawn dependent on the knight on d2."
+    }
+  },
+  {
+    "game": 214,
+    "topic": "The knight clears c3",
+    "notes": {
+      "27": "The knight retreated to e2 so that c3 and d4 were possible. Compare the move order in game 303, where the pawn went first."
+    }
+  },
+  {
+    "game": 236,
+    "topic": "A diagonal to the rook",
+    "notes": {
+      "21": "The pawn attacks the knight on c6. Look behind it. If the knight moves, the bishop on a4 can see all the way to the rook on e8."
+    }
+  },
+  {
+    "game": 282,
+    "topic": "A pair of connected pawns",
+    "notes": {
+      "19": "White’s e-pawn attacks the knight on f6. Black can plant that knight on e4 because the pawn on d5 protects it."
+    }
+  },
+  {
+    "game": 301,
+    "topic": "Why play ...b5 now?",
+    "notes": {
+      "12": "The rook on e1 guards e4. By driving the bishop off a4, Aman takes Bxc6 out of the position."
+    }
+  },
+  {
+    "game": 303,
+    "topic": "The pin White prevented",
+    "notes": {
+      "17": "A bishop on g4 could pin the knight on f3 to the queen. White wants both pieces available to defend d4."
+    }
+  },
+  {
+    "game": 305,
+    "topic": "Giving up the bishop",
+    "notes": {
+      "16": "White’s c-pawn still occupies c2. After the trade on b3, which pawn would you use to take back if you wanted to keep c3 available?"
+    }
+  },
+  {
+    "game": 308,
+    "topic": "The cost of clearing the c-file",
+    "notes": {
+      "37": "Follow the c-file from Black’s queen on c7 to White’s bishop on c2. Both c-pawns and the knight on c6 have left the file."
+    }
+  },
+  {
+    "game": 309,
+    "topic": "Keep two defenders",
+    "notes": {
+      "21": "If Black trades a bishop for the knight on f3 and White recaptures with the queen, both defenders of d4 disappear. This pawn move prevents ...Bg4."
+    }
+  },
+  {
+    "game": 323,
+    "topic": "A different job for the rook",
+    "notes": {
+      "9": "The queen guards e4. After castling, White can use the rook on d1 to support the d-pawn instead of putting it on e1."
+    }
+  },
+  {
+    "game": 359,
+    "topic": "The pin breaks",
+    "notes": {
+      "27": "The knight from b1 has reached g3 and attacks the bishop on h5. White’s g-pawn hasn’t had to move."
+    }
+  },
+  {
+    "game": 374,
+    "topic": "A choice of routes",
+    "notes": {
+      "23": "The knight is heading for g3. Look at c3 again after the pawns are exchanged. The knight could have used that square if White had waited."
+    }
+  },
+  {
+    "game": 389,
+    "topic": "Opening the d-file",
+    "notes": {
+      "17": "Once Black recaptures on e5, the d-file will be open for White’s queen. Watch how Aman gains time against the queen on f6."
+    }
+  },
+  {
+    "game": 391,
+    "topic": "Two knights in a fork",
+    "notes": {
+      "21": "White has given up a rook for a bishop. The pawn now attacks both knights, but Black can still gain time by attacking the bishop on a4."
+    }
+  },
+  {
+    "game": 394,
+    "topic": "A rook on the c-file",
+    "notes": {
+      "38": "Count the captures on c1. Once White’s last rook arrives there, the knight on a3 can take the bishop on b1."
+    }
+  }
+]

@@ -299,6 +299,8 @@ The full PGN is the better place to study the repertoire game by game. It contai
 
 At roughly 1550, Aman begins "taking off the training wheels": [Part 27, 0:45](https://www.youtube.com/watch?v=x82SIL6XCHI&t=45s).
 
+For a board-by-board example, [play through Aman’s Ruy López](ruy-lopez.md). Look at how he prepares d4 and where he puts the knight that used to go straight to c3.
+
 The big changes are:
 
 - sacrifices and gambits can be considered;
@@ -359,7 +361,7 @@ The progression matters. The early rule got the king moving. The later study tel
 
 ![Nimzo imbalance](assets/building-habits-v1/diagram-14-nimzo-imbalance.svg)
 
-Level 4 keeps `1.e4` but no longer relies only on the Four Knights against `...e5`; Aman brings in the Ruy Lopez. Against `1.d4`, he introduces the Nimzo-Indian when White allows it.
+Level 4 keeps `1.e4` but no longer relies only on the Four Knights against `...e5`; Aman brings in the [Ruy López](ruy-lopez.md). Against `1.d4`, he introduces the Nimzo-Indian when White allows it.
 
 The Nimzo fits the new lessons because `...Bb4` and `...Bxc3` create exactly the imbalances Level 4 is studying: bishop against knight, doubled pawns, weak squares, and play against a pawn structure. Aman explains that purpose in [Part 27 at 3:10:31](https://www.youtube.com/watch?v=x82SIL6XCHI&t=11431s).
 
