@@ -82,6 +82,7 @@ To regenerate them:
 
 ```sh
 python3 -m pip install -r scripts/requirements.txt
+python3 scripts/check_taimanov_v1.py
 python3 scripts/build_taimanov_v2.py
 python3 scripts/enrich_london_video_links.py
 python3 scripts/render_london_system_diagrams.py

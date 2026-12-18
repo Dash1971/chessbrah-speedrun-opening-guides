@@ -4,7 +4,7 @@ A practical guide to Aman's Taimanov speedrun, from 400 to 2400. The aim is to l
 
 Source series: [Aman's Taimanov Speedrun](https://www.youtube.com/playlist?list=PLUjxDD7HNNTjZAD99gBAKVm_ZipXTtNYn)
 
-Companion study: [annotated repertoire PGN](../pgn/taimanov-sicilian-repertoire.pgn)
+[12 model lines](../pgn/taimanov-sicilian-repertoire.pgn) · [84 complete games](../pgn/taimanov-v1-games.pgn) · [Game index and video links](../sources/taimanov-v1.md) · [Compare the two runs](taimanov-v2-comparison.md)
 
 All boards are shown from Black's side, matching Aman's point of view in the speedrun. Green arrows show Black's plans, blue arrows show piece routes or lines, red marks an immediate tactical target, and gold circles mark the square that makes the idea work.
 

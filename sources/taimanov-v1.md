@@ -12,7 +12,7 @@ The download includes 255 written notes, 73 side lines and 10 move symbols from 
 
 ## What the links show
 
-Each game opens with one YouTube link near the start of play or the first position visible in the edit. The times are approximate. The move comments contain the original En Croissant notes.
+Each game opens with one YouTube link near the start of play or the first position visible in the edit. The times are approximate. The move comments preserve the En Croissant notes with one correction. In game 81, Black recaptured on c6 with the b-pawn.
 
 The [vonamiat account](https://www.chess.com/member/vonamiat) played both colours and used other openings. The [monthly archives](https://api.chess.com/pub/player/vonamiat/games/archives) for May through September 2023 contain 180 games with Black. In 105 of those Aman played 1…c5, including against some first moves other than e4. The [source PGN](taimanov-v1-original-games.pgn) preserves the Chess.com scores of those 105 games.
 
