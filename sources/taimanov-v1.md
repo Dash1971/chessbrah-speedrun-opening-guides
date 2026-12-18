@@ -6,9 +6,9 @@ Play through the complete games on Lichess in [episodes 1–10](https://lichess.
 
 ## Games with notes
 
-[Play the 43 annotated games on Lichess](https://lichess.org/study/821b5EiS). The game numbers match the index below. In game 4 against Ahja21, try 5.Nxc6 in the side line. Which pawn should take back? How would the answer change if Black had already played …Qc7 and …b5?
+[Play the 44 annotated games on Lichess](https://lichess.org/study/821b5EiS). The game numbers match the index below. In game 4 against Ahja21, try 5.Nxc6 in the side line. Which pawn should take back? How would the answer change if Black had already played …Qc7 and …b5?
 
-The download includes 251 written notes, 72 side lines and 10 move symbols from chessforcorn’s En Croissant collection. The notes reflect the player’s own study of the videos. The original moves and clocks match the Chess.com scores. Where a username changed, the index follows the current archive. The video references below replace the earlier episode labels.
+The download includes 255 written notes, 73 side lines and 10 move symbols from chessforcorn’s En Croissant collection. The notes reflect the player’s own study of the videos. The original moves and clocks match the Chess.com scores. Where a username changed, the index follows the current archive. The video references below replace the earlier episode labels.
 
 ## What the links show
 

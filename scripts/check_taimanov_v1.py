@@ -72,7 +72,7 @@ def main():
                     previous = (episode, int(seconds))
                     points += int(node is not game)
     assert not remaining and episodes == set(range(1, 21)) and points == 297
-    assert (notes, annotated, variations, glyphs) == (251, 43, 72, 10), (notes, annotated, variations, glyphs)
+    assert (notes, annotated, variations, glyphs) == (255, 44, 73, 10), (notes, annotated, variations, glyphs)
     print("Verified 84 filmed games, 21 additional games and 297 move links across 20 episodes.")
 
 
