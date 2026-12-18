@@ -2,7 +2,7 @@
 
 A practical guide to Aman's second Taimanov speedrun, from the 400–500 episode through the 2400–2500 finale. Start with the usual squares for Black's pieces, then look at the moves White can play to change the order.
 
-[Source series](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) · [Annotated repertoire PGN](../pgn/taimanov-v2-repertoire.pgn) · [113 complete games](../pgn/taimanov-v2-games.pgn) · [Parts 20–21 only](../pgn/taimanov-v2-episodes-20-21.pgn) · [Video index](../sources/taimanov-v2.md)
+[Source series](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) · [Annotated repertoire PGN](../pgn/taimanov-v2-repertoire.pgn) · [113 complete games](../pgn/taimanov-v2-games.pgn) · [Video index](../sources/taimanov-v2.md)
 
 **New in Parts 20 and 21.** In the study PGN, try [the knight first against the Bind](#bind-knight) in chapter 24, [chase the queen on d3](#queen-d3) in chapter 25 and [bring a rook to a2](#a-file) in chapter 26.
 

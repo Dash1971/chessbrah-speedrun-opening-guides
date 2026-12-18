@@ -255,14 +255,13 @@ def main():
     assert len(sources) == 113
     assert sum(len(r["comments"]) for r in rows) == 313
     export(games, "games", check)
-    # The update must be exactly the tail of the full PGN, in playlist order.
+    # Confirm that the full collection ends with all games from Parts 20 and 21.
     assert all(row["part"] < 20 for row in rows[:-12])
     assert [(r["part"], r["chapter"]) for r in rows[-12:]] == [
         (part, n) for part, count in [(20, 5), (21, 7)] for n in range(1, count + 1)
     ]
     assert sum(len(r["points"]) for r in rows[-12:]) == 279
     assert sum(len(r["comments"]) for r in rows[-12:]) == 38
-    finale = games[-12:]
     # Check the transpositions and replies reported in the comparison guide.
     for ply, expected in [
         (9, {"G098": "Bc5", "G148": "Nf6", "G160": "Bc5"}),
@@ -275,7 +274,6 @@ def main():
             if len(nodes) > ply and nodes[ply - 1].board().fen().split()[:4] == target.fen().split()[:4]:
                 replies[key] = nodes[ply].san()
         assert replies == expected, replies
-    export(finale, "episodes-20-21", check)
     assert len(items) == len({item["id"] for item in items}) == 26
     verify_searches(sources, items)
     studies = [excerpt(*sources[item["game"]], item, i, check) for i, item in enumerate(items, 1)]
