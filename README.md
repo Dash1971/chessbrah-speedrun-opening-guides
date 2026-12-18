@@ -27,8 +27,9 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 ## Study material
 
 - Taimanov V2 — [one-page cheat sheet](guides/taimanov-v2-cheat-sheet.pdf) · [side-by-side comparison](guides/taimanov-v2-comparison.pdf)
-- [Taimanov V2 — all 101 games from the first 19 public episodes, with YouTube timestamps and move notes](pgn/taimanov-v2-games.pgn)
-- [Taimanov V2 — 23 annotated study chapters](pgn/taimanov-v2-repertoire.pgn)
+- [Taimanov V2 — all 113 games from 21 episodes, with YouTube timestamps and move notes](pgn/taimanov-v2-games.pgn)
+- [Taimanov V2 — just the 12 new games from episodes 20 and 21](pgn/taimanov-v2-episodes-20-21.pgn)
+- [Taimanov V2 — 26 annotated study chapters](pgn/taimanov-v2-repertoire.pgn)
 - [Taimanov V2 — game and video index](sources/taimanov-v2.md) · [Original Chess.com scores](sources/taimanov-v2-original-games.pgn) · [Stockfish checks](sources/taimanov-v2-validation.md)
 - [Aman’s London — all 130 recovered five-minute games](pgn/london-system-games.pgn)
 - [Aman’s London — 22 annotated study chapters](pgn/london-system-repertoire.pgn)
@@ -70,7 +71,7 @@ The Ruy López guide follows Aman’s seven games with White from the original B
 
 The King’s Indian Defense guide follows Black through 29 positions. The game index links 46 games to verified positions in the 12 videos and provides replays for all 86, including 13 played after the finale.
 
-Taimanov V2 has 34 boards in the guide and nine pairs in the comparison. Three boards appear in both documents. Aman’s London guide adds 22 study diagrams, [a side-by-side comparison of Bd3 and Bg3](guides/london-system.md#leave-the-bishop-on-f4-or-play-bg3) and a directly recovered Chess.com corpus. All 130 published games and 22 excerpts include YouTube links in headers and opening comments; timestamps identify verified game/review points rather than exact starts. Its source index explains the historical account rename and the exclusions needed to isolate the five-minute run. Eric’s Caro-Kann guide adds 22 Black-oriented, game-derived diagrams, with Stockfish-checked tactical corrections and explicit distinctions between played moves and editorial analysis. Building Habits V2 adds 15 instructional boards across its four levels; V1 adds 14. The transcript-led Stonewall Attack, Stonewall Defense, and French guides add 41 diagrams: 13 White-oriented Stonewall Attack boards, 13 Black-oriented Stonewall Defense boards, and 15 Black-oriented French boards. The Taimanov guide includes 13 annotated boards; the Queen's Gambit adds 15; the Orangutan and King's Indian Attack add 16 each. The SVGs are built from validated FENs or legal SAN sequences by the reproducible rendering scripts.
+Taimanov V2 has 37 boards in the guide and nine pairs in the comparison. Three boards appear in both documents. Aman’s London guide adds 22 study diagrams, [a side-by-side comparison of Bd3 and Bg3](guides/london-system.md#leave-the-bishop-on-f4-or-play-bg3) and a directly recovered Chess.com corpus. All 130 published games and 22 excerpts include YouTube links in headers and opening comments; timestamps identify verified game/review points rather than exact starts. Its source index explains the historical account rename and the exclusions needed to isolate the five-minute run. Eric’s Caro-Kann guide adds 22 Black-oriented, game-derived diagrams, with Stockfish-checked tactical corrections and explicit distinctions between played moves and editorial analysis. Building Habits V2 adds 15 instructional boards across its four levels; V1 adds 14. The transcript-led Stonewall Attack, Stonewall Defense, and French guides add 41 diagrams: 13 White-oriented Stonewall Attack boards, 13 Black-oriented Stonewall Defense boards, and 15 Black-oriented French boards. The Taimanov guide includes 13 annotated boards; the Queen's Gambit adds 15; the Orangutan and King's Indian Attack add 16 each. The SVGs are built from validated FENs or legal SAN sequences by the reproducible rendering scripts.
 
 To regenerate them:
 

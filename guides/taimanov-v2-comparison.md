@@ -6,7 +6,7 @@ Keep the first five moves. The first change worth learning comes when White deve
 
 [Side-by-side PDF](taimanov-v2-comparison.pdf) · [Original Taimanov guide](taimanov-sicilian.md) · [V2 guide](taimanov-v2.md) · [Original study](../pgn/taimanov-sicilian-repertoire.pgn) · [V2 study](../pgn/taimanov-v2-repertoire.pgn) · [Games and video links](../sources/taimanov-v2.md)
 
-All boards are shown from Black's side. Green arrows show Black's plans, blue arrows show routes or support, red marks a threat and gold circles pick out the square to watch. The original boards come from the [first study's 12 model lines](../sources/taimanov-speedrun.md). The V2 boards come from the 101 games in the first 19 public episodes. Counts include transpositions. Video links start near the move or discussion.
+All boards are shown from Black's side. Green arrows show Black's plans, blue arrows show routes or support, red marks a threat and gold circles pick out the square to watch. The original boards come from the [first study's 12 model lines](../sources/taimanov-speedrun.md). The V2 boards come from the 113 games in all 21 episodes. Counts include transpositions. Video links start near the move or discussion.
 
 ### Guide map
 
@@ -36,10 +36,11 @@ All boards are shown from Black's side. Green arrows show Black's plans, blue ar
 
 Aman [explains his preference for serious games](https://www.youtube.com/watch?v=_qa3jahCbOk&t=1307s) and [why the blitz move often works](https://www.youtube.com/watch?v=_qa3jahCbOk&t=1690s). For serious play he prefers `7...Nf6`. In blitz `7...b5` often buys time because White spends a move on `a3`, but White can skip it.
 
-**What to play.** All four V2 games that reached `7.Be2` in this line went `7...Nf6`. Now read White's eighth move.
+**What to play.** Aman played `7...Nf6` all five times he reached this position. Now read White's eighth move.
 
 - **`8.O-O`** — play through `8...Bb4`. In [G134](https://www.youtube.com/watch?v=6dRhxym3YRo&t=498s), `9.Nb1` simply allowed `9...Nxe4`. In [G117](../sources/taimanov-v2.md#g117), `9.Nxc6 bxc6 10.Qd4 c5` gained time against the queen.
 - **`8.f3`** — the pawn now guards e4. Black went back to queenside play with `8...Be7 9.Qd2 b5` in [G103](../sources/taimanov-v2.md#g103) and `8...b5` straight away in [G118](https://www.youtube.com/watch?v=_qa3jahCbOk&t=1808s).
+- **`8.Qd3`** — in [G158](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1316s) White played Be2 before Be3. After `8...Ne5 9.Qd2`, the knight can attack the queen again from c4.
 
 ## 2. The c6 recapture
 
@@ -61,7 +62,7 @@ The first study asks whether the queen can take safely. V2 adds a question that 
 
 The [original pawn lesson](https://www.youtube.com/watch?v=vtqJ1t61RsE&t=2632s) and [queen lesson](https://www.youtube.com/watch?v=TCHRY9buSzI&t=1510s) both survive. Chapter 5 of the first study gives this same early `...bxc6` line. The useful comparison is how Aman chose between the two plans in one V2 episode.
 
-- **Both immediate captures** went `6...bxc6 7.Bd3 d5 8.O-O Nf6`. [G141](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=632s) continued `9.exd5 cxd5`. In [G143](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1058s), `9.Qe2 Be7 10.e5 Nd7` left the centre closed.
+- **Both immediate captures in Part 19** went `6...bxc6 7.Bd3 d5 8.O-O Nf6`. [G141](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=632s) continued `9.exd5 cxd5`. In [G143](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1058s), `9.Qe2 Be7 10.e5 Nd7` left the centre closed.
 - **The later capture** in [G144](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1525s) came after `7.Bd3 b5 8.O-O Bb7`. Aman used `9...Qxc6` and eventually mated on g2.
 
 **What to play.** If the pawn can build a centre, consider `...bxc6` before reaching for the queen. If the bishop is already on b7, count the defenders of e4.
@@ -115,7 +116,7 @@ White controls b5 and d5. Black attacks the centre with pieces. **Which comes fi
   <p><strong>V2 against Brunotheoc after 5...Bc5.</strong> The bishop and c6-knight attack d4 together. Black's other knight is still on g8. White has to decide how to protect d4 or where to move the knight.</p>
 </div>
 
-Aman [calls this an experiment](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1385s). There was just one direct `5.c4` in the filmed sample. The [original order](https://www.youtube.com/watch?v=XwemT5NgoRk&t=1411s) also occurred by transposition in [G040](https://www.youtube.com/watch?v=jX2RYCusphU&t=1099s), where White started with `3.c4`.
+Aman [called the bishop move an experiment](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1385s). In [Part 20](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=440s) he played `5...Nf6 6.Nc3 Bc5`. In [Part 21](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1696s) he reached the same position via `3.c4` and tried `5...Bc5` straight away. White replied `6.Nb5`.
 
 **What to play.** Keep `5...Nf6` as a familiar starting point. To try the bishop move, learn the point of [G098](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1070s).
 
