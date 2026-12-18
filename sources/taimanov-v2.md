@@ -4,8 +4,6 @@
 
 **Snapshot of 18 December 2026.** Chessbrah’s [Taimanov V2 playlist](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) covers 21 episodes, from 400–500 to 2400–2500. The 113 game chapters match 113 distinct three-minute games by [manovtai](https://www.chess.com/member/manovtai) as Black. This index follows the edited series, including ten games that began with a move other than e4. The score from Black’s side was **109 wins, two draws and two losses**. G080 ended in stalemate. In G154 Black ran out of time when White had only a king.
 
-**Updating an existing collection?** If you already have the first 101 games, import [just the 12 games from Parts 20 and 21](../pgn/taimanov-v2-episodes-20-21.pgn). The complete file already includes them.
-
 ### Scope and numbering
 
 The [archive list](https://api.chess.com/pub/player/manovtai/games/archives) gave three monthly exports. The table counts the full account before matching.

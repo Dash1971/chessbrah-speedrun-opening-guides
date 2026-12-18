@@ -29,7 +29,6 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - Taimanov V1 — [84 complete games from 20 episodes](pgn/taimanov-v1-games.pgn) · [game index, video links and 21 additional games](sources/taimanov-v1.md)
 - Taimanov V2 — [one-page cheat sheet](guides/taimanov-v2-cheat-sheet.pdf) · [side-by-side comparison](guides/taimanov-v2-comparison.pdf)
 - [Taimanov V2 — all 113 games from 21 episodes, with YouTube timestamps and move notes](pgn/taimanov-v2-games.pgn)
-- [Taimanov V2 — just the 12 new games from episodes 20 and 21](pgn/taimanov-v2-episodes-20-21.pgn)
 - [Taimanov V2 — 26 annotated study chapters](pgn/taimanov-v2-repertoire.pgn)
 - [Taimanov V2 — game and video index](sources/taimanov-v2.md) · [Original Chess.com scores](sources/taimanov-v2-original-games.pgn) · [Stockfish checks](sources/taimanov-v2-validation.md)
 - [Aman’s London — all 130 recovered five-minute games](pgn/london-system-games.pgn)
