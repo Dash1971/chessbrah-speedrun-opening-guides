@@ -4,7 +4,7 @@ A practical guide to Aman's second Taimanov speedrun, from the 400–500 episode
 
 [Source series](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) · [Annotated repertoire PGN](../pgn/taimanov-v2-repertoire.pgn) · [113 complete games](../pgn/taimanov-v2-games.pgn) · [Parts 20–21 only](../pgn/taimanov-v2-episodes-20-21.pgn) · [Video index](../sources/taimanov-v2.md)
 
-**New in Parts 20 and 21.** Compare [the two ways to meet the Bind](#bind-knight), [chase the queen on d3](#queen-d3) and [get the rook to a2](#a-file). These are chapters 24–26 in the study PGN.
+**New in Parts 20 and 21.** In the study PGN, try [the knight first against the Bind](#bind-knight) in chapter 24, [chase the queen on d3](#queen-d3) in chapter 25 and [bring a rook to a2](#a-file) in chapter 26.
 
 If you know the [first Taimanov guide](taimanov-sicilian.md), start with [what changed in V2](taimanov-v2-comparison.md). The [one-page cheat sheet](taimanov-v2-cheat-sheet.pdf) is a quick reminder for later.
 
@@ -199,7 +199,7 @@ Listen to [Aman comparing his blitz choice with his serious game preference](htt
   <p><strong>After 8.Qd3.</strong> The queen protects e4, but the knight on c6 can attack her twice. Start with <code>8...Ne5</code>. If she retreats to d2, which square lets you attack both the queen and the bishop on e3?</p>
 </div>
 
-[Watch the knight reach c4](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1316s) after `9.Qd2 b5 10.O-O Bb7 11.Rad1 Nc4`. The b5-pawn protects it there. White gave up the bishop on e2 with `12.Bxc4 Qxc4`.
+[Aman spots the second attack](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1316s) as soon as the queen retreats. He prepares it with `9.Qd2 b5 10.O-O Bb7`. Now [11.Rad1 Nc4](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1360s) forks the queen and the bishop on e3. The b5-pawn guards c4. White gives up the other bishop with `12.Bxc4 Qxc4`.
 
 ### A bishop on d3
 
@@ -247,7 +247,9 @@ In the [first game of Part 21](https://www.youtube.com/watch?v=RHQtDupeDqM&t=21s
   <p><strong>After 10.Nd2.</strong> White’s c4-pawn attacks d5. The pawn on c6 can replace the d-pawn if White takes it. That gives Black time to look for a way into White’s position on the queenside.</p>
 </div>
 
-[Follow the a-pawn](https://www.youtube.com/watch?v=RHQtDupeDqM&t=2482s) through `10...a5 11.b3 a4 12.Bb2 Bb7 13.Rab1 axb3 14.axb3 Ra2`. The rook has reached the second rank. Now `15.cxd5 cxd5` shows why Black was happy to leave the centre alone.
+[Follow the a-pawn](https://www.youtube.com/watch?v=RHQtDupeDqM&t=2482s) through `10...a5 11.b3 a4 12.Bb2 Bb7 13.Rab1 axb3 14.axb3 Ra2`. [The rook reaches a2](https://www.youtube.com/watch?v=RHQtDupeDqM&t=2560s) and attacks the bishop on b2. When White finally takes on d5, `15.cxd5 cxd5` replaces Black’s d-pawn with the pawn that started on b7.
+
+**Could White have interrupted that plan?** Yes. After `10...a5`, [the engine prefers](../sources/taimanov-v2-validation.md#g164-review) `11.e5` to the game’s `11.b3`. The pawn attacks the knight on f6, so Black needs to deal with that before pushing the a-pawn again.
 
 ## 8. The Maroczy Bind with 5.c4
 
@@ -371,7 +373,7 @@ All four direct gambit offers met `3...Nf6`. Three reached the Alapin. In the [f
 
 ### The Wing Gambit
 
-[Part 20, 16:51](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=1011s) starts with `1.e4 c5 2.b4`. White wants the c-pawn to leave the centre. Aman plays `2...d5` first. After `3.exd5 cxb4 4.c4`, the b4-pawn can take en passant with `4...bxc3`. White played `5.dxc3`. The [engine review](../sources/taimanov-v2-validation.md) suggests developing the knight with `5.Nxc3` instead.
+[Part 20, 16:51](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=1011s) starts with `1.e4 c5 2.b4`. White wants the c-pawn to leave the centre. Aman plays `2...d5` first. After `3.exd5 cxb4 4.c4`, the b4-pawn can take en passant with `4...bxc3`. White played `5.dxc3`. The [engine review](../sources/taimanov-v2-validation.md#g150-review) favours `4...e6` over the en passant capture. If Black does take, White can develop a piece with `5.Nxc3`.
 
 ### An early Bb5
 

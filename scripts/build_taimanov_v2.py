@@ -258,13 +258,26 @@ def main():
     assert len(sources) == 113
     assert sum(len(r["comments"]) for r in rows) == 313
     export(games, "games", check)
-    finale = [g for g, row in zip(games, rows) if row["part"] in (20, 21)]
-    assert [g.headers["YouTubeEpisode"] for g in finale] == ["20"] * 5 + ["21"] * 7
-    assert sum(len(row["points"]) for row in rows if row["part"] in (20, 21)) == 279
-    # The same Bind and two-bishop positions arise via different move orders.
-    for first, second, ply in [("G148", "G160", 9), ("G117", "G158", 13)]:
-        left, right = (list(sources[key][0].mainline())[ply - 1].board() for key in (first, second))
-        assert left.fen().split()[:4] == right.fen().split()[:4]
+    # The update must be exactly the tail of the full PGN, in playlist order.
+    assert all(row["part"] < 20 for row in rows[:-12])
+    assert [(r["part"], r["chapter"]) for r in rows[-12:]] == [
+        (part, n) for part, count in [(20, 5), (21, 7)] for n in range(1, count + 1)
+    ]
+    assert sum(len(r["points"]) for r in rows[-12:]) == 279
+    assert sum(len(r["comments"]) for r in rows[-12:]) == 38
+    finale = games[-12:]
+    # Check the transpositions and replies reported in the comparison guide.
+    for ply, expected in [
+        (9, {"G098": "Bc5", "G148": "Nf6", "G160": "Bc5"}),
+        (13, dict.fromkeys(["G103", "G117", "G118", "G134", "G158"], "Nf6")),
+    ]:
+        target = list(sources[next(iter(expected))][0].mainline())[ply - 1].board()
+        replies = {}
+        for key, (game, _) in sources.items():
+            nodes = list(game.mainline())
+            if len(nodes) > ply and nodes[ply - 1].board().fen().split()[:4] == target.fen().split()[:4]:
+                replies[key] = nodes[ply].san()
+        assert replies == expected, replies
     export(finale, "episodes-20-21", check)
     assert len(items) == len({item["id"] for item in items}) == 26
     verify_searches(sources, items)

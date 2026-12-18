@@ -4,11 +4,11 @@
 
 ## Recorded play
 
-The 113 chapter matches contain **8,060 plies**. Each game was replayed against the [source scores](taimanov-v2-original-games.pgn). All original tags, results, clock values, moves and final FENs agree. The annotated file adds 313 editorial move notes and 2,181 position links. Scores are in playlist order with the original PGN text preserved inside each game and blank lines normalized between games.
+The 113 chapter matches contain **8,060 plies**. Each game was replayed against the [source scores](taimanov-v2-original-games.pgn). All original tags, results, clock values, moves and final FENs agree. The annotated file adds 313 editorial move notes and 2,181 position links. The [12-game update](../pgn/taimanov-v2-episodes-20-21.pgn) contains the five games from Part 20 and seven from Part 21 in the same order as the full file. It adds 38 move notes and 279 position links. Scores are in playlist order with the original PGN text preserved inside each game and blank lines normalized between games.
 
 Every one of the 26 study main lines is a prefix of its source game. A star marks an excerpt even if it includes the mating move. The 11 analysis branches are editorial variations. All lines parse legally. The [guide](../guides/taimanov-v2.md) has 37 diagrams and the [comparison](../guides/taimanov-v2-comparison.md) has 18. Three appear in both. All 1,514 piece placements in the 52 SVGs were checked against the replayed boards with Black at the bottom. Six diagrams come from the [original model lines](../pgn/taimanov-sicilian-repertoire.pgn), including the long castling variation in chapter 3. The other 46 come from V2 game scores.
 
-For the comparison, positions were matched by piece placement, side to move, castling rights and legal en passant square, ignoring move counters. The 16 games reaching the position after `5.Nc3 Qc7` include transpositions through `2.Nc3`, `3.Nc3` or `1.Nf3`. G103, G117, G118, G134 and G158 reached the position after `6.Be3 a6 7.Be2`. G158 reversed the bishop moves. G141 and G143 featured 6.Nxc6 immediately after 5...Qc7. In G155 and G164 White took on c6 a move earlier. G079, G121, G126 and G136 were the four direct Smith–Morra offers. These small samples describe the published games and cannot establish a change in opening theory.
+For the comparison, positions were matched by piece placement, side to move, castling rights and legal en passant square, ignoring move counters. The 16 games reaching the position after `5.Nc3 Qc7` include transpositions through `2.Nc3`, `3.Nc3` or `1.Nf3`. G103, G117, G118, G134 and G158 reached the position after `6.Be3 a6 7.Be2`. G158 reversed the bishop moves. G141 and G143 featured `6.Nxc6` immediately after `5...Qc7`. In G155 and G164 White took on c6 a move earlier. G079, G121, G126 and G136 were the four direct Smith–Morra offers. These small samples describe the published games and cannot establish a change in opening theory.
 
 ## What to calculate before copying the game
 
@@ -23,9 +23,9 @@ For the comparison, positions were matched by piece placement, side to move, cas
 | [G115](taimanov-v2.md#g115) | `8...Nxe4` does not force a pawn win. The search found `9.d5 Qa5+` near level. Only after `9.Qxe4` does the fork on d5 hit both queen and bishop. |
 | [G112](taimanov-v2.md#g112) | `7...d6` is a useful retreat-square example. The engine preferred the immediate check `7...Qh4+ 8.g3`, taking advantage of White’s early f-pawn move. |
 | [G148](taimanov-v2.md#g148) and [G160](taimanov-v2.md#g160) | These games reached the same Bind position before Black’s fifth move. The search preferred `5...Nf6` in both. In G160 Aman tried `5...Bc5` and White chose `6.Nb5`. The engine preferred `6.Nb3`. |
-| [G150](taimanov-v2.md#g150) | The Wing Gambit shows a legal en passant capture. The search preferred `4...e6` to the played `4...bxc3` and `5.Nxc3` to White’s `5.dxc3`. |
+| <a id="g150-review"></a>[G150](taimanov-v2.md#g150) | The Wing Gambit shows a legal en passant capture. The search preferred `4...e6` to the played `4...bxc3` and `5.Nxc3` to White’s `5.dxc3`. |
 | [G158](taimanov-v2.md#g158) | The search agreed with `8...Ne5` and White’s `9.Qd2`. The knight later attacked the queen again from c4. |
-| [G164](taimanov-v2.md#g164) | After `10.Nd2` the engine preferred `10...Nd7`. Aman played `10...a5`. White could have pushed e5 straight away instead of playing b3. |
+| <a id="g164-review"></a>[G164](taimanov-v2.md#g164) | After `10.Nd2` the engine preferred `10...Nd7`. Aman played `10...a5`. White could have pushed e5 straight away instead of playing b3. |
 
 ## Additional checks on the annotations
 
