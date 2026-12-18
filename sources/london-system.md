@@ -74,7 +74,7 @@ These links locate caption passages, not independently measured game-start times
 | 7 | [0:46](https://www.youtube.com/watch?v=-guvn4tkgmU&t=46s), [8:04](https://www.youtube.com/watch?v=-guvn4tkgmU&t=484s) | exf4 is conditional on the c-pawn; coordinated development |
 | 8 | [4:02](https://www.youtube.com/watch?v=5iqm-aq7sEA&t=242s), [24:07](https://www.youtube.com/watch?v=5iqm-aq7sEA&t=1447s) | Central expansion against symmetry; queenside pressure |
 | 9 | [15:38](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=938s), [25:01](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1501s) | Be2 and a bishop shelter; delay the c-pawn when Black retains options |
-| 10 | [6:43](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=403s), [12:20](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=740s) | Nc3 versus ...d5/...g6; shelter the bishop against the Dutch |
+| 10 | [6:49](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=409s), [12:20](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=740s) | Nc3 versus ...d5/...g6; shelter the bishop against the Dutch |
 | 11 | [0:29](https://www.youtube.com/watch?v=vyxK0vqxowo&t=29s), [4:34](https://www.youtube.com/watch?v=vyxK0vqxowo&t=274s) | Decision rules; an attacking example that still ended in a loss |
 | 12 | [38:38](https://www.youtube.com/watch?v=EOfNcvkpQp8&t=2318s) | Develop the queenside promptly when ...c5 threatens pressure |
 | 13 | [9:38](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=578s), [31:10](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=1870s) | Space against ...d6; converting an attack into extra pawns |
@@ -96,6 +96,13 @@ These links locate caption passages, not independently measured game-start times
 - [Part 1, 10:41](https://www.youtube.com/watch?v=3bULUDwHYtc&t=641s) and [11:37](https://www.youtube.com/watch?v=3bULUDwHYtc&t=697s) cover …d6, the loss of e5 as a retreat and the purpose of h3.
 - The diagrams show games 57 and 7 after `3…e6`. [Part 9, 26:26](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1586s) explains Be5 against …Nh5. [Part 2, 0:51](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=51s) shows the early h3 against …d6.
 - In game 26 Aman plays h3 before Black commits the d-pawn. See [Part 5, 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). [At 13:34](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=814s), he questions the timing of 11.Bh2. In game 6, [Part 1, 42:31](https://www.youtube.com/watch?v=3bULUDwHYtc&t=2551s), he uses h2 immediately after …e5.
+
+### [Why play Nc3 against …g6?](../guides/london-system.md#why-play-nc3-against-g6)
+
+- Games 30 and 59 reach the same position after `5.h4`. Compare [Part 5, 50:08](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3008s) with [Part 10, 0:51](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=51s).
+- **Left diagram, game 59 after 6…Nc6.** In Part 10 Aman explains [the timing of Nb5 at 1:32](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=92s), [the pressure on c7 at 2:17](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=137s) and [his preference for Nc3 over c3 at 6:49](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=409s).
+- **Right diagram, game 63 after 3…Bg7.** [Part 10, 23:40](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1420s) shows how Aman plays against …d6. [At 24:04](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1444s) he discusses queenside castling and f3. The comparison of the bishop’s diagonal and the knight’s defence of e4 comes from replaying the games.
+- [Part 17, 45:42](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=2742s) covers Aman’s general preference for Nc3 against a fianchetto.
 
 ## Complete recovered game index
 
