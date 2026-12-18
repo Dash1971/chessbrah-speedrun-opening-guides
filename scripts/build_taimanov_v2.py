@@ -15,7 +15,7 @@ import chess.svg
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "sources"
 RAW = SOURCE / "taimanov-v2-original-games.pgn"
-DIGEST = "474565384b058b19cf11a7b3c6ad94e3d2de8d6e58104148ac4bd880989240b3"
+DIGEST = "a192c25087b2efdd1d6bfe3ba9bbc7b436ebc4681132ac4bb86b9107f2590375"
 AUTHOR = "Chessbrah speedrun opening guides"
 
 
@@ -247,18 +247,26 @@ def main():
     games = list(read_games(RAW.read_text()))
     rows = json.loads((SOURCE / "taimanov-v2-games.json").read_text())
     items = json.loads((SOURCE / "taimanov-v2-positions.json").read_text())
-    assert len(rows) == len(games) == len({r["url"] for r in rows}) == 101
-    assert len({(r["part"], r["chapter"]) for r in rows}) == 101
-    assert len({r["video"] for r in rows}) == 19
-    assert sum(len(r["points"]) for r in rows) == 1902
+    assert len(rows) == len(games) == len({r["url"] for r in rows}) == 113
+    assert len({(r["part"], r["chapter"]) for r in rows}) == 113
+    assert len({r["video"] for r in rows}) == 21
+    assert sum(len(r["points"]) for r in rows) == 2181
     sources = {}
     for game, row in zip(games, rows):
         annotate(game, row)
         sources[row["id"]] = (game, row)
-    assert len(sources) == 101
-    assert sum(len(r["comments"]) for r in rows) == 275
+    assert len(sources) == 113
+    assert sum(len(r["comments"]) for r in rows) == 313
     export(games, "games", check)
-    assert len(items) == len({item["id"] for item in items}) == 23
+    finale = [g for g, row in zip(games, rows) if row["part"] in (20, 21)]
+    assert [g.headers["YouTubeEpisode"] for g in finale] == ["20"] * 5 + ["21"] * 7
+    assert sum(len(row["points"]) for row in rows if row["part"] in (20, 21)) == 279
+    # The same Bind and two-bishop positions arise via different move orders.
+    for first, second, ply in [("G148", "G160", 9), ("G117", "G158", 13)]:
+        left, right = (list(sources[key][0].mainline())[ply - 1].board() for key in (first, second))
+        assert left.fen().split()[:4] == right.fen().split()[:4]
+    export(finale, "episodes-20-21", check)
+    assert len(items) == len({item["id"] for item in items}) == 26
     verify_searches(sources, items)
     studies = [excerpt(*sources[item["game"]], item, i, check) for i, item in enumerate(items, 1)]
     verify_examples(sources, {g.headers["StudyId"]: g for g in studies})

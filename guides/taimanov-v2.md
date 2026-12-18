@@ -1,8 +1,10 @@
 # The Taimanov, as Aman Hambleton Plays It — V2
 
-A practical guide to Aman's second Taimanov speedrun, from 400 to 2300. Start with the usual squares for Black's pieces, then look at the moves White can play to change the order.
+A practical guide to Aman's second Taimanov speedrun, from the 400–500 episode through the 2400–2500 finale. Start with the usual squares for Black's pieces, then look at the moves White can play to change the order.
 
-[Source series](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) · [Annotated repertoire PGN](../pgn/taimanov-v2-repertoire.pgn) · [101 complete games](../pgn/taimanov-v2-games.pgn) · [Video index](../sources/taimanov-v2.md)
+[Source series](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) · [Annotated repertoire PGN](../pgn/taimanov-v2-repertoire.pgn) · [113 complete games](../pgn/taimanov-v2-games.pgn) · [Parts 20–21 only](../pgn/taimanov-v2-episodes-20-21.pgn) · [Video index](../sources/taimanov-v2.md)
+
+**New in Parts 20 and 21.** Compare [the two ways to meet the Bind](#bind-knight), [chase the queen on d3](#queen-d3) and [get the rook to a2](#a-file). These are chapters 24–26 in the study PGN.
 
 If you know the [first Taimanov guide](taimanov-sicilian.md), start with [what changed in V2](taimanov-v2-comparison.md). The [one-page cheat sheet](taimanov-v2-cheat-sheet.pdf) is a quick reminder for later.
 
@@ -34,7 +36,7 @@ Black's usual destinations are easy to remember in pairs.
 - **`...Bb7` and `...Rc8`** put two pieces behind the knight on c6. When the knight moves, check what both pieces can see.
 - **`...Nf6` and `...Be7`** prepare castling. If White plays `Be3` and `Be2` together, look at [the other square for the bishop](#bishop) before settling on e7.
 
-Only 15 of the 101 games in the first 19 public episodes reached the diagram, counting transpositions. If White puts a pawn on [c3](#alapin) or [c4](#bind), or a bishop on [c4](#bowdler), the position has already changed.
+Only 16 of the 113 games reached the diagram, counting transpositions. If White puts a pawn on [c3](#alapin) or [c4](#bind), or a bishop on [c4](#bowdler), the position has already changed.
 
 ### When the knight jumps to b5
 
@@ -171,7 +173,7 @@ Return to [the first board of the English Attack](https://www.youtube.com/watch?
 
 ### Be3 before Be2
 
-Compare the [short castling position](#short) with `5.Nc3 Qc7 6.Be3 a6 7.Be2`. The extra bishop move gives Black time to put pressure on e4 before White castles. In all four V2 games that reached this position, Aman played `7...Nf6`.
+Compare the [short castling position](#short) with `5.Nc3 Qc7 6.Be3 a6 7.Be2`. The extra bishop move gives Black time to put pressure on e4 before White castles. In all five V2 games that reached this position, Aman played `7...Nf6`.
 
 <a id="bishop"></a>
 
@@ -185,6 +187,19 @@ Compare the [short castling position](#short) with `5.Nc3 Qc7 6.Be3 a6 7.Be2`. T
 - After `8.f3`, the pawn takes over part of the knight's job. In [one game](https://www.youtube.com/watch?v=kANOsU8pcwI&t=798s) Aman played `8...Be7 9.Qd2 b5` and in [the other](https://www.youtube.com/watch?v=_qa3jahCbOk&t=1808s) he played `8...b5` straight away.
 
 Listen to [Aman comparing his blitz choice with his serious game preference](https://www.youtube.com/watch?v=_qa3jahCbOk&t=1690s). The [two boards in the comparison](taimanov-v2-comparison.md#1-be3-and-be2) show the difference after exactly the same White moves.
+
+### Reversing the bishop moves and playing Qd3
+
+[Against Bobby_tricky](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1283s), White began with `1.Nf3` and played Be2 before Be3. After `7...Nf6` the position was exactly the same as in the previous examples. Then White played `8.Qd3`.
+
+<a id="queen-d3"></a>
+
+<div>
+  <img src="assets/taimanov-v2/queen-d3.svg" alt="After 8.Qd3 the c6-knight can chase the queen via e5 and c4, viewed from Black’s side" width="480"/>
+  <p><strong>After 8.Qd3.</strong> The queen protects e4, but the knight on c6 can attack her twice. Start with <code>8...Ne5</code>. If she retreats to d2, which square lets you attack both the queen and the bishop on e3?</p>
+</div>
+
+[Watch the knight reach c4](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1316s) after `9.Qd2 b5 10.O-O Bb7 11.Rad1 Nc4`. The b5-pawn protects it there. White gave up the bishop on e2 with `12.Bxc4 Qxc4`.
 
 ### A bishop on d3
 
@@ -221,6 +236,19 @@ In [this game](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=635s), Black played
 
 [Aman tried both ideas](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1097s) with `11...g5 12.Bg3 h5 13.h3 Rb8 14.Rab1 Rb4`. Before copying the pawn advances, decide where the king will live. Both wings are open to attack. Aman lost this game on time.
 
+### What if White takes on move five?
+
+In the [first game of Part 21](https://www.youtube.com/watch?v=RHQtDupeDqM&t=21s) and [the last](https://www.youtube.com/watch?v=RHQtDupeDqM&t=2428s), White played `5.Nxc6` before the queen had reached c7. Aman took with the b-pawn both times. In the last game, play continued `5...bxc6 6.Bd3 d5 7.O-O Nf6 8.Qe2 Be7 9.c4 O-O 10.Nd2`.
+
+<a id="a-file"></a>
+
+<div>
+  <img src="assets/taimanov-v2/a-file.svg" alt="After 10.Nd2 Black can advance the a-pawn while the c6-pawn supports d5, viewed from Black’s side" width="480"/>
+  <p><strong>After 10.Nd2.</strong> White’s c4-pawn attacks d5. The pawn on c6 can replace the d-pawn if White takes it. That gives Black time to look for a way into White’s position on the queenside.</p>
+</div>
+
+[Follow the a-pawn](https://www.youtube.com/watch?v=RHQtDupeDqM&t=2482s) through `10...a5 11.b3 a4 12.Bb2 Bb7 13.Rab1 axb3 14.axb3 Ra2`. The rook has reached the second rank. Now `15.cxd5 cxd5` shows why Black was happy to leave the centre alone.
+
 ## 8. The Maroczy Bind with 5.c4
 
 White's pawns on c4 and e4 control d5. The c4-pawn also makes `...b5` harder to arrange. Black can still attack the centre with pieces.
@@ -247,7 +275,19 @@ Against [Brunotheoc](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1063s), Aman 
 
 `7...Bxe3 8.fxe3 Qxe3+ 9.Qe2 Qxe2+ 10.Bxe2 dxc6`
 
-The checks bought time to recover the knight. This was the only direct `5.c4` in the filmed games. [Aman describes the early bishop move as an experiment](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1385s).
+The checks bought time to recover the knight. [Aman describes the early bishop move as an experiment](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1385s).
+
+### Which piece comes out first?
+
+<a id="bind-knight"></a>
+
+<div>
+  <img src="assets/taimanov-v2/bind-knight.svg" alt="After 5.c4 the g8-knight can attack e4 before the bishop moves, viewed from Black’s side" width="480"/>
+  <p><strong>After 5.c4.</strong> Look at the knight on b1. It can defend e4 from c3, but then Black’s bishop has a target on c3. That’s the point of attacking e4 before bringing out the bishop.</p>
+</div>
+
+- [Part 20, 7:20](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=440s). Aman plays `5...Nf6 6.Nc3 Bc5`. White chases the bishop with `7.Nb3`, but after `7...Bb4 8.Bd3 Bxc3+ 9.bxc3` White has doubled c-pawns.
+- [Part 21, 28:16](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1696s). White played c4 on move three and reached the same diagram with `4.d4 cxd4 5.Nxd4`. Aman recalls the earlier game and tries `5...Bc5` immediately. This time White chooses `6.Nb5`, and Black returns to familiar ground with `6...Nf6 7.N1c3 d6 8.Bg5 a6`.
 
 ## 9. The Bowdler Attack with 3.Bc4
 
@@ -328,6 +368,10 @@ All four direct gambit offers met `3...Nf6`. Three reached the Alapin. In the [f
 
 - [With 5...d6](https://www.youtube.com/watch?v=AryqJhmUfBs&t=396s), `6.Nc3 Nxc3 7.bxc3 dxe5` removed the advanced pawn.
 - [With 5...e6](https://www.youtube.com/watch?v=6dRhxym3YRo&t=1252s), `6.Nc3 Nxc3 7.bxc3 d6 8.f4` left it defended by two pawns.
+
+### The Wing Gambit
+
+[Part 20, 16:51](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=1011s) starts with `1.e4 c5 2.b4`. White wants the c-pawn to leave the centre. Aman plays `2...d5` first. After `3.exd5 cxb4 4.c4`, the b4-pawn can take en passant with `4...bxc3`. White played `5.dxc3`. The [engine review](../sources/taimanov-v2-validation.md) suggests developing the knight with `5.Nxc3` instead.
 
 ### An early Bb5
 
@@ -459,4 +503,4 @@ The game ended with `10.Qg3 Bxg3`. White could have recovered some material with
 7. If White castles long, can I play `...b4` first? Is the g-pawn still on g2 or already on g4?
 8. If White castles short, who is guarding h2 and g2?
 
-For a second pass, compare [the two speedruns](taimanov-v2-comparison.md) and play through the [23 annotated chapters](../pgn/taimanov-v2-repertoire.pgn). The [game index](../sources/taimanov-v2.md) links each score to its episode. The video links above go to the game or the relevant discussion. The [analysis notes](../sources/taimanov-v2-validation.md) separate played moves from alternatives.
+For a second pass, compare [the two speedruns](taimanov-v2-comparison.md) and play through the [26 annotated chapters](../pgn/taimanov-v2-repertoire.pgn). The [game index](../sources/taimanov-v2.md) links each score to its episode. The video links above go to the game or the relevant discussion. The [analysis notes](../sources/taimanov-v2-validation.md) separate played moves from alternatives.
