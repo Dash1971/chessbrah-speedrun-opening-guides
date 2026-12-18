@@ -1,5 +1,7 @@
 # Taimanov Speedrun Source Index
 
+[Complete V1 game scores](../pgn/taimanov-v1-games.pgn) · [Game index and matching notes](taimanov-v1.md)
+
 Primary source: [Aman's Taimanov Speedrun](https://www.youtube.com/playlist?list=PLUjxDD7HNNTjZAD99gBAKVm_ZipXTtNYn), 20 episodes covering the 400-500 through 2300-2400 rating bands.
 
 The videos remain the authoritative source. The links below identify representative moments supporting the guide's recurring themes; timestamps are approximate because they were indexed from auto-generated captions.

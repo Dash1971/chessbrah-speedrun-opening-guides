@@ -22,7 +22,7 @@ G001–G164 count **all Black games in order of end time**, starting with the fi
 ### Reading the times
 
 - **Chapter** is the publisher’s start time in the video description. It may include setup or speech before the first move. Both the YouTubeURL tag and opening comment in each PGN lead there.
-- **Board** links in the full PGN mark positions visible in YouTube preview frames sampled at ten-second intervals. A link may land during review or close to a board change. It does not time the instant of the move. There are 2,181 such links. The PGN clocks are the original Chess.com clocks.
+- **Board samples** count the video frames used to identify the game. Those observations stay in the source data. The PGN has one video link at the start of the game and keeps the Chess.com clocks.
 - **Discussion** in a study excerpt links to the relevant explanation or demonstration, located with English captions. These times are approximate. If a viewer hides custom tags, read the opening comment.
 
 For each chapter, the white and black occupied squares in Black-oriented previews were compared against every ply of the 164 scores. The game with the most qualifying samples won the match. A retained sample has zero color-occupancy mismatches and at least two more mismatches in the nearest other game. We kept the earliest such sample for each matched ply inside its chapter. The comparison uses the occupied squares for each side. It cannot distinguish piece types or read clock digits. Common starts, ambiguous samples and many annotated boards drop out. The game with the fewest distinct sampled positions, G099, is also confirmed by [the Nb3 discussion](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1509s) and abandonment after 6...a6.
@@ -37,7 +37,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 1 · [400-500 ELO](https://www.youtube.com/watch?v=DU-1JCpGgjk)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g025"></a>G025 | [1 · 1:26](https://www.youtube.com/watch?v=DU-1JCpGgjk&t=86s) | [somefili](https://www.chess.com/game/live/fa631d28-94ef-11f1-8e46-b30bd501000f) · 0-1 | An in-between capture on d4 | 13 |
 | <a id="g026"></a>G026 | [2 · 10:45](https://www.youtube.com/watch?v=DU-1JCpGgjk&t=645s) | [odeisuge](https://www.chess.com/game/live/7c6e0f89-94f2-11f1-b5d5-5f0b4701000f) · 0-1 | Opening the center against c4 | 19 |
@@ -50,7 +50,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 2 · [500-600 ELO](https://www.youtube.com/watch?v=6qsNO9pSxrk)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g032"></a>G032 | [1 · 0:13](https://www.youtube.com/watch?v=6qsNO9pSxrk&t=13s) | [niuummaa](https://www.chess.com/game/live/b2f1174a-94fc-11f1-932c-9a5dc801000f) · 0-1 | What the queen sees from c7 | 6 |
 | <a id="g034"></a>G034 | [2 · 2:03](https://www.youtube.com/watch?v=6qsNO9pSxrk&t=123s) | [197124nice](https://www.chess.com/game/live/88249a31-94fe-11f1-aab9-2f273901000f) · 0-1 | The h2 mating pattern | 6 |
@@ -62,7 +62,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 3 · [600-700 ELO](https://www.youtube.com/watch?v=jX2RYCusphU)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g038"></a>G038 | [1 · 0:13](https://www.youtube.com/watch?v=jX2RYCusphU&t=13s) | [Slrfx](https://www.chess.com/game/live/7afd5b2e-95cb-11f1-b17d-52282501000f) · 0-1 | Opening the c-file for the queen | 24 |
 | <a id="g039"></a>G039 | [2 · 8:58](https://www.youtube.com/watch?v=jX2RYCusphU&t=538s) | [sikimarut](https://www.chess.com/game/live/93220398-95cd-11f1-b5d5-5f0b4701000f) · 0-1 | A different retreat against Bc4 | 21 |
@@ -75,7 +75,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 4 · [700-800 ELO](https://www.youtube.com/watch?v=hyT1Ps8uJPw)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g044"></a>G044 | [1 · 0:13](https://www.youtube.com/watch?v=hyT1Ps8uJPw&t=13s) | [abdallahkhattab90](https://www.chess.com/game/live/f1886763-967e-11f1-b5d5-5f0b4701000f) · 0-1 | Two bishops aimed at the king | 22 |
 | <a id="g045"></a>G045 | [2 · 10:11](https://www.youtube.com/watch?v=hyT1Ps8uJPw&t=611s) | [josefuller](https://www.chess.com/game/live/217af63c-9681-11f1-997b-11af3501000f) · 0-1 | A queen and bishop on the long diagonal | 9 |
@@ -88,7 +88,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 5 · [800-900 ELO](https://www.youtube.com/watch?v=LoOta81K_3s)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g051"></a>G051 | [1 · 0:13](https://www.youtube.com/watch?v=LoOta81K_3s&t=13s) | [kablawii](https://www.chess.com/game/live/b742b533-9a66-11f1-aa4a-bca1ee01000f) · 0-1 | What the queen raid costs | 26 |
 | <a id="g053"></a>G053 | [2 · 8:16](https://www.youtube.com/watch?v=LoOta81K_3s&t=496s) | [MraffaAli](https://www.chess.com/game/live/a647aff0-9a6b-11f1-997b-11af3501000f) · 0-1 | Answering a queen attack with check | 26 |
@@ -99,7 +99,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 6 · [900-1000 ELO](https://www.youtube.com/watch?v=sGmgQeRmPOw)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g057"></a>G057 | [1 · 0:13](https://www.youtube.com/watch?v=sGmgQeRmPOw&t=13s) | [erdems2601](https://www.chess.com/game/live/9d9a2017-9a79-11f1-aa4a-bca1ee01000f) · 0-1 | Simplifying against pressure on f7 | 23 |
 | <a id="g058"></a>G058 | [2 · 6:41](https://www.youtube.com/watch?v=sGmgQeRmPOw&t=401s) | [CHueck07](https://www.chess.com/game/live/bcff4704-9a7a-11f1-b2f3-fbc79f01000f) · 0-1 | Using the h-pawn to support Ng4 | 24 |
@@ -111,7 +111,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 7 · [1000-1100 ELO](https://www.youtube.com/watch?v=Nk7PqmANDw8)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g063"></a>G063 | [1 · 0:13](https://www.youtube.com/watch?v=Nk7PqmANDw8&t=13s) | [user84419572](https://www.chess.com/game/live/28e00bbd-9c0f-11f1-b40c-24812501000f) · 0-1 | Driving the b3-bishop away | 21 |
 | <a id="g065"></a>G065 | [2 · 7:12](https://www.youtube.com/watch?v=Nk7PqmANDw8&t=432s) | [LEFTLANE7](https://www.chess.com/game/live/cda75a89-9c11-11f1-a2ae-668f4701000f) · 0-1 | A rook breaks through on c1 | 13 |
@@ -123,7 +123,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 8 · [1100-1200 ELO](https://www.youtube.com/watch?v=DP0J6ooDWi4)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g071"></a>G071 | [1 · 0:13](https://www.youtube.com/watch?v=DP0J6ooDWi4&t=13s) | [moooohowhow](https://www.chess.com/game/live/516dcc4e-9c21-11f1-a968-f1f04b01000f) · 0-1 | Clearing c6 with a knight exchange | 17 |
 | <a id="g072"></a>G072 | [2 · 4:40](https://www.youtube.com/watch?v=DP0J6ooDWi4&t=280s) | [zurdo_43](https://www.chess.com/game/live/119d5da1-9c23-11f1-8079-ed9c2101000f) · 0-1 | The center shields a bishop | 7 |
@@ -134,7 +134,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 9 · [1200-1300 ELO](https://www.youtube.com/watch?v=ow18vBxAfeg)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g075"></a>G075 | [1 · 0:13](https://www.youtube.com/watch?v=ow18vBxAfeg&t=13s) | [DiegoGuzman2021](https://www.chess.com/game/live/145d3ace-9e81-11f1-a968-f1f04b01000f) · 1-0 | Meeting e5 with a pawn exchange | 4 |
 | <a id="g076"></a>G076 | [2 · 2:02](https://www.youtube.com/watch?v=ow18vBxAfeg&t=122s) | [Diegoviguerasr](https://www.chess.com/game/live/14797898-9f24-11f1-a968-f1f04b01000f) · 0-1 | Liquidating the c4 and e4 pawns | 12 |
@@ -149,7 +149,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 10 · [1300-1400 ELO](https://www.youtube.com/watch?v=R2ZNByopD7I)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g083"></a>G083 | [1 · 0:13](https://www.youtube.com/watch?v=R2ZNByopD7I&t=13s) | [wlotzi2](https://www.chess.com/game/live/21f6c92b-a190-11f1-bb1f-e68c2101000f) · 0-1 | The delayed Alapin and an isolated pawn | 17 |
 | <a id="g084"></a>G084 | [2 · 5:39](https://www.youtube.com/watch?v=R2ZNByopD7I&t=339s) | [nacetx](https://www.chess.com/game/live/f9b75f47-a191-11f1-8cd6-ece1e601000f) · 0-1 | Block the attack, then fork | 11 |
@@ -160,7 +160,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 11 · [1400-1500 ELO](https://www.youtube.com/watch?v=hxti5LTkmAQ)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g087"></a>G087 | [1 · 0:13](https://www.youtube.com/watch?v=hxti5LTkmAQ&t=13s) | [GiyesH](https://www.chess.com/game/live/0577e4ea-b2c9-11f1-8cd6-ece1e601000f) · 0-1 | Open the c-file with a tempo | 17 |
 | <a id="g088"></a>G088 | [2 · 4:14](https://www.youtube.com/watch?v=hxti5LTkmAQ&t=254s) | [mogojis](https://www.chess.com/game/live/29c4d80f-b2ca-11f1-baf2-8a56cc01000f) · 0-1 | A second target on h2 | 10 |
@@ -172,7 +172,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 12 · [1500-1600 ELO](https://www.youtube.com/watch?v=7-KMxSoZmCQ)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g094"></a>G094 | [1 · 0:13](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=13s) | [wesley2026_8606](https://www.chess.com/game/live/18ddacdf-b5f2-11f1-9f37-3022bd01000f) · 0-1 | Induce Qxd4 before developing the bishop | 15 |
 | <a id="g095"></a>G095 | [2 · 4:04](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=244s) | [Castiel1406](https://www.chess.com/game/live/b501612a-b5f4-11f1-8acf-f45fe701000f) · 0-1 | Return a second knight to c6 | 33 |
@@ -184,7 +184,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 13 · [1600-1700 ELO](https://www.youtube.com/watch?v=kANOsU8pcwI)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g100"></a>G100 | [1 · 0:13](https://www.youtube.com/watch?v=kANOsU8pcwI&t=13s) | [Mranderson383](https://www.chess.com/game/live/3b771352-b6d3-11f1-bb80-3022bd01000f) · 0-1 | Push past the attack on b5 | 22 |
 | <a id="g101"></a>G101 | [2 · 6:44](https://www.youtube.com/watch?v=kANOsU8pcwI&t=404s) | [BenchnChess](https://www.chess.com/game/live/26824787-b6d4-11f1-a6ac-8eeeee01000f) · 0-1 | Use the hole on g4 | 18 |
@@ -196,7 +196,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 14 · [1700-1800 ELO](https://www.youtube.com/watch?v=_oWSz_yD7H8)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g107"></a>G107 | [1 · 0:13](https://www.youtube.com/watch?v=_oWSz_yD7H8&t=13s) | [peubf](https://www.chess.com/game/live/30402d96-b876-11f1-becf-3c44d601000f) · 0-1 | Stack up on e4 | 28 |
 | <a id="g108"></a>G108 | [2 · 8:29](https://www.youtube.com/watch?v=_oWSz_yD7H8&t=509s) | [HXZ77](https://www.chess.com/game/live/af0f2eec-b878-11f1-837b-7ca6b701000f) · 0-1 | A knight detour against e5 | 34 |
@@ -208,7 +208,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 15 · [1800-1900 ELO](https://www.youtube.com/watch?v=_qa3jahCbOk)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g114"></a>G114 | [1 · 0:13](https://www.youtube.com/watch?v=_qa3jahCbOk&t=13s) | [Sahab2020](https://www.chess.com/game/live/3339665e-ba91-11f1-9a2c-ece1e601000f) · 0-1 | Meet a wing attack by opening the centre | 32 |
 | <a id="g115"></a>G115 | [2 · 9:04](https://www.youtube.com/watch?v=_qa3jahCbOk&t=544s) | [MuradAlzubi87](https://www.chess.com/game/live/b8a408db-ba94-11f1-9e49-30204801000f) · 0-1 | The queen and bishop fork on d5 | 25 |
@@ -221,7 +221,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 16 · [1900-2000 ELO](https://www.youtube.com/watch?v=AryqJhmUfBs)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g120"></a>G120 | [1 · 0:13](https://www.youtube.com/watch?v=AryqJhmUfBs&t=13s) | [metehand](https://www.chess.com/game/live/72f4fa50-baaa-11f1-b492-d9079701000f) · 0-1 | Use the missing c-pawn for a check | 21 |
 | <a id="g121"></a>G121 | [2 · 6:30](https://www.youtube.com/watch?v=AryqJhmUfBs&t=390s) | [ElvisALBANIA](https://www.chess.com/game/live/3f7b91a1-baac-11f1-9e49-30204801000f) · 0-1 | Decline the Morra and undermine e5 | 25 |
@@ -234,7 +234,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 17 · [2000-2100 ELO](https://www.youtube.com/watch?v=TYnLgh2OmXc)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g126"></a>G126 | [1 · 0:13](https://www.youtube.com/watch?v=TYnLgh2OmXc&t=13s) | [peloconpiojus](https://www.chess.com/game/live/6369c0f1-bb87-11f1-837b-7ca6b701000f) · 0-1 | Replace the d5-knight with a passer | 25 |
 | <a id="g128"></a>G128 | [2 · 7:22](https://www.youtube.com/watch?v=TYnLgh2OmXc&t=442s) | [swamiji008](https://www.chess.com/game/live/1a4fc6c7-bb8b-11f1-9a2c-ece1e601000f) · 0-1 | Meet the delayed Wing Gambit in the centre | 24 |
@@ -246,7 +246,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 18 · [2100-2200 ELO](https://www.youtube.com/watch?v=6dRhxym3YRo)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g132"></a>G132 | [1 · 0:13](https://www.youtube.com/watch?v=6dRhxym3YRo&t=13s) | [ThatsYouNotMe](https://www.chess.com/game/live/ce604082-bc3c-11f1-9982-0d13da01000f) · 0-1 | Exploit a knight retreat to b1 | 29 |
 | <a id="g134"></a>G134 | [2 · 7:54](https://www.youtube.com/watch?v=6dRhxym3YRo&t=474s) | [aliaspeluca](https://www.chess.com/game/live/b8c06099-bc40-11f1-94d8-40057201000f) · 0-1 | Remove the defender of e4 | 22 |
@@ -257,7 +257,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 19 · [2200-2300 ELO](https://www.youtube.com/watch?v=RMuVyhAfUVE)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g139"></a>G139 | [1 · 0:13](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=13s) | [YoSoyRHR](https://www.chess.com/game/live/aba8143c-c35d-11f1-a078-02a8b201000f) · 0-1 | When a4 slows the queenside | 12 |
 | <a id="g140"></a>G140 | [2 · 3:45](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=225s) | [akyzabdurrahman](https://www.chess.com/game/live/2bb32a3c-c35e-11f1-9651-fbb1b701000f) · 0-1 | Find a check before retreating | 19 |
@@ -271,7 +271,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 20 · [2300-2400 ELO](https://www.youtube.com/watch?v=wJJyrA4sVdc)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g147"></a>G147 | [1 · 0:13](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=13s) | [QUMARBAZ_JOKER](https://www.chess.com/game/live/20429dce-c74a-11f1-8c7a-e0caaf01000f) · 0-1 | Chase the knight before developing the bishop | 22 |
 | <a id="g148"></a>G148 | [2 · 7:06](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=426s) | [gabpadh](https://www.chess.com/game/live/3773b384-c74b-11f1-9982-0d13da01000f) · 0-1 | Make White defend e4 before attacking d4 | 33 |
@@ -283,7 +283,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ## Part 21 · [2400-2500 ELO](https://www.youtube.com/watch?v=RHQtDupeDqM)
 
-| ID | Chapter | White · score | Topic | Board links |
+| ID | Chapter | White · score | Topic | Board samples |
 | --- | --- | --- | --- | ---: |
 | <a id="g155"></a>G155 | [1 · 0:13](https://www.youtube.com/watch?v=RHQtDupeDqM&t=13s) | [EmBeGPrabsky](https://www.chess.com/game/live/fa563868-c8e0-11f1-bbc6-f7818301000f) · 0-1 | Open the b-file and gain space in the centre | 21 |
 | <a id="g156"></a>G156 | [2 · 6:25](https://www.youtube.com/watch?v=RHQtDupeDqM&t=385s) | [Konjic2300](https://www.chess.com/game/live/da59057b-c8e1-11f1-a674-7fea1201000f) · 0-1 | Close the centre before pushing the g-pawn | 26 |
