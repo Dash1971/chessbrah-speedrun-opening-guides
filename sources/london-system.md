@@ -92,9 +92,10 @@ These links locate caption passages, not independently measured game-start times
 
 ### [When should you play h3?](../guides/london-system.md#when-should-you-play-h3)
 
+- [Part 1, 10:26](https://www.youtube.com/watch?v=3bULUDwHYtc&t=626s) explains how Nf3 cuts off the queen’s attack on h5.
 - [Part 1, 10:41](https://www.youtube.com/watch?v=3bULUDwHYtc&t=641s) and [11:37](https://www.youtube.com/watch?v=3bULUDwHYtc&t=697s) cover …d6, the loss of e5 as a retreat and the purpose of h3.
 - The diagrams show games 57 and 7 after `3…e6`. [Part 9, 26:26](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1586s) explains Be5 against …Nh5. [Part 2, 0:51](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=51s) shows the early h3 against …d6.
-- In game 26 Aman plays h3 before Black commits the d-pawn. See [Part 5, 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). In game 6, [Part 1, 42:31](https://www.youtube.com/watch?v=3bULUDwHYtc&t=2551s), he uses h2 immediately after …e5.
+- In game 26 Aman plays h3 before Black commits the d-pawn. See [Part 5, 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). [At 13:34](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=814s), he questions the timing of 11.Bh2. In game 6, [Part 1, 42:31](https://www.youtube.com/watch?v=3bULUDwHYtc&t=2551s), he uses h2 immediately after …e5.
 
 ## Complete recovered game index
 

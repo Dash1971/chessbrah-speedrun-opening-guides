@@ -2,7 +2,9 @@
 
 [Guide](../guides/taimanov-v2.md) · [Comparison](../guides/taimanov-v2-comparison.md) · [Annotated games](../pgn/taimanov-v2-games.pgn) · [Study PGN](../pgn/taimanov-v2-repertoire.pgn) · [Original scores](taimanov-v2-original-games.pgn) · [Verification](taimanov-v2-validation.md)
 
-**Snapshot of 15 December 2026.** Chessbrah’s [Taimanov V2 playlist](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) had 19 public episodes, from 400–500 to 2200–2300, and two private entries. The 101 published game chapters match 101 distinct three-minute games by [manovtai](https://www.chess.com/member/manovtai) as Black. This index follows the edited series, including nine games that began with a move other than e4. The score from Black’s side was **98 wins, one draw and two losses**. G075 ended by abandonment, G080 by stalemate and G143 on time.
+**Snapshot of 18 December 2026.** Chessbrah’s [Taimanov V2 playlist](https://www.youtube.com/playlist?list=PLNfP7MHfyP-0) covers 21 episodes, from 400–500 to 2400–2500. The 113 game chapters match 113 distinct three-minute games by [manovtai](https://www.chess.com/member/manovtai) as Black. This index follows the edited series, including ten games that began with a move other than e4. The score from Black’s side was **109 wins, two draws and two losses**. G080 ended in stalemate. In G154 Black ran out of time when White had only a king.
+
+**Updating an existing collection?** If you already have the first 101 games, import [just the 12 games from Parts 20 and 21](../pgn/taimanov-v2-episodes-20-21.pgn). The complete file already includes them.
 
 ### Scope and numbering
 
@@ -12,15 +14,15 @@ The [archive list](https://api.chess.com/pub/player/manovtai/games/archives) gav
 | --- | ---: | ---: | ---: |
 | [August](https://api.chess.com/pub/player/manovtai/games/2026/08) | 177 | 86 | 53 |
 | [September](https://api.chess.com/pub/player/manovtai/games/2026/09) | 104 | 52 | 41 |
-| [October](https://api.chess.com/pub/player/manovtai/games/2026/10) | 52 | 26 | 7 |
-| Total | 333 | 164 | 101 |
+| [October](https://api.chess.com/pub/player/manovtai/games/2026/10) | 52 | 26 | 19 |
+| Total | 333 | 164 | 113 |
 
-G001–G164 count **all Black games in order of end time**, starting with the first August game. G025 is the first filmed score here. G001–G024 precede it, 21 games in the middle had no matching chapter and G147–G164 follow the last match. None of those 63 scores or the 169 White games was assigned a public chapter. Episode bands are the publisher’s labels. Account ratings need not fall inside them. The Chess.com links use the original PGN Link tags.
+G001–G164 count **all Black games in order of end time**, starting with the first August game. G025 is the first filmed score here. G001–G024 precede it and another 27 games had no matching chapter. G164 closes Part 21. None of those 51 scores or the 169 White games was assigned a public chapter. Episode bands are the publisher’s labels. Account ratings need not fall inside them. The Chess.com links use the original PGN Link tags.
 
 ### Reading the times
 
 - **Chapter** is the publisher’s start time in the video description. It may include setup or speech before the first move. Both the YouTubeURL tag and opening comment in each PGN lead there.
-- **Board** links in the full PGN mark positions visible in YouTube preview frames sampled at ten-second intervals. A link may land during review or close to a board change. It does not time the instant of the move. There are 1,902 such links. The PGN clocks are the original Chess.com clocks.
+- **Board** links in the full PGN mark positions visible in YouTube preview frames sampled at ten-second intervals. A link may land during review or close to a board change. It does not time the instant of the move. There are 2,181 such links. The PGN clocks are the original Chess.com clocks.
 - **Discussion** in a study excerpt links to the relevant explanation or demonstration, located with English captions. These times are approximate. If a viewer hides custom tags, read the opening comment.
 
 For each chapter, the white and black occupied squares in Black-oriented previews were compared against every ply of the 164 scores. The game with the most qualifying samples won the match. A retained sample has zero color-occupancy mismatches and at least two more mismatches in the nearest other game. We kept the earliest such sample for each matched ply inside its chapter. The comparison uses the occupied squares for each side. It cannot distinguish piece types or read clock digits. Common starts, ambiguous samples and many annotated boards drop out. The game with the fewest distinct sampled positions, G099, is also confirmed by [the Nb3 discussion](https://www.youtube.com/watch?v=7-KMxSoZmCQ&t=1509s) and abandonment after 6...a6.
@@ -29,7 +31,7 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 
 ### Jump to a part
 
-[1](#part-1) · [2](#part-2) · [3](#part-3) · [4](#part-4) · [5](#part-5) · [6](#part-6) · [7](#part-7) · [8](#part-8) · [9](#part-9) · [10](#part-10) · [11](#part-11) · [12](#part-12) · [13](#part-13) · [14](#part-14) · [15](#part-15) · [16](#part-16) · [17](#part-17) · [18](#part-18) · [19](#part-19)
+[1](#part-1) · [2](#part-2) · [3](#part-3) · [4](#part-4) · [5](#part-5) · [6](#part-6) · [7](#part-7) · [8](#part-8) · [9](#part-9) · [10](#part-10) · [11](#part-11) · [12](#part-12) · [13](#part-13) · [14](#part-14) · [15](#part-15) · [16](#part-16) · [17](#part-17) · [18](#part-18) · [19](#part-19) · [20](#part-20) · [21](#part-21)
 
 <a id="part-1"></a>
 
@@ -264,3 +266,29 @@ For each chapter, the white and black occupied squares in Black-oriented preview
 | <a id="g144"></a>G144 | [5 · 24:56](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1496s) | [pikourou](https://www.chess.com/game/live/23359d0e-c367-11f1-9651-fbb1b701000f) · 0-1 | Drive off a defender and clear the long diagonal | 7 |
 | <a id="g145"></a>G145 | [6 · 27:20](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=1640s) | [friezer12](https://www.chess.com/game/live/90009139-c367-11f1-9651-fbb1b701000f) · 0-1 | Use g7 against the closed setup | 28 |
 | <a id="g146"></a>G146 | [7 · 34:17](https://www.youtube.com/watch?v=RMuVyhAfUVE&t=2057s) | [yuluzes](https://www.chess.com/game/live/7dbc715b-c369-11f1-b809-a9c32901000f) · 0-1 | An open a-file after the b5 sacrifice | 15 |
+
+<a id="part-20"></a>
+
+## Part 20 · [2300-2400 ELO](https://www.youtube.com/watch?v=wJJyrA4sVdc)
+
+| ID | Chapter | White · score | Topic | Board links |
+| --- | --- | --- | --- | ---: |
+| <a id="g147"></a>G147 | [1 · 0:13](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=13s) | [QUMARBAZ_JOKER](https://www.chess.com/game/live/20429dce-c74a-11f1-8c7a-e0caaf01000f) · 0-1 | Chase the knight before developing the bishop | 22 |
+| <a id="g148"></a>G148 | [2 · 7:06](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=426s) | [gabpadh](https://www.chess.com/game/live/3773b384-c74b-11f1-9982-0d13da01000f) · 0-1 | Make White defend e4 before attacking d4 | 33 |
+| <a id="g150"></a>G150 | [3 · 16:51](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=1011s) | [MurmAmur](https://www.chess.com/game/live/a2df84b0-c74e-11f1-a696-76c0b701000f) · 0-1 | The Wing Gambit and an en passant capture | 26 |
+| <a id="g151"></a>G151 | [4 · 23:28](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=1408s) | [iliasthekid](https://www.chess.com/game/live/0e7dcddc-c751-11f1-983e-eed3f101000f) · 0-1 | Gain time against the queen on e3 | 11 |
+| <a id="g154"></a>G154 | [5 · 27:42](https://www.youtube.com/watch?v=wJJyrA4sVdc&t=1662s) | [always-peaceful-1](https://www.chess.com/game/live/0d86db98-c757-11f1-8c7a-e0caaf01000f) · 1/2-1/2 | Meet a4 with a central break | 32 |
+
+<a id="part-21"></a>
+
+## Part 21 · [2400-2500 ELO](https://www.youtube.com/watch?v=RHQtDupeDqM)
+
+| ID | Chapter | White · score | Topic | Board links |
+| --- | --- | --- | --- | ---: |
+| <a id="g155"></a>G155 | [1 · 0:13](https://www.youtube.com/watch?v=RHQtDupeDqM&t=13s) | [EmBeGPrabsky](https://www.chess.com/game/live/fa563868-c8e0-11f1-bbc6-f7818301000f) · 0-1 | Open the b-file and gain space in the centre | 21 |
+| <a id="g156"></a>G156 | [2 · 6:25](https://www.youtube.com/watch?v=RHQtDupeDqM&t=385s) | [Konjic2300](https://www.chess.com/game/live/da59057b-c8e1-11f1-a674-7fea1201000f) · 0-1 | Close the centre before pushing the g-pawn | 26 |
+| <a id="g157"></a>G157 | [3 · 13:44](https://www.youtube.com/watch?v=RHQtDupeDqM&t=824s) | [pedrams39](https://www.chess.com/game/live/f74cb6d7-c8e2-11f1-bb2b-6b63e801000f) · 0-1 | Drive the knight back before playing d5 | 31 |
+| <a id="g158"></a>G158 | [4 · 21:16](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1276s) | [Bobby_tricky](https://www.chess.com/game/live/3516249f-c8e7-11f1-9b96-a32c6c01000f) · 0-1 | Chase the queen from e5 and c4 | 16 |
+| <a id="g160"></a>G160 | [5 · 27:39](https://www.youtube.com/watch?v=RHQtDupeDqM&t=1659s) | [ClearlyClueless](https://www.chess.com/game/live/f942b6e4-c8e9-11f1-a94c-956e4001000f) · 0-1 | Play Bc5 before developing the other knight | 17 |
+| <a id="g163"></a>G163 | [6 · 34:08](https://www.youtube.com/watch?v=RHQtDupeDqM&t=2048s) | [Colmillos_rotos](https://www.chess.com/game/live/70dfc2ab-c8ee-11f1-bb2b-6b63e801000f) · 0-1 | Block the long diagonal with a pawn on e5 | 24 |
+| <a id="g164"></a>G164 | [7 · 40:28](https://www.youtube.com/watch?v=RHQtDupeDqM&t=2428s) | [dima16r](https://www.chess.com/game/live/5435b21d-c8ef-11f1-b539-bdbd6e01000f) · 0-1 | Use the a-pawn to open a file for the rook | 20 |

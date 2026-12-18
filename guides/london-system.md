@@ -249,9 +249,11 @@ It’s White’s fourth move in both games. Only the black d-pawn is on a differ
 | **4.Nd2.** Aman develops a knight. He meets `4…Bd6 5.Ngf3 Nh5` with `6.Be5`. After `6…Bxe5 7.Nxe5`, the knight has cleared f3 and White’s queen attacks h5. | **4.h3.** Now `Be5` would lose the bishop to `…dxe5`. Aman frees h2 before playing Nf3. He can now meet `…Nh5` with `Bh2`. In the game he plays `9.Bh2` just before `9…e5`. |
 | [Part 9, 26:26 · Why Be5 works](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1586s) | [Part 2, 0:51 · Playing h3 early](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=51s) |
 
-**Why play h3 before Nf3?** In both diagrams the queen on d1 still guards h5. An immediate `…Nh5` would lose the knight to `Qxh5`. Once the knight goes to f3, it blocks that diagonal. If Black already controls e5, it pays to have h2 ready by then. [See how the queen protects h5 in game 60.](#2-the-pieces-have-jobs-and-the-order-matters)
+**Why play h3 before Nf3?** After either move shown in green, `4…Nh5?` loses a knight to `5.Qxh5`. [At 10:26 in Part 1](https://www.youtube.com/watch?v=3bULUDwHYtc&t=626s), Aman points out that a knight on f3 blocks the queen’s path from d1 to h5. [Game 60 shows what happens when Black forgets this.](#2-the-pieces-have-jobs-and-the-order-matters)
 
-**What if Black hasn’t moved the d-pawn yet?** Against [ellwright](https://www.chess.com/game/live/50881257961), Black had played `…b5`, `…Bb7` and `…a6`. White’s knight was already on f3 and Black could still play `…d6`. Aman played [5.h3 in Part 5 at 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [pointed out the retreat at 13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). Black eventually played `9…d6`, and Aman tucked the bishop away with `11.Bh2` just before `11…e5`.
+Try `4.Nf3 Nh5` in the position on the right. If you play `5.Be5?`, Black can take your bishop with `5…dxe5`. Now try Aman’s move order, `4.h3 Bd7 5.Nf3`. If Black plays `5…Nh5`, you have `6.Bh2`. In the game Black chose `5…Bc6` instead.
+
+**What if Black hasn’t moved the d-pawn yet?** Against [ellwright](https://www.chess.com/game/live/50881257961), Black had played `…b5`, `…Bb7` and `…a6`. White’s knight was already on f3 and Black could still play `…d6`. Aman played [5.h3 in Part 5 at 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [pointed out the retreat at 13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). Black eventually played `9…d6`. [At 13:34](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=814s), Aman wonders whether he’s moving the bishop a little early with `11.Bh2`. Black replied `11…e5`.
 
 ### Making room for the bishop
 

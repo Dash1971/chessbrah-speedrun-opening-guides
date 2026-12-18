@@ -162,6 +162,11 @@ def main():
     assert d5.turn == d6.turn == chess.WHITE
     assert not d5.is_attacked_by(chess.BLACK, chess.E5)
     assert d6.attackers(chess.BLACK, chess.E5) == chess.SquareSet([chess.D6])
+    # Compare the two hypothetical replies to ...Nh5 in the position from game 7.
+    for moves in ["Nf3 Nh5 Be5 dxe5", "h3 Bd7 Nf3 Nh5 Bh2"]:
+        line = d6.copy()
+        for san in moves.split():
+            line.push_san(san)
     for board, square, move in [(d5, chess.D5, "Nd2"), (d6, chess.D6, "h3")]:
         line = board.copy()
         for san in [move, "Nh5", "Qxh5"]:
@@ -171,7 +176,7 @@ def main():
     assert d5 == d6
     assert chess.H5 in board_at(corpus[56], 13).attacks(chess.D1)
     for number, start, moves in [(57, 6, "Nd2 Bd6 Ngf3 Nh5 Be5 Bxe5 Nxe5"),
-                                 (7, 6, "h3 Bd7 Nf3"), (7, 16, "Bh2 e5"),
+                                 (7, 6, "h3 Bd7 Nf3 Bc6"), (7, 16, "Bh2 e5"),
                                  (26, 8, "h3"), (26, 17, "d6 O-O Nbd7 Bh2 e5"),
                                  (6, 6, "h3 e5 Bh2")]:
         nodes = list(corpus[number - 1].mainline())

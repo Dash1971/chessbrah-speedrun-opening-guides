@@ -588,5 +588,69 @@
         "note": "White gets a rook and pawns for the queen. Black keeps a large material advantage."
       }
     ]
+  },
+  {
+    "id": "bind-knight",
+    "title": "Make White defend e4 before attacking d4",
+    "game": "G148",
+    "ply": 9,
+    "through": 18,
+    "teaching": 440,
+    "question": "White has played c4. How can you tempt the b1-knight to c3 before you attack d4?",
+    "fen": "r1bqkbnr/pp1p1ppp/2n1p3/8/2PNP3/8/PP3PPP/RNBQKB1R b KQkq - 0 5",
+    "arrows": [
+      "Gg8f6",
+      "Bf6e4",
+      "Ye4"
+    ],
+    "comments": {
+      "10": "Attack e4 first. If the b1-knight comes to c3, it becomes a target for the bishop.",
+      "14": "The knight on b3 attacked the bishop. From b4 the bishop can trade itself for a defender of e4.",
+      "17": "Both white c-pawns now sit on the same file. The front pawn can still advance to c5."
+    },
+    "analysis": []
+  },
+  {
+    "id": "queen-d3",
+    "title": "Chase the queen from e5 and c4",
+    "game": "G158",
+    "ply": 15,
+    "through": 24,
+    "teaching": 1316,
+    "question": "The queen has stepped onto d3. Which knight can attack her now and again if she retreats to d2?",
+    "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2NQB3/PPP1BPPP/R3K2R b KQkq - 3 8",
+    "arrows": [
+      "Gc6e5",
+      "Re5d3",
+      "Be5c4"
+    ],
+    "comments": {
+      "7": "White started with the king’s knight. Now the game has come back to an Open Sicilian.",
+      "16": "The knight attacks the queen on d3. If she retreats to d2, look for a second attack from c4.",
+      "22": "The knight attacks the queen on d2 and the bishop on e3. White gives up the other bishop to remove the knight."
+    },
+    "analysis": []
+  },
+  {
+    "id": "a-file",
+    "title": "Use the a-pawn to open a file for the rook",
+    "game": "G164",
+    "ply": 19,
+    "through": 30,
+    "teaching": 2482,
+    "question": "The centre is still intact. How can you make room for the a8-rook on the queenside?",
+    "fen": "r1bq1rk1/p3bppp/2p1pn2/3p4/2P1P3/3B4/PP1NQPPP/R1B2RK1 b - - 2 10",
+    "arrows": [
+      "Ga7a5",
+      "Ba5a4",
+      "Ya2"
+    ],
+    "comments": {
+      "10": "White took on c6 before Black played Qc7. The b-pawn can still recapture and support d5.",
+      "20": "White has put the knight on d2. Black starts pushing the a-pawn while the centre is still intact.",
+      "28": "The rook has reached the second rank. It attacks the bishop on b2, which the b1-rook protects.",
+      "30": "White took on d5. The pawn that began on b7 replaces the d-pawn and keeps the centre together."
+    },
+    "analysis": []
   }
 ]
