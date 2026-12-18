@@ -33,7 +33,6 @@ def main():
     index = (ROOT / "sources/taimanov-v1.md").read_text()
     episodes = set()
     previous = (0, 0)
-    points = 0
     notes = variations = glyphs = annotated = 0
     for group, count in [("games", 84), ("additional-games", 21)]:
         subset = list(games(f"pgn/taimanov-v1-{group}.pgn"))
@@ -52,7 +51,7 @@ def main():
                 variations += int(node.starts_variation())
                 glyphs += len(node.nags)
                 text = re.sub(r"\[%[^\]]+\]", "", node.comment)
-                text = re.sub(r"Around [0-9:]+ https://youtu\.be/\S+", "", text)
+                assert "youtu" not in node.comment
                 count += int(bool(text.strip()))
             annotated += int(count > 0)
             notes += count
@@ -65,15 +64,14 @@ def main():
             info = videos[episode - 1]
             assert h["Link"] in index and h["YouTubeURL"] in index
             assert URL.fullmatch(h["YouTubeURL"]) and h["YouTubeURL"] in game.comment
-            for node in [game, *nodes]:
-                for video, seconds in URL.findall(node.comment):
-                    assert video == info["video"] and int(seconds) < info["duration_seconds"]
-                    assert (episode, int(seconds)) > previous, (number, previous)
-                    previous = (episode, int(seconds))
-                    points += int(node is not game)
-    assert not remaining and episodes == set(range(1, 21)) and points == 297
+            assert game.comment.count("youtu") == 1
+            video, seconds = URL.fullmatch(h["YouTubeURL"]).groups()
+            assert video == info["video"] and int(seconds) < info["duration_seconds"]
+            assert (episode, int(seconds)) > previous, (number, previous)
+            previous = (episode, int(seconds))
+    assert not remaining and episodes == set(range(1, 21))
     assert (notes, annotated, variations, glyphs) == (255, 44, 73, 10), (notes, annotated, variations, glyphs)
-    print("Verified 84 filmed games, 21 additional games and 297 move links across 20 episodes.")
+    print("Verified 84 filmed games, 21 additional games and 84 opening links across 20 episodes.")
 
 
 if __name__ == "__main__":

@@ -12,7 +12,7 @@ The download includes 255 written notes, 73 side lines and 10 move symbols from 
 
 ## What the links show
 
-The first link in each game takes you near the opening or the first position visible in the edit. The PGN also has 297 links beside individual moves. Allow a few seconds for the video to catch up or move ahead. A link can land in the review if Aman returned to the position.
+Each game opens with one YouTube link near the start of play or the first position visible in the edit. The times are approximate. The move comments contain the original En Croissant notes.
 
 The [vonamiat account](https://www.chess.com/member/vonamiat) played both colours and used other openings. The [monthly archives](https://api.chess.com/pub/player/vonamiat/games/archives) for May through September 2023 contain 180 games with Black. In 105 of those Aman played 1…c5, including against some first moves other than e4. The [source PGN](taimanov-v1-original-games.pgn) preserves the Chess.com scores of those 105 games.
 

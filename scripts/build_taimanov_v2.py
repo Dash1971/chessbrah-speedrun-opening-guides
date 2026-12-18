@@ -76,9 +76,7 @@ def annotate(game, row):
               "YouTubeEpisodeURL": "https://www.youtube.com/watch?v=" + row["video"],
               "YouTubeTimestamp": stamp(start), "YouTubeURL": url(row, start),
               "YouTubeLinkType": "chapter-start", "LinkPrecision": "publisher-chapter"})
-    game.comment = (f"Aman Hambleton, Taimanov V2. {row['id']} / {row['topic']}. "
-                    f"{label} at {stamp(start)} {url(row, start)} "
-                    "Move notes are editorial. Board links mark sampled play or review positions.")
+    game.comment = f"Aman Hambleton, Taimanov V2. {label} · {row['topic']} {url(row, start)}"
     nodes = list(game.mainline())
     clocks = [node.clock() for node in nodes]
     assert len(row["points"]) >= 2 and len(row["comments"]) >= 1
@@ -92,8 +90,7 @@ def annotate(game, row):
         if not start <= t < row["end"]:
             raise ValueError(f"{row['id']} ply {ply}: board timestamp {t} outside chapter")
         assert 1 <= int(ply) <= len(nodes) and t % 10 == 0
-        node = nodes[int(ply) - 1]
-        node.comment += f" Board ~{stamp(t)} https://youtu.be/{row['video']}?t={t}s"
+    assert game.comment.count("youtu") == 1 and all("youtu" not in n.comment for n in nodes)
     assert clocks == [node.clock() for node in nodes]
 
 
