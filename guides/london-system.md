@@ -6,13 +6,13 @@ A practical guide to Aman's London speedrun: develop the f4-bishop, choose the r
 
 **Corpus and scope.** The games were recovered directly from Chess.com's public archives. Aman used **systemplayer** in the videos; the historical account is now **systematic**. This collection contains the 130 five-minute games with White from the matched first game on June 30, 2022 through the finale game on August 18. It excludes 23 earlier games before the rating reset, an intervening bullet session, Black's games and later activity. The archive records 2498 after the last game. Full provenance, episode windows and the limits of video matching are in the source index.
 
-The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. The 22 study diagrams and the two side-by-side boards show actual game positions from White's side. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
+The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. All 26 boards show actual game positions from White's side. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
 
 ## Guide map
 
 - **First decisions:** [the opening tree](#1-the-first-decision-is-blacks-centre), [piece placement and move order](#2-the-pieces-have-jobs-and-the-order-matters).
 - **Main structures:** [c3](#3-c3-hold-d4-and-prepare-a-central-break), [c4](#4-c4-challenge-black-instead-of-building-a-smaller-centre), [early queen pressure](#5-qb6-identify-which-position-you-actually-have), [recaptures](#6-a-recapture-is-a-structural-decision), [Bf4 or Bg3?](#leave-the-bishop-on-f4-or-play-bg3).
-- **Making it work:** [the bishop](#7-preserve-the-bishop-when-it-is-worth-preserving), [e4 and e5](#8-pawn-breaks-turn-development-into-play), [fianchettos](#9-d5-and-g6-nc3-and-a-different-kingside-plan), [d6 and g6](#10-d6-and-g6-the-e4-centre-and-queenside-castling), [coordination](#11-choose-the-queen-and-rook-squares-for-the-position), [sacrifices](#12-two-sacrifices-with-different-lessons).
+- **Making it work:** [the bishop](#7-preserve-the-bishop-when-it-is-worth-preserving), [when to play h3](#when-should-you-play-h3), [e4 and e5](#8-pawn-breaks-turn-development-into-play), [fianchettos](#9-d5-and-g6-nc3-and-a-different-kingside-plan), [d6 and g6](#10-d6-and-g6-the-e4-centre-and-queenside-castling), [coordination](#11-choose-the-queen-and-rook-squares-for-the-position), [sacrifices](#12-two-sacrifices-with-different-lessons).
 - **Practice:** [non-London boundaries](#13-two-first-moves-that-change-the-repertoire), [study route](#14-a-practical-study-route), [checklist](#15-your-between-moves-checklist).
 
 ## 1. The first decision is Black's centre
@@ -237,14 +237,34 @@ For a concrete comparison, in game 14’s position after 6…Bd6, the illustrati
 
 ## 7. Preserve the bishop when it is worth preserving
 
-An early h3 often provides a simple retreat to h2. Against …d6 setups, Aman frequently makes the shelter before Black can gain a tempo with …e5. In game 11 the bishop reaches h2 before the central confrontation.
+### When should you play h3?
+
+**If Black plays …Nh5, where will your bishop go?** In [Part 1 at 10:41](https://www.youtube.com/watch?v=3bULUDwHYtc&t=641s), Aman explains why he looks at Black’s d-pawn before spending a move on h3. [At 11:37](https://www.youtube.com/watch?v=3bULUDwHYtc&t=697s) he sums up when to make room on h2.
+
+It’s White’s fourth move in both games. Only the black d-pawn is on a different square. The green arrows show what Aman played next.
+
+| **…d5 leaves e5 available** · [Game 57 vs fedebaredes](https://www.chess.com/game/live/51158404931) | **…d6 controls e5** · [Game 7 vs Eddiedj](https://www.chess.com/game/live/50363951779) |
+| :---: | :---: |
+| <img src="assets/london-system/compare-h3-d5.svg" width="390" alt="Black’s pawn is on d5. White plays 4.Nd2 and can later move the bishop from f4 to e5."/> | <img src="assets/london-system/compare-h3-d6.svg" width="390" alt="Black’s pawn on d6 attacks e5. White plays 4.h3 to make room for the bishop on h2."/> |
+| **4.Nd2.** Aman develops a knight. He meets `4…Bd6 5.Ngf3 Nh5` with `6.Be5`. After `6…Bxe5 7.Nxe5`, the knight has cleared f3 and White’s queen attacks h5. | **4.h3.** Now `Be5` would lose the bishop to `…dxe5`. Aman frees h2 before playing Nf3. He can now meet `…Nh5` with `Bh2`. In the game he plays `9.Bh2` just before `9…e5`. |
+| [Part 9, 26:26 · Why Be5 works](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1586s) | [Part 2, 0:51 · Playing h3 early](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=51s) |
+
+**Why play h3 before Nf3?** After either move shown in green, `4…Nh5?` loses a knight to `5.Qxh5`. [At 10:26 in Part 1](https://www.youtube.com/watch?v=3bULUDwHYtc&t=626s), Aman points out that a knight on f3 blocks the queen’s path from d1 to h5. [Game 60 shows what happens when Black forgets this.](#2-the-pieces-have-jobs-and-the-order-matters)
+
+Try `4.Nf3 Nh5` in the position on the right. If you play `5.Be5?`, Black can take your bishop with `5…dxe5`. Now try Aman’s move order, `4.h3 Bd7 5.Nf3`. If Black plays `5…Nh5`, you have `6.Bh2`. In the game Black chose `5…Bc6` instead.
+
+**What if Black hasn’t moved the d-pawn yet?** Against [ellwright](https://www.chess.com/game/live/50881257961), Black had played `…b5`, `…Bb7` and `…a6`. White’s knight was already on f3 and Black could still play `…d6`. Aman played [5.h3 in Part 5 at 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [pointed out the retreat at 13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). Black eventually played `9…d6`. [At 13:34](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=814s), Aman wonders whether he’s moving the bishop a little early with `11.Bh2`. Black replied `11…e5`.
+
+### Making room for the bishop
+
+The same retreat works when a pawn chases the bishop. [In Part 1 at 42:31](https://www.youtube.com/watch?v=3bULUDwHYtc&t=2551s), watch Aman play `4.h3 e5 5.Bh2`. In game 11 he moves the bishop to h2 before Black can attack it.
 
 <div>
   <img src="assets/london-system/diagram-04-bishop-shelter.svg" alt="Prepare a home for the bishop — source game 11, ply 14, White-oriented board" width="480"/>
   <p><strong>Prepare a home for the bishop.</strong> After 7...Na6: White has already used h3 and Bh2 to shelter the bishop before Black can advance ...e5 with tempo.</p>
 </div>
 
-The alternative Bg3 can also work, particularly when …Bxg3 would open the h-file. A bishop on e5 may exploit the queen's continuing control of h5, but it can also be challenged by …f6 or a knight. Calculate the retreat squares rather than treating any one as invulnerable.
+If you’re considering Be5, check whether Black can chase the bishop again with …f6 or a knight. [Bg3 can also work](#leave-the-bishop-on-f4-or-play-bg3), especially when …Bxg3 would give your rook the h-file.
 
 Aman's preference for keeping the London bishop is practical: it can remain active on the h2-b8 diagonal and support attacks. It is not an obligation. If an exchange gives you useful central control, removes a key defender or develops another piece, compare it honestly.
 

@@ -16,6 +16,10 @@ COMPARISON = [
          title="7.Bd3 against mblaoc", caption="White would meet ...Bxf4 with exf4."),
     dict(game=117, ply=13, diagram="compare-bg3.svg", arrows=["Yc6", "Gh2g3"],
          title="7.Bg3 against Gionabaldo2", caption="White would meet ...Bxg3 with hxg3."),
+    dict(game=57, ply=6, diagram="compare-h3-d5.svg", arrows=["Yd5", "Gb1d2", "Bf4e5"],
+         title="With ...d5, Aman plays 4.Nd2", caption="The bishop can later meet ...Nh5 with Be5."),
+    dict(game=7, ply=6, diagram="compare-h3-d6.svg", arrows=["Yd6", "Gh2h3", "Rd6e5"],
+         title="With ...d6, Aman plays 4.h3", caption="Black controls e5, so White frees h2."),
 ]
 
 
@@ -85,7 +89,7 @@ def main():
             branch.comment += " Editorial analysis: " + line["comment"]
         chapters.append(str(game))
         render_board(output, item, board)
-    # The two comparison boards illustrate alternatives without adding duplicate study chapters.
+    # Render the comparisons separately so the study PGN keeps its 22 chapters.
     for item in COMPARISON:
         node = list(games[item["game"] - 1].mainline())[item["ply"] - 1]
         render_board(output, item, node.board())
