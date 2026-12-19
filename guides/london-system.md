@@ -6,13 +6,13 @@ A practical guide to Aman's London speedrun: develop the f4-bishop, choose the r
 
 **Corpus and scope.** The games were recovered directly from Chess.com's public archives. Aman used **systemplayer** in the videos; the historical account is now **systematic**. This collection contains the 130 five-minute games with White from the matched first game on June 30, 2022 through the finale game on August 18. It excludes 23 earlier games before the rating reset, an intervening bullet session, Black's games and later activity. The archive records 2498 after the last game. Full provenance, episode windows and the limits of video matching are in the source index.
 
-The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. All 26 boards show actual game positions from White's side. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
+The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. All 28 boards show actual game positions from White's side. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
 
 ## Guide map
 
 - **First decisions:** [the opening tree](#1-the-first-decision-is-blacks-centre), [piece placement and move order](#2-the-pieces-have-jobs-and-the-order-matters).
 - **Main structures:** [c3](#3-c3-hold-d4-and-prepare-a-central-break), [c4](#4-c4-challenge-black-instead-of-building-a-smaller-centre), [early queen pressure](#5-qb6-identify-which-position-you-actually-have), [recaptures](#6-a-recapture-is-a-structural-decision), [Bf4 or Bg3?](#leave-the-bishop-on-f4-or-play-bg3).
-- **Making it work:** [the bishop](#7-preserve-the-bishop-when-it-is-worth-preserving), [when to play h3](#when-should-you-play-h3), [e4 and e5](#8-pawn-breaks-turn-development-into-play), [fianchettos](#9-d5-and-g6-nc3-and-a-different-kingside-plan), [d6 and g6](#10-d6-and-g6-the-e4-centre-and-queenside-castling), [coordination](#11-choose-the-queen-and-rook-squares-for-the-position), [sacrifices](#12-two-sacrifices-with-different-lessons).
+- **Making it work:** [the bishop](#7-preserve-the-bishop-when-it-is-worth-preserving), [when to play h3](#when-should-you-play-h3), [e4 and e5](#8-pawn-breaks-turn-development-into-play), [why Nc3 against …g6?](#why-play-nc3-against-g6), [d6 and g6](#10-d6-and-g6-the-e4-centre-and-queenside-castling), [coordination](#11-choose-the-queen-and-rook-squares-for-the-position), [sacrifices](#12-two-sacrifices-with-different-lessons).
 - **Practice:** [non-London boundaries](#13-two-first-moves-that-change-the-repertoire), [study route](#14-a-practical-study-route), [checklist](#15-your-between-moves-checklist).
 
 ## 1. The first decision is Black's centre
@@ -26,8 +26,8 @@ Begin with `1.d4`, then usually `2.Bf4`. The bishop develops before e3 closes it
 | Early `…Nc6` in a d5 structure | Usually `c4` and `Nc3` | Use the time before Black can play an effective …c5. |
 | Quiet moves with no immediate central pressure | Consider `c4`, `Nc3` | Gain useful space rather than automatically restrict yourself with c3. |
 | `…d6`, with the e-pawn ready to advance | Early `h3`, often `Bh2`, usually `Be2` | Avoid developing both bishops into an …e5-e4 tempo sequence. |
-| `…d5` and `…g6` | Later episodes favor `Nc3`, `e3`, `h4` | Play actively against the fianchetto without assuming e4 is immediately available. |
-| `…d6` and `…g6` | `Nc3`, often `e4`, `Qd2`, queenside castling | Occupy the centre and develop an active plan with appropriate king safety. |
+| `…d5` and `…g6` | Later episodes favor `Nc3`, `e3`, `h4` | Look for Nb5 to attack c7 with the f4-bishop. Use h4 to threaten h5. |
+| `…d6` and `…g6` | `Nc3`, often `e4`, `Qd2`, queenside castling | The knight on c3 defends e4. Take the space alongside your d4-pawn. |
 | Early `…Qb6` | A concrete defense, counterattack or gambit | Check b2, d4, …c4 and …Nh5 before following a standard sequence. |
 | `1…e5` | `2.dxe5`, then simple development | Leave the usual London and avoid defending the extra pawn at any cost. |
 | `1…c5` | Usually `2.d5` | Take central space and enter a Benoni-type game. |
@@ -302,22 +302,39 @@ Once White has an e4-centre, e5 can attack Nf6 and clear lines for the bishops. 
 
 ## 9. …d5 and …g6: Nc3 and a different kingside plan
 
-The early episodes often use a quiet e3/c3 setup against a fianchetto. Later Aman introduces a more active choice with Nc3 and h4. He explicitly recommends the knight placement against the combined …d5/…g6 structure in [Part 10](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=403s).
+Aman reaches the same position twice with `1.d4 d5 2.Bf4 Nf6 3.e3 g6 4.Nc3 Bg7 5.h4`. He wants to play h5 if Black castles. What if Black stops h5? Look at the other side of the board.
 
 <div>
   <img src="assets/london-system/diagram-15-grunfeld-setup.svg" alt="Against ...d5 and ...g6: Nc3 and h4 — source game 59, ply 9, White-oriented board" width="480"/>
   <p><strong>Against ...d5 and ...g6: Nc3 and h4.</strong> After 5.h4: White supports a kingside expansion. If Black stops h5 with ...h5, change plans rather than push automatically.</p>
 </div>
 
-Game 59 starts `1.d4 d5 2.Bf4 Nf6 3.e3 g6 4.Nc3 Bg7 5.h4`. White can threaten h5, gain space or use the resulting pawn contact. Black's `…h5` stops that immediate advance; White must find another useful plan.
+Would you rather see Black play …c6 or …Nc6? Look at who controls b5 after each move.
 
-Typical next questions are whether Ne5 is available, whether g4 is justified, and where the king belongs. Nc3 can also support an eventual e4 break. But the d5-pawn means you cannot assume that White gets a large centre for free.
+- **The pawn goes to c6.** Against [jrmalcovich2017](https://www.chess.com/game/live/50886017747), play continued `5…Nh5 6.Bh2 c6`. The pawn covers b5. Aman carried on with his kingside attack. [Watch Aman plan h5 in Part 5 at 50:08](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3008s) and play `7.Be2 Nf6 8.h5`.
+- **The knight goes to c6.** In game 59, Black stopped h5 with `5…h5`. After `6.Nf3 Nc6`, the knight blocks its own c-pawn. That gives Aman time to play Nb5.
 
-The bishop on g7 is a real defender and a real source of counterplay. Before opening files, inspect the long diagonal and the centre. Opposite-side castling makes both players' pawn advances more urgent; it does not make White's attack automatically faster.
+### Why play Nc3 against …g6?
+
+[In Part 17 at 45:42](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=2742s), Aman says he prefers Nc3 to the usual c3 setup against a fianchetto. To see what the knight can do, **follow the bishop’s diagonal from f4 through e5 and d6 to c7**. In which position can you attack c7 twice?
+
+| **…d5 leaves the diagonal open** · [Game 59 vs hsingh69](https://www.chess.com/game/live/51996105431) | **…d6 blocks the diagonal** · [Game 63 vs Azarnina](https://www.chess.com/game/live/52000814175) |
+| :---: | :---: |
+| <img src="assets/london-system/compare-nc3-d5.svg" width="390" alt="After 6…Nc6, the bishop on f4 attacks c7. White plays 7.Nb5 to attack it twice."/> | <img src="assets/london-system/compare-nc3-d6.svg" width="390" alt="After 3…Bg7, the d6-pawn blocks the bishop’s path to c7. White plays 4.e4 with the knight on c3 defending the pawn."/> |
+| **7.Nb5** brings a second attacker to c7. Black’s d-pawn controls e4, but it has left the bishop’s diagonal open. White threatens `Nxc7+`, forking king and rook. If the queen takes the knight, the bishop takes the queen. | **4.e4** puts a second pawn in the centre. Black’s d-pawn blocks the bishop’s path to c7, but it leaves e4 free. After `4…Nf6` the knight on c3 already defends e4, so Aman can play `5.Qd2`. |
+| [Part 10, 1:32 · Why now?](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=92s) · [2:17 · Why Nc3 and Nb5 work so well together](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=137s) | [Part 10, 23:40 · Watch Nc3 and e4](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1420s) · [24:04 · Aman’s plan to castle long](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1444s) |
+
+**Why wait for …Nc6?** If White had played `6.Nb5` straight away, Black could have defended c7 with `6…Na6` and chased the knight away later with …c6. After `6.Nf3 Nc6 7.Nb5`, Black has neither move.
+
+**Can Black block the diagonal?** In game 59, `7…e5` cut the bishop off from c7 and attacked it. After `8.Nxe5 Nxe5 9.Bxe5`, the bishop was aiming at c7 again. Now `9…c6` came too late. Aman played `10.Nc7+ Kf8 11.Nxa8`.
+
+[Listen to Aman at 2:41 in Part 10](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=161s) as he tries to find a way out for the knight. Black eventually caught it with `16…Qxa8`. What did Aman gain? He traded a knight for a rook and picked up Black’s e-pawn along the way. He’s up the exchange and a pawn.
+
+[At 6:49 in Part 10](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=409s), Aman recommends Nc3 over c3 against …d5 and …g6. Before jumping to b5, check whether your bishop can still reach c7 and how Black can defend it.
 
 ## 10. …d6 and …g6: the e4 centre and queenside castling
 
-Without a black pawn on d5, Nc3 can support e4 directly. Aman develops this more ambitious branch as the series progresses. In game 63:
+Return to the right-hand diagram. Here’s how Aman reaches it and prepares to castle in game 63.
 
 `1.d4 d6 2.Bf4 g6 3.Nc3 Bg7 4.e4 Nf6 5.Qd2`
 
@@ -326,9 +343,7 @@ Without a black pawn on d5, Nc3 can support e4 directly. Aman develops this more
   <p><strong>Against ...d6 and ...g6: build the e4 centre.</strong> After 5.Qd2: Nc3 supports e4, while Qd2 prepares queenside castling and can back a later Bh6. Check Black’s central breaks and queenside counterplay first.</p>
 </div>
 
-Qd2 clears d1 for queenside castling and can support a later Bh6. Bh6 may exchange the fianchettoed bishop; f3 may reinforce e4; h4 can start an attack. The choices depend on Black's centre and development. If Black plays …c5 or …e5, answer that problem before moving every pawn toward the king.
-
-This is a different structure from the quiet e3/c3 London: White has pawns on e4 and d4 with the dark-squared bishop already on f4. Answer Black’s central breaks and develop around that centre; do not return automatically to the c3/Nd2 setup.
+In the game, Black played `5…h6` and Aman castled with `6.O-O-O`. If Black challenges your centre with …c5 or …e5, work out what happens to d4 and e4 before you start pushing pawns on the kingside.
 
 ### A loss worth studying
 

@@ -20,6 +20,10 @@ COMPARISON = [
          title="With ...d5, Aman plays 4.Nd2", caption="The bishop can later meet ...Nh5 with Be5."),
     dict(game=7, ply=6, diagram="compare-h3-d6.svg", arrows=["Yd6", "Gh2h3", "Rd6e5"],
          title="With ...d6, Aman plays 4.h3", caption="Black controls e5, so White frees h2."),
+    dict(game=59, ply=12, diagram="compare-nc3-d5.svg", arrows=["Yd5", "Bf4c7", "Gc3b5"],
+         title="With ...d5, Aman plays 7.Nb5", caption="The knight joins the bishop in attacking c7."),
+    dict(game=63, ply=6, diagram="compare-nc3-d6.svg", arrows=["Yd6", "Bc3e4", "Ge2e4"],
+         title="With ...d6, Aman plays 4.e4", caption="The knight on c3 defends the new central pawn."),
 ]
 
 

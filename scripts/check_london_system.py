@@ -135,12 +135,14 @@ def main():
         assert parent.san(last_move) == san, item["id"]
         assert item["caption"] in guide, item["id"]
         assert f'assets/london-system/{item["diagram"]}' in guide
-    # Check all four comparison boards against the source scores.
+    # Check all comparison boards against the source scores.
     comparisons = [
         (25, 13, "Bd3", "c4", "compare-bd3.svg"),
         (117, 13, "Bg3", "O-O", "compare-bg3.svg"),
         (57, 6, "e6", "Nd2", "compare-h3-d5.svg"),
         (7, 6, "e6", "h3", "compare-h3-d6.svg"),
+        (59, 12, "Nc6", "Nb5", "compare-nc3-d5.svg"),
+        (63, 6, "Bg7", "e4", "compare-nc3-d6.svg"),
     ]
     for number, ply, played, reply, filename in comparisons:
         source = corpus[number - 1]
@@ -175,7 +177,40 @@ def main():
         assert pawn == chess.Piece(chess.PAWN, chess.BLACK)
     assert d5 == d6
     assert chess.H5 in board_at(corpus[56], 13).attacks(chess.D1)
-    for number, start, moves in [(57, 6, "Nd2 Bd6 Ngf3 Nh5 Be5 Bxe5 Nxe5"),
+    # Same position after 5.h4. A pawn on c6 controls b5, a knight on c6 blocks ...c6.
+    assert board_at(corpus[29], 9) == board_at(corpus[58], 9)
+    assert chess.B5 in board_at(corpus[29], 12).attacks(chess.C6)
+    before = board_at(corpus[58], 10)
+    before.push_san("Nb5")
+    before.push_san("Na6")
+    assert chess.C7 in before.attacks(chess.A6)
+    after = board_at(corpus[58], 13)
+    assert after.attackers(chess.WHITE, chess.C7) == chess.SquareSet([chess.F4, chess.B5])
+    assert {"Na6", "c6"}.isdisjoint(after.san(m) for m in after.legal_moves)
+    assert chess.E4 in after.attacks(chess.D5)
+    assert chess.C7 not in board_at(corpus[58], 14).attacks(chess.F4)
+    assert chess.C7 in board_at(corpus[58], 17).attacks(chess.E5)
+    fork = board_at(corpus[58], 19)
+    assert fork.is_check() and chess.A8 in fork.attacks(chess.C7)
+    recapture = fork.copy()
+    for san in ("Qxc7", "Bxc7"):
+        recapture.push_san(san)
+    assert not recapture.pieces(chess.QUEEN, chess.BLACK)
+    # The queen caught the knight in the game. White kept the exchange and a pawn.
+    assert list(corpus[58].mainline())[31].san() == "Qxa8"
+    material = board_at(corpus[58], 32)
+    for colour, expected in [(chess.WHITE, "KQRR" + "P" * 8), (chess.BLACK, "KQRB" + "P" * 7)]:
+        assert sorted(piece.symbol().upper() for piece in material.piece_map().values()
+                      if piece.color == colour) == sorted(expected)
+    centre = board_at(corpus[62], 8)
+    assert chess.C7 not in centre.attacks(chess.F4)
+    assert chess.E4 not in centre.attacks(chess.D6)
+    assert centre.attackers(chess.BLACK, chess.E4) == chess.SquareSet([chess.F6])
+    assert centre.attackers(chess.WHITE, chess.E4) == chess.SquareSet([chess.C3])
+    for number, start, moves in [(30, 9, "Nh5 Bh2 c6 Be2 Nf6 h5"),
+                                 (59, 9, "h5 Nf3 Nc6 Nb5 e5 Nxe5 Nxe5 Bxe5 c6 Nc7+ Kf8 Nxa8"),
+                                 (63, 6, "e4 Nf6 Qd2 h6 O-O-O"),
+                                 (57, 6, "Nd2 Bd6 Ngf3 Nh5 Be5 Bxe5 Nxe5"),
                                  (7, 6, "h3 Bd7 Nf3 Bc6"), (7, 16, "Bh2 e5"),
                                  (26, 8, "h3"), (26, 17, "d6 O-O Nbd7 Bh2 e5"),
                                  (6, 6, "h3 e5 Bh2")]:
