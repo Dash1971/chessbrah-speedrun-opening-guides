@@ -118,7 +118,9 @@ def lesson(game, item, num, searches):
             assert probe.move_stack[ply] == moves[ply]
     node.comment += (' ' if node.comment else '') + item['question']
     end = node
-    for m in moves[ply:ply+7]:
+    stop = item.get('throughPly', min(ply + 7, len(moves)))
+    assert ply < stop <= len(moves)
+    for m in moves[ply:stop]:
         end = end.add_variation(m)
     answer = node.variations[0]
     answer.comment = item['answer']
@@ -127,7 +129,7 @@ def lesson(game, item, num, searches):
         branch = node
         for token in item['alternative'].split():
             move = branch.board().parse_san(token)
-            if branch is end:
+            if branch is end and branch.ply() == len(moves):
                 # An illustrative continuation after a resignation is not part of the score.
                 branch.comment += ' The score ends here. The following moves are analysis.'
             branch = branch.variation(move) if branch.has_variation(move) else branch.add_variation(move)
@@ -142,6 +144,8 @@ def build(slug, check):
     assert set(games) == {i['game'] for i in items}
     assert set(searches) == {f"{i['game']}.{i['move']}" for i in items}
     assert len(items) == len(searches)
+    for number, *_ in d['rows'] + d['tests']:
+        assert 1 <= number <= len(items)
     pair = GUIDES[slug][1]
     title = d['title'] + ', as Bobby Fischer Played It'
     guide = [f'# {title}', f"**Fischer as {d['side']} · {len(games)} games from the [MVP Chess series]({SERIES})**",
@@ -220,7 +224,12 @@ def build(slug, check):
     for i, game in games.items():
         h = game.headers
         refs = ', '.join(ex for ex, item in zip(examples, items) if item['game'] == i)
-        sources[-1] += (f'\n| <a id="g{i}"></a>{i} | {h["ChapterName"].split()[1]} | {h["Event"]} {h["Date"][:4]} | '
+        event = h['Event'].replace(' ol (Men) fin-A', ' Olympiad, Final A')
+        event = re.sub(r' ol \(Men\) qual-([A-Z])', r' Olympiad, Group \1', event)
+        year = h['Date'][:4]
+        if year not in event:
+            event += ' ' + year
+        sources[-1] += (f'\n| <a id="g{i}"></a>{i} | {h["ChapterName"].split()[1]} | {event} | '
                         f'{h["Orientation"].title()} | {h["Result"]} | [{video(h)}]({h["Video"]}) | {refs} |')
     sources.extend(['## Position checks', f'Stockfish 18, one thread, 64 MiB hash. For each position the hash was cleared, then two searches ran at 220,000 nodes each, first unrestricted and then restricted to Fischer’s move. '
                     f'Scores are in centipawns from Fischer’s side. Small differences in either direction are search noise. '

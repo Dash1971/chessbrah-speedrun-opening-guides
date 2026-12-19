@@ -55,7 +55,7 @@
 
 { Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 { Which rook can defend a pawn and clear a square? } 6. Re1 { [%csl Yf1][%cal Be1e4] The rook on e1 protects e4. If you later bring the b1-knight round to the kingside, it can pass through f1. } 6... b5 7. Bb3 O-O 8. c3 d6 9. h3 *
 
-[Event "How do you prepare d4 and save a move on the bishop?"]
+[Event "Which pawn move prepares d4 and gives the bishop a retreat?"]
 [Site "Mar del Plata ARG"]
 [Date "1959.03.30"]
 [Round "4"]
@@ -67,12 +67,12 @@
 [VideoChannel "MVP Chess"]
 [Opening "Ruy López · Chigorin"]
 [GameNumber "6"]
-[ChapterName "04  How do you prepare d4 and save a move on the bishop?"]
+[ChapterName "04  Which pawn move prepares d4 and gives the bishop a retreat?"]
 [LinkPrecision "Video chapter start"]
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "14"]
 
-{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O { How do you prepare d4 and save a move on the bishop? } 8. c3 { [%cal Bc3d4,Bb3c2] If Black chases the bishop with ...Na5, c2 is ready. If Black takes on d4, the c-pawn can replace your d-pawn. } 8... d6 9. h3 Na5 10. Bc2 c5 11. d4 *
+{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O { Which pawn move prepares d4 and gives the bishop a retreat? } 8. c3 { [%cal Bc3d4,Bb3c2] If Black chases the bishop with ...Na5, c2 is ready. If Black takes on d4, the c-pawn can replace your d-pawn. } 8... d6 9. h3 Na5 10. Bc2 c5 11. d4 *
 
 [Event "Why give Black another move before d4?"]
 [Site "Mar del Plata ARG"]
@@ -188,7 +188,7 @@
 
 { Game 8 · MVP Chess · 0:37 https://youtu.be/_tffYTIY_W4?t=37s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 cxd4 13. cxd4 Bb7 { Which piece made this route possible eight moves ago? } 14. Nf1 { [%cal Bf1e3,Be3f5] The rook left f1 on move six. Now the knight can reach e3 without getting in the way of the d-pawn. From e3 it can go to d5 or f5. } 14... Rac8 15. Bd3 Nc6 16. Ne3 Rfe8 17. Nf5 *
 
-[Event "Which knight can get within a check of the king?"]
+[Event "How would you bring a knight into the attack on the king?"]
 [Site "Zurich SUI"]
 [Date "1959.06.03"]
 [Round "11"]
@@ -200,12 +200,12 @@
 [VideoChannel "MVP Chess"]
 [Opening "Ruy López · Chigorin"]
 [GameNumber "8"]
-[ChapterName "11  Which knight can get within a check of the king?"]
+[ChapterName "11  How would you bring a knight into the attack on the king?"]
 [LinkPrecision "Video chapter start"]
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "32"]
 
-{ Game 8 · MVP Chess · 0:37 https://youtu.be/_tffYTIY_W4?t=37s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 cxd4 13. cxd4 Bb7 14. Nf1 Rac8 15. Bd3 Nc6 16. Ne3 Rfe8 { Which knight can get within a check of the king? } 17. Nf5 { [%csl Yd5][%cal Bf5h6] From f5 the knight can jump to h6. There’s a cost. Leaving e3 takes a defender away from d5 and Black can open the centre. Compare the immediate pawn push in the study line. } ( 17. d5 Nb4 { Analysis · This gains time against the c6-knight and shuts the bishop on b7 out of the fight for e4. It was the engine’s preference in the short search. } ) 17... Bf8 18. Bg5 Nd7 19. Rc1 Qb8 20. Bb1 *
+{ Game 8 · MVP Chess · 0:37 https://youtu.be/_tffYTIY_W4?t=37s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 cxd4 13. cxd4 Bb7 14. Nf1 Rac8 15. Bd3 Nc6 16. Ne3 Rfe8 { How would you bring a knight into the attack on the king? } 17. Nf5 { [%csl Yd5][%cal Bf5h6] From f5 the knight can jump to h6. There’s a cost. Leaving e3 takes a defender away from d5 and Black can open the centre. Compare the immediate pawn push in the study line. } ( 17. d5 Nb4 { Analysis · This gains time against the c6-knight and shuts the bishop on b7 out of the fight for e4. It was the engine’s preference in the short search. } ) 17... Bf8 18. Bg5 Nd7 19. Rc1 Qb8 20. Bb1 Nxd4 21. N3xd4 Rxc1 22. Bxc1 exd4 23. Nh6+ gxh6 24. Qg4+ Kh8 25. Qxd7 *
 
 [Event "Can you give a check that opens another check?"]
 [Site "Zurich SUI"]
@@ -243,7 +243,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "30"]
 
-{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 { How can the queen reach f3? } 16. Nh2 { [%cal Bd1f3,Bh2g4] Moving the knight to h2 opens the diagonal from d1. The knight can still reach g4 in one move, with the h3-pawn ready to take back. } 16... Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 19. hxg4 *
+{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 { How can the queen reach f3? } 16. Nh2 { [%cal Bd1f3,Bh2g4] Moving the knight to h2 opens the diagonal from d1. The knight can still reach g4 in one move, with the h3-pawn ready to take back. } 16... Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 19. hxg4 Qc6 20. g5 Nc4 21. Ng4 Bxg4 22. Qxg4 *
 
 [Event "Which recapture creates a route for a rook?"]
 [Site "Mar del Plata ARG"]
@@ -262,7 +262,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "36"]
 
-{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 16. Nh2 Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 { Which recapture creates a route for a rook? } 19. hxg4 { [%csl Yh1][%cal Bg4g5] The h-pawn moves towards the king and the h-file opens for White. After g5 the other knight can use g4 too. } 19... Qc6 20. g5 Nc4 21. Ng4 Bxg4 22. Qxg4 *
+{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 16. Nh2 Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 { Which recapture creates a route for a rook? } 19. hxg4 { [%csl Yh1][%cal Bg4g5] The h-file is now half-open. How do you get a rook to h1? Fischer first pushed g5 to make room for his other knight on g4, then moved his king off g1 to let the rook through. } 19... Qc6 20. g5 Nc4 21. Ng4 Bxg4 22. Qxg4 Nb6 23. g3 c4 24. Kg2 *
 
 [Event "What were g3 and Kg2 preparing?"]
 [Site "Mar del Plata ARG"]
@@ -281,7 +281,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "48"]
 
-{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 16. Nh2 Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 19. hxg4 Qc6 20. g5 Nc4 21. Ng4 Bxg4 22. Qxg4 Nb6 23. g3 c4 24. Kg2 Nd7 { What were g3 and Kg2 preparing? } 25. Rh1 { [%csl Yg5][%cal Bh1h7] With the king off g1 the rook can slide across. Follow the h-file from the rook to h7. The g5-pawn still takes f6 away from Black. } 25... Nf8 26. b4 Qe6 27. Qe2 a5 28. bxa5 *
+{ Game 6 · MVP Chess · 0:33 https://youtu.be/0vDZHyNe5vw?t=33s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d6 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 16. Nh2 Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 19. hxg4 Qc6 20. g5 Nc4 21. Ng4 Bxg4 22. Qxg4 Nb6 23. g3 c4 24. Kg2 Nd7 { What were g3 and Kg2 preparing? } 25. Rh1 { [%csl Yg5][%cal Bh1h7] The rook slides from e1 to h1 and attacks h7. The g5-pawn covers f6, so Shocron brought his knight back to f8 to defend h7 instead. } 25... Nf8 26. b4 Qe6 27. Qe2 a5 28. bxa5 *
 
 [Event "Where can you open another file?"]
 [Site "Zurich SUI"]
@@ -300,7 +300,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "46"]
 
-{ Game 10 · MVP Chess · 0:30 https://youtu.be/8SSKKQBmWPk?t=30s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 16. Nh2 Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 19. hxg4 Qc6 20. g5 Nc4 21. Ng4 Bxg4 22. Qxg4 f6 23. gxf6 Bxf6 { Where can you open another file? } 24. a4 { [%csl Ya8][%cal Ba4b5] Fischer challenges b5. After 24...Nb6 25.axb5 axb5, the a-file is open for White’s rook. Unzicker brought a rook back to a8 on the next move. } 24... Nb6 25. axb5 axb5 26. Be3 Ra8 27. Red1 *
+{ Game 10 · MVP Chess · 0:30 https://youtu.be/8SSKKQBmWPk?t=30s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Bd7 13. Nf1 Rfe8 14. Ne3 g6 15. dxe5 dxe5 16. Nh2 Rad8 17. Qf3 Be6 18. Nhg4 Nxg4 19. hxg4 Qc6 20. g5 Nc4 21. Ng4 Bxg4 22. Qxg4 f6 23. gxf6 Bxf6 { Where can you open another file? } 24. a4 { [%csl Ya8][%cal Ba4b5] Fischer challenges b5. After 24...Nb6 25.axb5 axb5, the rook on a1 has an open file. Unzicker contested it with 26...Ra8. } 24... Nb6 25. axb5 axb5 26. Be3 Ra8 27. Red1 *
 
 [Event "What does the pawn on d6 defend?"]
 [Site "Willemstad CUW"]
@@ -338,7 +338,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "32"]
 
-{ Game 38 · MVP Chess · 0:52 https://youtu.be/LE6DeYER8Sg?t=52s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Na5 10. Bc2 c5 11. d4 Nd7 12. dxc5 dxc5 13. Nbd2 Qc7 14. Nf1 Nb6 15. Ne3 Rd8 16. Qe2 Be6 { Can you use d5 even if Black can exchange there? } 17. Nd5 { [%csl Ye5][%cal Bf3e5] After 17...Nxd5 18.exd5 Bxd5 the knight on f3 takes e5. The earlier exchange on c5 explains why there’s no d6-pawn to take it back. } 17... Nxd5 18. exd5 Bxd5 19. Nxe5 Ra7 20. Bf4 *
+{ Game 38 · MVP Chess · 0:52 https://youtu.be/LE6DeYER8Sg?t=52s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Na5 10. Bc2 c5 11. d4 Nd7 12. dxc5 dxc5 13. Nbd2 Qc7 14. Nf1 Nb6 15. Ne3 Rd8 16. Qe2 Be6 { Can you use d5 even if Black can exchange there? } 17. Nd5 { [%csl Ye5][%cal Bf3e5,Be2e5] After 17...Nxd5 18.exd5 Bxd5, Fischer played 19.Nxe5. The d6-pawn has gone to c5 and the d7-knight went to b6 before taking on d5. The queen on c7 still guards e5, but 19...Qxe5 would lose it to 20.Qxe5. } 17... Nxd5 18. exd5 Bxd5 19. Nxe5 Ra7 ( 19... Qxe5 20. Qxe5 { Analysis · The queen on e2 backs up the knight along the e-file. Keres played 19...Ra7 instead. } ) 20. Bf4 *
 
 [Event "What is the knight on h5 aiming for?"]
 [Site "New York, NY USA"]
@@ -433,7 +433,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "14"]
 
-{ Game 29 · MVP Chess · 0:25 https://youtu.be/hSw1ugQHVGQ?t=25s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. O-O Bg4 6. h3 Bh5 7. c3 Qf6 { Can you chase the bishop and open the centre in time? } 8. g4 { [%csl Yd4][%cal Bg4h5] The g-pawn drives the bishop off the diagonal to d1. Fischer followed ...Bg6 with d4. He was willing to leave e4 hanging because ...Bxe4 let him develop with Nbd2 and attack the bishop. } 8... Bg6 9. d4 Bxe4 10. Nbd2 Bg6 11. Bxc6+ *
+{ Game 29 · MVP Chess · 0:25 https://youtu.be/hSw1ugQHVGQ?t=25s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. O-O Bg4 6. h3 Bh5 7. c3 Qf6 { Can you chase the bishop and open the centre in time? } 8. g4 { [%csl Yd4][%cal Bg4h5] The bishop retreats to g6, leaving the knight on f3 free to move. Fischer played 9.d4. After 9...Bxe4, he developed with 10.Nbd2 and the bishop had to move again. } 8... Bg6 9. d4 Bxe4 10. Nbd2 Bg6 11. Bxc6+ *
 
 [Event "How do you get at the king in the middle?"]
 [Site "Bled YUG"]
@@ -490,7 +490,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "8"]
 
-{ Game 51 · MVP Chess · 1:30 https://youtu.be/G86AkiMZ73k?t=90s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 { How can the knight get to f1 without moving a rook first? } 5. d3 { [%cal Bb1d2,Bd2f1] Defend e4 with the d-pawn and delay castling. Fischer played c3, Nbd2 and Nf1 before castling on move fourteen. Black had time to strike with ...d5. } 5... d6 6. c3 Be7 7. Nbd2 O-O 8. Nf1 *
+{ Game 51 · MVP Chess · 1:30 https://youtu.be/G86AkiMZ73k?t=90s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 { How can the knight get to f1 without moving a rook first? } 5. d3 { [%cal Bb1d2,Bd2f1] Defend e4 with the d-pawn and delay castling. Fischer played c3, Nbd2 and Nf1 before castling on move fourteen. Black had time to strike with ...d5. } 5... d6 6. c3 Be7 7. Nbd2 O-O 8. Nf1 b5 9. Bb3 d5 10. Qe2 dxe4 11. dxe4 Be6 12. Bxe6 fxe6 13. Ng3 Qd7 14. O-O *
 
 [Event "Why trade the bishop this time?"]
 [Site "Havana CUB"]
@@ -511,7 +511,7 @@
 
 { Game 56 · MVP Chess · 1:00 https://youtu.be/GA6qtr_pFVk?t=60s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 { Why trade the bishop this time? } 4. Bxc6 { [%csl Yc7,Yd4] After ...dxc6 Black gets two bishops but has two c-pawns. Fischer castled and played d4. The next decision is about rebuilding the centre once Black takes. } 4... dxc6 5. O-O f6 6. d4 Bg4 7. c3 *
 
-[Event "How does the Exchange Variation lead back to a familiar position?"]
+[Event "How can you keep two pawns in the centre if Black plays ...exd4?"]
 [Site "Havana CUB"]
 [Date "1966.11.12"]
 [Round "28"]
@@ -523,12 +523,12 @@
 [VideoChannel "MVP Chess"]
 [Opening "Ruy López · Exchange"]
 [GameNumber "56"]
-[ChapterName "28  How does the Exchange Variation lead back to a familiar position?"]
+[ChapterName "28  How can you keep two pawns in the centre if Black plays ...exd4?"]
 [LinkPrecision "Video chapter start"]
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "12"]
 
-{ Game 56 · MVP Chess · 1:00 https://youtu.be/GA6qtr_pFVk?t=60s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O f6 6. d4 Bg4 { How does the Exchange Variation lead back to a familiar position? } 7. c3 { [%cal Bc3d4,Bb1c3] The c-pawn can recapture on d4. Fischer got his two central pawns, then put the b1-knight on the newly vacant c3-square. } 7... exd4 8. cxd4 Qd7 9. h3 Be6 10. Nc3 *
+{ Game 56 · MVP Chess · 1:00 https://youtu.be/GA6qtr_pFVk?t=60s } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O f6 6. d4 Bg4 { How can you keep two pawns in the centre if Black plays ...exd4? } 7. c3 { [%cal Bc3d4,Bb1c3] The c-pawn can recapture on d4. Fischer got his two central pawns, then put the b1-knight on the newly vacant c3-square. } 7... exd4 8. cxd4 Qd7 9. h3 Be6 10. Nc3 *
 
 [Event "Which piece is standing in front of your rook?"]
 [Site "Havana CUB"]

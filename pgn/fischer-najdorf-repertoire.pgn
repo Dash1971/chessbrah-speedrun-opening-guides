@@ -110,7 +110,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "23"]
 
-{ Game 4 · MVP Chess · 0:32 https://youtu.be/rw3ciGGoTvQ?t=32s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O O-O 9. Be3 Be6 10. f3 Qc7 11. Qe1 Nbd7 12. Rd1 { How can the b-pawn help defend d5? } 12... b5 { [%cal Bd7b6,Bb6d5] Once the pawn passes b6, the knight on d7 can use that square. From b6 it covers d5 and c4. White chose to trade a bishop for that knight. } 13. Rd2 Nb6 14. Qf2 Rab8 15. Bxb6 Rxb6 *
+{ Game 4 · MVP Chess · 0:32 https://youtu.be/rw3ciGGoTvQ?t=32s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O O-O 9. Be3 Be6 10. f3 Qc7 11. Qe1 Nbd7 12. Rd1 { How can the b-pawn help defend d5? } 12... b5 { [%cal Bd7b6,Bb6d5] From b6 the knight can guard d5 and c4. First Fischer played ...b5, clearing the b-file behind the pawn. After ...Nb6 and ...Rab8, his rook was ready to recapture on b6 when White traded bishop for knight. } 13. Rd2 Nb6 14. Qf2 Rab8 15. Bxb6 Rxb6 *
 
 [Event "Do you want a knight or a pawn on d5?"]
 [Site "Mar del Plata ARG"]
@@ -186,7 +186,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "25"]
 
-{ Game 42 · MVP Chess · 0:56 https://youtu.be/k8r4la32X9o?t=56s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be6 8. O-O Nbd7 9. f4 Qc7 10. f5 Bc4 11. a4 Be7 12. Be3 O-O 13. a5 { Does a white pawn on a5 rule out a two-square advance? } 13... b5 { [%cal Ra5b6,Bd7b6] Fischer allowed an en passant capture. After 14.axb6 Nxb6 the a-pawn has disappeared, and Black has developed the knight with the recapture. } 14. axb6 Nxb6 15. Bxb6 Qxb6+ 16. Kh1 Bb5 *
+{ Game 42 · MVP Chess · 0:56 https://youtu.be/k8r4la32X9o?t=56s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be6 8. O-O Nbd7 9. f4 Qc7 10. f5 Bc4 11. a4 Be7 12. Be3 O-O 13. a5 { Does a white pawn on a5 rule out a two-square advance? } 13... b5 { [%cal Ra5b6,Bd7b6] Yes, but White can take en passant. After 14.axb6 Nxb6 Fischer’s knight has reached b6 and White’s a-pawn has gone. Watch how Black’s a-pawn leaves the file too, with 17...axb5. } 14. axb6 Nxb6 15. Bxb6 Qxb6+ 16. Kh1 Bb5 17. Bxb5 axb5 *
 
 [Event "How do you make the open a-file matter?"]
 [Site "Varna BUL"]
@@ -205,7 +205,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "37"]
 
-{ Game 42 · MVP Chess · 0:56 https://youtu.be/k8r4la32X9o?t=56s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be6 8. O-O Nbd7 9. f4 Qc7 10. f5 Bc4 11. a4 Be7 12. Be3 O-O 13. a5 b5 14. axb6 Nxb6 15. Bxb6 Qxb6+ 16. Kh1 Bb5 17. Bxb5 axb5 18. Nd5 Nxd5 19. Qxd5 { How do you make the open a-file matter? } 19... Ra4 { [%cal Ba4e4,Bb5a4] The rook attacks e4 from the side. The pawn on b5 protects a4. Once the queen leaves b6, it can join the rook on the a-file. } 20. c3 Qa6 21. h3 Rc8 22. Rfe1 h6 *
+{ Game 42 · MVP Chess · 0:56 https://youtu.be/k8r4la32X9o?t=56s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be6 8. O-O Nbd7 9. f4 Qc7 10. f5 Bc4 11. a4 Be7 12. Be3 O-O 13. a5 b5 14. axb6 Nxb6 15. Bxb6 Qxb6+ 16. Kh1 Bb5 17. Bxb5 axb5 18. Nd5 Nxd5 19. Qxd5 { How do you make the open a-file matter? } 19... Ra4 { [%cal Ba4e4,Bb5a4] The rook attacks e4 along the fourth rank. The b5-pawn protects the rook on a4, and the queen can join it on the a-file with ...Qa6. } 20. c3 Qa6 21. h3 Rc8 22. Rfe1 h6 *
 
 [Event "How far should you move the e-pawn?"]
 [Site "Zurich SUI"]
@@ -224,7 +224,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "11"]
 
-{ Game 9 · MVP Chess · 0:33 https://youtu.be/C_71LU7OiAw?t=33s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 { How far should you move the e-pawn? } 6... e6 { [%cal Be6d5,Bf8e7] On e6 it controls d5 and opens the way for the bishop on f8. White’s f-pawn now has a target to attack with f5. } 7. f4 Be7 8. Qf3 Nbd7 9. O-O-O Qc7 *
+{ Game 9 · MVP Chess · 0:33 https://youtu.be/C_71LU7OiAw?t=33s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 { How far should you move the e-pawn? } 6... e6 { [%cal Be6d5,Bf8e7] With ...e6 you keep a pawn covering d5 even if White trades off your knight. Now you can play ...Be7 to break the pin. The drawback is that White has a target on e6 for a later f5. } 7. f4 Be7 8. Qf3 Nbd7 9. O-O-O Qc7 *
 
 [Event "How do you let the knight move without losing your queen?"]
 [Site "Bled, Zagreb & Belgrade YUG"]
@@ -281,7 +281,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "19"]
 
-{ Game 9 · MVP Chess · 0:33 https://youtu.be/C_71LU7OiAw?t=33s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Nbd7 9. O-O-O Qc7 10. Bd3 { White’s king has arrived on c1. Which piece do you want to dislodge? } 10... b5 { [%cal Bb5b4,Bc8b7] Fischer threatens ...b4, attacking the knight on c3. Moving the b-pawn also gives the c8-bishop a route to b7. In this game Fischer developed the bishop first after the trade on f6. } 11. Bxf6 Nxf6 12. Rhe1 Bb7 13. Kb1 Rc8 *
+{ Game 9 · MVP Chess · 0:33 https://youtu.be/C_71LU7OiAw?t=33s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Nbd7 9. O-O-O Qc7 10. Bd3 { White’s king has arrived on c1. Which piece do you want to dislodge? } 10... b5 { [%cal Bb5b4,Bc8b7] Black wants to play ...b4 to chase the knight off c3. There’s a second point to ...b5. After 11.Bxf6 Nxf6 12.Rhe1 Fischer used the newly vacant b7-square for his bishop. } 11. Bxf6 Nxf6 12. Rhe1 Bb7 13. Kb1 Rc8 *
 
 [Event "Can you recapture without moving a pawn?"]
 [Site "Bled, Zagreb & Belgrade YUG"]
@@ -338,7 +338,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "29"]
 
-{ Game 14 · MVP Chess · 0:31 https://youtu.be/mjTvxehNLyE?t=31s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 10. Be2 b5 11. Bxf6 Nxf6 12. e5 Bb7 13. exf6 Bxf3 14. Bxf3 Bxf6 15. Bxa8 { How can you draw the bishop back from a8? } 15... d5 { [%cal Bf6d4,Bc7c5] The pawn on d5 blocks the bishop’s route back to e4. After 16.Bxd5 Bxd4 17.Rxd4 exd5 18.Nxd5, the queen comes to c5, attacking the rook and knight. Black still has to find a safe square for the king. } 16. Bxd5 Bxd4 17. Rxd4 exd5 18. Nxd5 Qc5 *
+{ Game 14 · MVP Chess · 0:31 https://youtu.be/mjTvxehNLyE?t=31s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 10. Be2 b5 11. Bxf6 Nxf6 12. e5 Bb7 13. exf6 Bxf3 14. Bxf3 Bxf6 15. Bxa8 { How can you draw the bishop back from a8? } 15... d5 { [%cal Bf6d4,Bc7c5] The pawn blocks the bishop’s way back to e4. After 16.Bxd5 Bxd4 17.Rxd4 exd5 18.Nxd5, Fischer forked the rook and knight with ...Qc5. Before you count the material, look for White’s check on e1. } 16. Bxd5 Bxd4 17. Rxd4 exd5 18. Nxd5 Qc5 19. Re1+ Kf8 *
 
 [Event "What does the pawn recapture give you?"]
 [Site "Bled, Zagreb & Belgrade YUG"]
@@ -357,7 +357,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "21"]
 
-{ Game 12 · MVP Chess · 0:32 https://youtu.be/xybuyC_RMUk?t=32s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 10. g4 b5 11. Bxf6 { What does the pawn recapture give you? } 11... gxf6 { [%csl Yg8,Yf6] The g-file is half-open for Black. A rook can attack g4, but the king loses a pawn’s protection. Gligoric played f5, and Fischer eventually castled kingside, stepped to h8 and brought his rook to g8. } ( 11... Nxf6 12. g5 Nd7 { Analysis · The other game follows this line. The short engine search preferred keeping the g-pawn at home. } ) 12. f5 Ne5 13. Qh3 O-O 14. Nce2 Kh8 *
+{ Game 12 · MVP Chess · 0:32 https://youtu.be/xybuyC_RMUk?t=32s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 10. g4 b5 11. Bxf6 { What does the pawn recapture give you? } 11... gxf6 { [%csl Yg8,Yf6] The g-file is half-open for Black. A rook can attack g4, but the king loses a pawn’s protection. Gligoric played f5, and Fischer eventually castled kingside, stepped to h8 and brought his rook to g8. } ( 11... Nxf6 12. g5 Nd7 { Analysis · The other game follows this line. The short engine search preferred keeping the g-pawn at home. } ) 12. f5 Ne5 13. Qh3 O-O 14. Nce2 Kh8 15. Nf4 Rg8 *
 
 [Event "Can you let White push g5 with tempo?"]
 [Site "Bled, Zagreb & Belgrade YUG"]
@@ -452,9 +452,9 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "10"]
 
-{ Game 35 · MVP Chess · 0:28 https://youtu.be/BPzhWlTVF3k?t=28s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 { What would be wrong with pushing the g-pawn without support? } 6. h3 { [%cal Bh3g4,Rf6g4] The knight on f6 attacks g4. Fischer prepared the push with h3. After ...Nc6 he advanced with g4, then g5 a few moves later. } 6... Nc6 7. g4 Nxd4 8. Qxd4 e5 9. Qd3 *
+{ Game 35 · MVP Chess · 0:28 https://youtu.be/BPzhWlTVF3k?t=28s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 { What would be wrong with pushing the g-pawn without support? } 6. h3 { [%cal Bh3g4,Rf6g4] The knight on f6 attacks g4. Fischer prepared the push with h3. After ...Nc6 he advanced with g4, then g5 a few moves later. } 6... Nc6 7. g4 Nxd4 8. Qxd4 e5 9. Qd3 Be7 10. g5 *
 
-[Event "Which black piece could still challenge a knight on d5?"]
+[Event "Can Black’s remaining bishop challenge a knight on d5?"]
 [Site "Stockholm SWE"]
 [Date "1962.03.03"]
 [Round "25"]
@@ -466,12 +466,12 @@
 [VideoChannel "MVP Chess"]
 [Opening "Sicilian Najdorf · 6.h3"]
 [GameNumber "35"]
-[ChapterName "25  Which black piece could still challenge a knight on d5?"]
+[ChapterName "25  Can Black’s remaining bishop challenge a knight on d5?"]
 [LinkPrecision "Video chapter start"]
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "38"]
 
-{ Game 35 · MVP Chess · 0:28 https://youtu.be/BPzhWlTVF3k?t=28s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 Nc6 7. g4 Nxd4 8. Qxd4 e5 9. Qd3 Be7 10. g5 Nd7 11. Be3 Nc5 12. Qd2 Be6 13. O-O-O O-O 14. f3 Rc8 15. Kb1 Nd7 16. h4 b5 17. Bh3 Bxh3 18. Rxh3 Nb6 19. Bxb6 Qxb6 { Which black piece could still challenge a knight on d5? } 20. Nd5 { [%cal Bd5b6,Bd5e7] Black has lost both knights and the light-squared bishop. The remaining bishop cannot challenge a knight on d5. The jump attacks the queen on b6 and the bishop on e7. } 20... Qd8 21. f4 exf4 22. Qxf4 Qd7 23. Qf5 *
+{ Game 35 · MVP Chess · 0:28 https://youtu.be/BPzhWlTVF3k?t=28s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 Nc6 7. g4 Nxd4 8. Qxd4 e5 9. Qd3 Be7 10. g5 Nd7 11. Be3 Nc5 12. Qd2 Be6 13. O-O-O O-O 14. f3 Rc8 15. Kb1 Nd7 16. h4 b5 17. Bh3 Bxh3 18. Rxh3 Nb6 19. Bxb6 Qxb6 { Can Black’s remaining bishop challenge a knight on d5? } 20. Nd5 { [%cal Bd5b6,Bd5e7] No. The bishop on e7 stays on dark squares and d5 is light. Both black knights are gone. From d5 Fischer attacks the queen on b6 and the bishop on e7 at the same time. } 20... Qd8 21. f4 exf4 22. Qxf4 Qd7 23. Qf5 *
 
 [Event "Why change plans after ...b5?"]
 [Site "Varna BUL"]
@@ -490,7 +490,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "12"]
 
-{ Game 40 · MVP Chess · 1:25 https://youtu.be/O0CkkvOn6ak?t=85s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 b5 { Why change plans after ...b5? } 7. Nd5 { [%cal Bd5f6,Rb5b4] The c3-knight can get to d5 before ...b4 chases it away. The e-pawn is still on e7, so it can’t capture a knight on d5. Fischer traded on f6 with check and damaged Black’s kingside pawns. } 7... Bb7 8. Nxf6+ gxf6 9. c4 bxc4 10. Bxc4 *
+{ Game 40 · MVP Chess · 1:25 https://youtu.be/O0CkkvOn6ak?t=85s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 b5 { Why change plans after ...b5? } 7. Nd5 { [%cal Bd5f6,Rb5b4] The c3-knight can get to d5 before ...b4 chases it away. The e-pawn is still on e7, so it can’t capture a knight on d5. Fischer traded on f6 with check and damaged Black’s kingside pawns. } 7... Bb7 8. Nxf6+ gxf6 *
 
 [Event "Which trade will bring a fresh pawn to g4?"]
 [Site "New York, NY USA"]
@@ -509,7 +509,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "24"]
 
-{ Game 43 · MVP Chess · 1:02 https://youtu.be/sC5cvP62nQA?t=62s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 g6 7. g4 Bg7 8. g5 Nh5 9. Be2 e5 10. Nb3 Nf4 11. Nd5 Nxd5 12. Qxd5 Nc6 { Which trade will bring a fresh pawn to g4? } 13. Bg4 { [%csl Yg5][%cal Bh3g4] After ...Bxg4, the h-pawn recaptures. The pawns on g4 and g5 look awkward, but the front pawn can take on f6 and the second can follow it to g5. } 13... Bxg4 14. hxg4 Qc8 15. Qd1 Nd4 16. c3 *
+{ Game 43 · MVP Chess · 1:02 https://youtu.be/sC5cvP62nQA?t=62s } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 g6 7. g4 Bg7 8. g5 Nh5 9. Be2 e5 10. Nb3 Nf4 11. Nd5 Nxd5 12. Qxd5 Nc6 { Which trade will bring a fresh pawn to g4? } 13. Bg4 { [%csl Yg5][%cal Bh3g4] After ...Bxg4, the h-pawn recaptures. The pawns on g4 and g5 look awkward, but the front pawn can take on f6 and the second can follow it to g5. } 13... Bxg4 14. hxg4 Qc8 15. Qd1 Nd4 16. c3 Nxb3 17. axb3 Qe6 18. Ra5 f6 19. Qd5 Qxd5 20. Rxd5 Kd7 21. gxf6 Bxf6 22. g5 *
 
 [Event "What can Black attack while you prepare f5?"]
 [Site "Bled, Zagreb & Belgrade YUG"]

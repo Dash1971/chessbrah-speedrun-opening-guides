@@ -32,7 +32,7 @@ Play from Fischer’s side. Green shows his move, blue shows support or a route,
 | …b5 drives you back | [Bb3, then c3](#board-4) | The bishop can retreat to c2 and you can meet …exd4 with cxd4. |
 | …d6 before you play d4 | [Consider h3 first](#board-5) | Can …Bg4 pin a defender of d4 to your queen? |
 | …cxd4 | [Recapture with the c-pawn](#board-9) | Keep two pawns in the centre. The knight can travel via d2. |
-| The c-pawn takes on d4 | [Nbd2, Nf1, Ne3](#board-10) | From e3, compare d5 and f5 before committing. |
+| The c-pawn takes on d4 | [Bring the d2-knight to f1, then e3](#board-10) | From e3, compare d5 and f5 before committing. |
 | The h-pawn takes on g4 | [Kg2, then Rh1](#board-15) | The king must step aside before the rook can use the file. |
 | …Nd7 instead of …Qc7 | [Exchange on c5](#board-17) | After …dxc5 the pawn no longer guards e5. |
 | 5.O-O Nxe4 | [Open the centre with d4](#board-24) | If Black also takes on d4, pin the knight with Re1. |
@@ -78,8 +78,8 @@ Play through the first nine moves against Shocron. Each time a piece moves, ask 
 **Shocron** · `6. Re1 b5 7. Bb3 O-O`
 
 <div>
-  <img src="assets/fischer-ruy-lopez/diagram-04.svg" alt="4. White to move. How do you prepare d4 and save a move on the bishop?" width="480"/>
-  <p><strong>4. White to move. How do you prepare d4 and save a move on the bishop?</strong> <strong>8.c3.</strong> If Black chases the bishop with ...Na5, c2 is ready. If Black takes on d4, the c-pawn can replace your d-pawn. <a href="../sources/fischer-ruy-lopez.md#g6">Game 6</a> · <a href="https://youtu.be/0vDZHyNe5vw?t=33s">MVP Chess 0:33</a></p>
+  <img src="assets/fischer-ruy-lopez/diagram-04.svg" alt="4. White to move. Which pawn move prepares d4 and gives the bishop a retreat?" width="480"/>
+  <p><strong>4. White to move. Which pawn move prepares d4 and gives the bishop a retreat?</strong> <strong>8.c3.</strong> If Black chases the bishop with ...Na5, c2 is ready. If Black takes on d4, the c-pawn can replace your d-pawn. <a href="../sources/fischer-ruy-lopez.md#g6">Game 6</a> · <a href="https://youtu.be/0vDZHyNe5vw?t=33s">MVP Chess 0:33</a></p>
 </div>
 
 <a id="board-5"></a>
@@ -155,8 +155,8 @@ Against Keres in Zürich, Fischer had a choice. He could gain time against the k
 **Keres** · `14. Nf1 Rac8 15. Bd3 Nc6 16. Ne3 Rfe8`
 
 <div>
-  <img src="assets/fischer-ruy-lopez/diagram-11.svg" alt="11. White to move. Which knight can get within a check of the king?" width="480"/>
-  <p><strong>11. White to move. Which knight can get within a check of the king?</strong> <strong>17.Nf5.</strong> From f5 the knight can jump to h6. There’s a cost. Leaving e3 takes a defender away from d5 and Black can open the centre. Compare the immediate pawn push in the study line. <a href="../sources/fischer-ruy-lopez.md#g8">Game 8</a> · <a href="https://youtu.be/_tffYTIY_W4?t=37s">MVP Chess 0:37</a></p>
+  <img src="assets/fischer-ruy-lopez/diagram-11.svg" alt="11. White to move. How would you bring a knight into the attack on the king?" width="480"/>
+  <p><strong>11. White to move. How would you bring a knight into the attack on the king?</strong> <strong>17.Nf5.</strong> From f5 the knight can jump to h6. There’s a cost. Leaving e3 takes a defender away from d5 and Black can open the centre. Compare the immediate pawn push in the study line. <a href="../sources/fischer-ruy-lopez.md#g8">Game 8</a> · <a href="https://youtu.be/_tffYTIY_W4?t=37s">MVP Chess 0:37</a></p>
 </div>
 
 **Analysis** · `17. d5 Nb4` This gains time against the c6-knight and shuts the bishop on b7 out of the fight for e4. It was the engine’s preference in the short search.
@@ -193,7 +193,7 @@ Follow the next two boards in both games 6 and 10. Fischer gave his knights diff
 
 <div>
   <img src="assets/fischer-ruy-lopez/diagram-14.svg" alt="14. White to move. Which recapture creates a route for a rook?" width="480"/>
-  <p><strong>14. White to move. Which recapture creates a route for a rook?</strong> <strong>19.hxg4.</strong> The h-pawn moves towards the king and the h-file opens for White. After g5 the other knight can use g4 too. <a href="../sources/fischer-ruy-lopez.md#g6">Game 6</a> · <a href="https://youtu.be/0vDZHyNe5vw?t=33s">MVP Chess 0:33</a></p>
+  <p><strong>14. White to move. Which recapture creates a route for a rook?</strong> <strong>19.hxg4.</strong> The h-file is now half-open. How do you get a rook to h1? Fischer first pushed g5 to make room for his other knight on g4, then moved his king off g1 to let the rook through. <a href="../sources/fischer-ruy-lopez.md#g6">Game 6</a> · <a href="https://youtu.be/0vDZHyNe5vw?t=33s">MVP Chess 0:33</a></p>
 </div>
 
 Both games continued 19...Qc6 20.g5 Nc4 21.Ng4 Bxg4 22.Qxg4. Shocron moved his knight back to b6. Unzicker attacked g5 with ...f6. Compare what Fischer did once the black bishop reached f6.
@@ -213,14 +213,14 @@ Against Shocron the h-file still leads to h7. Against Unzicker the exchange on f
 | `22. Qxg4 Nb6 23. g3 c4 24. Kg2 Nd7` | `21. Ng4 Bxg4 22. Qxg4 f6 23. gxf6 Bxf6` |
 | What were g3 and Kg2 preparing? | Where can you open another file? |
 | <img src="assets/fischer-ruy-lopez/diagram-15.svg" alt="15. Shocron · White to move. What were g3 and Kg2 preparing?" width="390"/> | <img src="assets/fischer-ruy-lopez/diagram-16.svg" alt="16. Unzicker · White to move. Where can you open another file?" width="390"/> |
-| <strong>25.Rh1.</strong> With the king off g1 the rook can slide across. Follow the h-file from the rook to h7. The g5-pawn still takes f6 away from Black. | <strong>24.a4.</strong> Fischer challenges b5. After 24...Nb6 25.axb5 axb5, the a-file is open for White’s rook. Unzicker brought a rook back to a8 on the next move. |
+| <strong>25.Rh1.</strong> The rook slides from e1 to h1 and attacks h7. The g5-pawn covers f6, so Shocron brought his knight back to f8 to defend h7 instead. | <strong>24.a4.</strong> Fischer challenges b5. After 24...Nb6 25.axb5 axb5, the rook on a1 has an open file. Unzicker contested it with 26...Ra8. |
 | <a href="../sources/fischer-ruy-lopez.md#g6">Game 6</a> · <a href="https://youtu.be/0vDZHyNe5vw?t=33s">MVP Chess 0:33</a> | <a href="../sources/fischer-ruy-lopez.md#g10">Game 10</a> · <a href="https://youtu.be/8SSKKQBmWPk?t=30s">MVP Chess 0:30</a> |
 
 <a id="section-6"></a>
 
 ## When Black changes the move order
 
-Look at the knight on f6 before copying the last game. If it moves, the pawn on e5 may need a new defender. If it heads for h5, ask where it wants to go next.
+Against Keres, the knight went from f6 to d7, where it helped the d6-pawn defend e5. Watch what happens to those two defenders over the next few moves. Against Bisguier the same knight went to h5. Which square was it heading for?
 
 <a id="board-17"></a>
 
@@ -237,8 +237,10 @@ Look at the knight on f6 before copying the last game. If it moves, the pawn on 
 
 <div>
   <img src="assets/fischer-ruy-lopez/diagram-18.svg" alt="18. White to move. Can you use d5 even if Black can exchange there?" width="480"/>
-  <p><strong>18. White to move. Can you use d5 even if Black can exchange there?</strong> <strong>17.Nd5.</strong> After 17...Nxd5 18.exd5 Bxd5 the knight on f3 takes e5. The earlier exchange on c5 explains why there’s no d6-pawn to take it back. <a href="../sources/fischer-ruy-lopez.md#g38">Game 38</a> · <a href="https://youtu.be/LE6DeYER8Sg?t=52s">MVP Chess 0:52</a></p>
+  <p><strong>18. White to move. Can you use d5 even if Black can exchange there?</strong> <strong>17.Nd5.</strong> After 17...Nxd5 18.exd5 Bxd5, Fischer played 19.Nxe5. The d6-pawn has gone to c5 and the d7-knight went to b6 before taking on d5. The queen on c7 still guards e5, but 19...Qxe5 would lose it to 20.Qxe5. <a href="../sources/fischer-ruy-lopez.md#g38">Game 38</a> · <a href="https://youtu.be/LE6DeYER8Sg?t=52s">MVP Chess 0:52</a></p>
 </div>
+
+**Analysis** · `17. Nd5 Nxd5 18. exd5 Bxd5 19. Nxe5 Qxe5 20. Qxe5` The queen on e2 backs up the knight along the e-file. Keres played 19...Ra7 instead.
 
 <a id="board-19"></a>
 
@@ -288,7 +290,7 @@ Korchnoi pinned the knight after d4. Geller pinned it before Fischer had played 
 
 <div>
   <img src="assets/fischer-ruy-lopez/diagram-23.svg" alt="23. White to move. Can you chase the bishop and open the centre in time?" width="480"/>
-  <p><strong>23. White to move. Can you chase the bishop and open the centre in time?</strong> <strong>8.g4.</strong> The g-pawn drives the bishop off the diagonal to d1. Fischer followed ...Bg6 with d4. He was willing to leave e4 hanging because ...Bxe4 let him develop with Nbd2 and attack the bishop. <a href="../sources/fischer-ruy-lopez.md#g29">Game 29</a> · <a href="https://youtu.be/hSw1ugQHVGQ?t=25s">MVP Chess 0:25</a></p>
+  <p><strong>23. White to move. Can you chase the bishop and open the centre in time?</strong> <strong>8.g4.</strong> The bishop retreats to g6, leaving the knight on f3 free to move. Fischer played 9.d4. After 9...Bxe4, he developed with 10.Nbd2 and the bishop had to move again. <a href="../sources/fischer-ruy-lopez.md#g29">Game 29</a> · <a href="https://youtu.be/hSw1ugQHVGQ?t=25s">MVP Chess 0:25</a></p>
 </div>
 
 <a id="section-8"></a>
@@ -344,8 +346,8 @@ The move Ba4 keeps the bishop. The move Bxc6 gives it up. Both choices can lead 
 **Gligoric** · `4. Bxc6 dxc6 5. O-O f6 6. d4 Bg4`
 
 <div>
-  <img src="assets/fischer-ruy-lopez/diagram-28.svg" alt="28. White to move. How does the Exchange Variation lead back to a familiar position?" width="480"/>
-  <p><strong>28. White to move. How does the Exchange Variation lead back to a familiar position?</strong> <strong>7.c3.</strong> The c-pawn can recapture on d4. Fischer got his two central pawns, then put the b1-knight on the newly vacant c3-square. <a href="../sources/fischer-ruy-lopez.md#g56">Game 56</a> · <a href="https://youtu.be/GA6qtr_pFVk?t=60s">MVP Chess 1:00</a></p>
+  <img src="assets/fischer-ruy-lopez/diagram-28.svg" alt="28. White to move. How can you keep two pawns in the centre if Black plays ...exd4?" width="480"/>
+  <p><strong>28. White to move. How can you keep two pawns in the centre if Black plays ...exd4?</strong> <strong>7.c3.</strong> The c-pawn can recapture on d4. Fischer got his two central pawns, then put the b1-knight on the newly vacant c3-square. <a href="../sources/fischer-ruy-lopez.md#g56">Game 56</a> · <a href="https://youtu.be/GA6qtr_pFVk?t=60s">MVP Chess 1:00</a></p>
 </div>
 
 <a id="board-29"></a>

@@ -15,7 +15,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "1"]
 
-{ Game 30 · MVP Chess · 1:02 https://youtu.be/f0EDCb2IJJg?t=62s } 1. d4 { How can you discourage e4 without moving a pawn? } 1... Nf6 { [%cal Bf6e4] Develop the knight to f6. White needs a defender on e4 before pushing that pawn safely. After c4, the knight on c3 did that job. } 2. c4 g6 3. Nc3 Bg7 4. e4 d6 *
+{ Game 30 · MVP Chess · 1:02 https://youtu.be/f0EDCb2IJJg?t=62s } 1. d4 { How can you discourage e4 without moving a pawn? } 1... Nf6 { [%cal Bf6e4] The knight on f6 controls e4. If White tries 2.e4 immediately, you can simply take it. Gligoric first played c4 and Nc3 so that his knight would protect the pawn on e4. } 2. c4 g6 3. Nc3 Bg7 4. e4 d6 *
 
 [Event "Why put a bishop behind your own knight?"]
 [Site "Bled YUG"]
@@ -129,7 +129,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "17"]
 
-{ Game 28 · MVP Chess · 1:22 https://youtu.be/K6S_DVvFcXc?t=82s } 1. c4 Nf6 2. d4 g6 3. Nc3 Bg7 4. e4 O-O 5. Be2 d6 6. Nf3 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 { Can you free the f-pawn without putting the knight on the edge? } 9... Nd7 { [%cal Bf7f5,Bd7e5] After ...Nd7, the f-pawn has a clear path. The knight on d7 still guards e5. White’s knight is heading to d3, where it will attack that pawn. } 10. Nd3 f5 11. exf5 Nxf5 12. f3 Nd4 *
+{ Game 28 · MVP Chess · 1:22 https://youtu.be/K6S_DVvFcXc?t=82s } 1. c4 Nf6 2. d4 g6 3. Nc3 Bg7 4. e4 O-O 5. Be2 d6 6. Nf3 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 { Can you free the f-pawn without putting the knight on the edge? } 9... Nd7 { [%cal Bf7f5,Bd7e5] On d7 the knight guards e5 and leaves the f-pawn free to advance. White’s knight is heading to d3, where it will attack e5. } 10. Nd3 f5 11. exf5 Nxf5 12. f3 Nd4 *
 
 [Event "Which pawn holds White’s centre together?"]
 [Site "Los Angeles, CA USA"]
@@ -205,7 +205,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "23"]
 
-{ Game 30 · MVP Chess · 1:02 https://youtu.be/f0EDCb2IJJg?t=62s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Nd3 f5 11. exf5 Nxf5 12. f3 { What if you improve the other knight first? } 12... Nf6 { [%cal Bf6e4,Bf5d4] Fischer returns the d7-knight to f6, where it covers e4. After 13.Nf2 he still put the f5-knight on d4. His other knight was now free to go to h5. } 13. Nf2 Nd4 14. Nfe4 Nh5 15. Bg5 Qd7 *
+{ Game 30 · MVP Chess · 1:02 https://youtu.be/f0EDCb2IJJg?t=62s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Nd3 f5 11. exf5 Nxf5 12. f3 { What if you improve the other knight first? } 12... Nf6 { [%cal Bf6e4,Bf5d4] Fischer returns the d7-knight to f6, where it covers e4. After 13.Nf2 he still put the f5-knight on d4. His other knight was now free to go to h5. } 13. Nf2 Nd4 14. Nfe4 Nh5 *
 
 [Event "Which pawn can give the knight on d4 extra support?"]
 [Site "Bled YUG"]
@@ -397,7 +397,7 @@
 
 { Game 3 · MVP Chess · 0:48 https://youtu.be/wsJAiZJplbQ?t=48s } 1. c4 Nf6 2. Nc3 g6 3. g3 Bg7 4. Bg2 O-O 5. Nf3 d6 6. O-O Nc6 7. d3 Nh5 8. d4 e5 9. d5 Ne7 10. e4 { How do you challenge the pawn supporting d5? } 10... f5 { [%csl Yg3][%cal Bf5e4] The same ...f5 break works here. After exf5 Fischer took back with the g-pawn. Watch the knight on h5 when White goes after e5. } 11. exf5 gxf5 12. Nxe5 Nxg3 13. hxg3 Bxe5 *
 
-[Event "Can you take something before recovering the knight?"]
+[Event "Why take on g3 before you take the knight on e5?"]
 [Site "Portoroz SLO"]
 [Date "1958.08.27"]
 [Round "22"]
@@ -409,12 +409,12 @@
 [VideoChannel "MVP Chess"]
 [Opening "King's Indian"]
 [GameNumber "3"]
-[ChapterName "22  Can you take something before recovering the knight?"]
+[ChapterName "22  Why take on g3 before you take the knight on e5?"]
 [LinkPrecision "Video chapter start"]
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "23"]
 
-{ Game 3 · MVP Chess · 0:48 https://youtu.be/wsJAiZJplbQ?t=48s } 1. c4 Nf6 2. Nc3 g6 3. g3 Bg7 4. Bg2 O-O 5. Nf3 d6 6. O-O Nc6 7. d3 Nh5 8. d4 e5 9. d5 Ne7 10. e4 f5 11. exf5 gxf5 12. Nxe5 { Can you take something before recovering the knight? } 12... Nxg3 { [%cal Bg3f1,Bg7e5] The capture on g3 attacks the rook on f1. After 13.hxg3 Bxe5 the knights are gone and White’s h-pawn is on g3. The bishop on g7 made the whole sequence possible. } 13. hxg3 Bxe5 14. f4 Bg7 15. Be3 Bd7 *
+{ Game 3 · MVP Chess · 0:48 https://youtu.be/wsJAiZJplbQ?t=48s } 1. c4 Nf6 2. Nc3 g6 3. g3 Bg7 4. Bg2 O-O 5. Nf3 d6 6. O-O Nc6 7. d3 Nh5 8. d4 e5 9. d5 Ne7 10. e4 f5 11. exf5 gxf5 12. Nxe5 { Why take on g3 before you take the knight on e5? } 12... Nxg3 { [%cal Bg3f1,Bg7e5] The knight on g3 attacks the rook on f1. If White moves the knight away from e5, Black can take the rook. After 13.hxg3 Bxe5, each side has traded a knight and White’s h-pawn has moved to g3. } 13. hxg3 Bxe5 14. f4 Bg7 15. Be3 Bd7 *
 
 [Event "What if the c-pawn stays home?"]
 [Site "Skopje YUG"]
@@ -452,7 +452,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "11"]
 
-{ Game 22 · MVP Chess · 0:28 https://youtu.be/B6A3psuwrVY?t=28s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. Bg5 d6 6. Qd2 { Which pawn can you attack before White develops another piece? } 6... c5 { [%csl Ye6][%cal Bc5d4] The c-pawn attacks d4 and asks White to decide about the centre. After d5 you still have both central pawns to challenge the advanced pawn. } 7. d5 e6 8. Bd3 exd5 9. Nxd5 Be6 *
+{ Game 22 · MVP Chess · 0:28 https://youtu.be/B6A3psuwrVY?t=28s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. Bg5 d6 6. Qd2 { Which pawn can you attack before White develops another piece? } 6... c5 { [%csl Ye6][%cal Bc5d4] The c-pawn attacks d4. If White pushes past it with d5, you can attack that pawn again with ...e6. Watch how quickly Fischer gets his pieces into play once the centre opens. } 7. d5 e6 8. Bd3 exd5 9. Nxd5 Be6 *
 
 [Event "How can you open a file for the rook on f8?"]
 [Site "Leipzig GDR"]
@@ -490,9 +490,9 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "9"]
 
-{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 { How do you retreat without blocking the d-pawn or the bishop? } 5... Ne8 { [%cal Bg7e5,Bd7d6] The knight looks strange on e8, but d6 is free for your pawn. The knight will come back to f6 when it’s needed. For now, the bishop on g7 can see e5. } 6. f4 d6 7. Be3 c5 8. dxc5 Nc6 *
+{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 { How do you retreat without blocking the d-pawn or the bishop? } 5... Ne8 { [%cal Bg7e5,Bd7d6] The knight looks strange on e8, but d6 is free for your pawn. The knight will come back to f6 when it’s needed. For now, the bishop on g7 can see e5. } 6. f4 d6 7. Be3 c5 8. dxc5 Nc6 9. cxd6 exd6 10. Ne4 Bf5 11. Ng3 Be6 12. Nf3 Qc7 13. Qb1 dxe5 14. f5 e4 15. fxe6 exf3 16. gxf3 f5 17. f4 Nf6 *
 
-[Event "Which pawn protects the one that chased your knight?"]
+[Event "How can you undermine e5 without taking it straight away?"]
 [Site "Leipzig GDR"]
 [Date "1960.10.24"]
 [Round "27"]
@@ -504,12 +504,12 @@
 [VideoChannel "MVP Chess"]
 [Opening "King’s Indian · Early e5"]
 [GameNumber "21"]
-[ChapterName "27  Which pawn protects the one that chased your knight?"]
+[ChapterName "27  How can you undermine e5 without taking it straight away?"]
 [LinkPrecision "Video chapter start"]
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "13"]
 
-{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 Ne8 6. f4 d6 7. Be3 { Which pawn protects the one that chased your knight? } 7... c5 { [%cal Bc5d4,Rd4e5] Attack d4 with ...c5. If White takes, the pawn leaves e5 behind. Fischer then developed with ...Nc6 and recovered on d6 with the e-pawn. } 8. dxc5 Nc6 9. cxd6 exd6 10. Ne4 Bf5 *
+{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 Ne8 6. f4 d6 7. Be3 { How can you undermine e5 without taking it straight away? } 7... c5 { [%cal Bc5d4,Rd4e5] Attack the d4-pawn with ...c5. After 8.dxc5 the pawn no longer protects e5. Fischer brought out his knight with ...Nc6, then met 9.cxd6 with ...exd6. His new d6-pawn attacks e5 again. } 8. dxc5 Nc6 9. cxd6 exd6 10. Ne4 Bf5 *
 
 [Event "White attacks your bishop. Can you attack a knight in return?"]
 [Site "Leipzig GDR"]
@@ -528,7 +528,7 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "27"]
 
-{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 Ne8 6. f4 d6 7. Be3 c5 8. dxc5 Nc6 9. cxd6 exd6 10. Ne4 Bf5 11. Ng3 Be6 12. Nf3 Qc7 13. Qb1 dxe5 14. f5 { White attacks your bishop. Can you attack a knight in return? } 14... e4 { [%csl Ye6][%cal Be4f3] The pawn hits f3. After 15.fxe6 exf3 16.gxf3, White has a pawn on e6 and an exposed king. Fischer brought the knight back to f6 and both rooks to the e-file. } ( 14... gxf5 15. Nxf5 { Analysis · The engine preferred this simpler capture at the search limit. The game shows why the more complicated reply was dangerous too. } ) 15. fxe6 exf3 16. gxf3 f5 17. f4 Nf6 *
+{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 Ne8 6. f4 d6 7. Be3 c5 8. dxc5 Nc6 9. cxd6 exd6 10. Ne4 Bf5 11. Ng3 Be6 12. Nf3 Qc7 13. Qb1 dxe5 14. f5 { White attacks your bishop. Can you attack a knight in return? } 14... e4 { [%csl Ye6][%cal Be4f3] The pawn hits f3. After 15.fxe6 exf3 16.gxf3, White has a pawn on e6 and an exposed king. Fischer brought the knight back to f6 and both rooks to the e-file. } ( 14... gxf5 15. Nxf5 { Analysis · The engine preferred this simpler capture at the search limit. The game shows why the more complicated reply was dangerous too. } ) 15. fxe6 exf3 16. gxf3 f5 17. f4 Nf6 18. Be2 Rfe8 19. Kf2 Rxe6 20. Re1 Rae8 *
 
 [Event "How can you draw the king onto the e-file?"]
 [Site "Leipzig GDR"]
@@ -566,4 +566,4 @@
 [Source "PGN Mentor / Fischer.pgn"]
 [DecisionPly "45"]
 
-{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 Ne8 6. f4 d6 7. Be3 c5 8. dxc5 Nc6 9. cxd6 exd6 10. Ne4 Bf5 11. Ng3 Be6 12. Nf3 Qc7 13. Qb1 dxe5 14. f5 e4 15. fxe6 exf3 16. gxf3 f5 17. f4 Nf6 18. Be2 Rfe8 19. Kf2 Rxe6 20. Re1 Rae8 21. Bf3 Rxe3 22. Rxe3 Rxe3 23. Kxe3 { Which check lets you offer the queen as well? } 23... Qxf4+ { [%cal Bg7h6,Bf5g4] Letelier resigned after ...Qxf4+. If the king took, the bishop on g7 would mate on h6. The f5-pawn covers e4 and g4, and the knight on c6 guards e5. Play out the finish in the study line. The score ends here. The following moves are analysis. } 24. Kxf4 Bh6# { Analysis · White could also decline the queen with Kf2. The mate on h6 depends on accepting the sacrifice. } *
+{ Game 21 · MVP Chess · 0:00 https://youtu.be/iQDh_qZPLPM?t=0s } 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 Ne8 6. f4 d6 7. Be3 c5 8. dxc5 Nc6 9. cxd6 exd6 10. Ne4 Bf5 11. Ng3 Be6 12. Nf3 Qc7 13. Qb1 dxe5 14. f5 e4 15. fxe6 exf3 16. gxf3 f5 17. f4 Nf6 18. Be2 Rfe8 19. Kf2 Rxe6 20. Re1 Rae8 21. Bf3 Rxe3 22. Rxe3 Rxe3 23. Kxe3 { Which check lets you offer the queen as well? } 23... Qxf4+ { [%cal Bg7h6,Bf5g4] Letelier resigned after ...Qxf4+. If the king takes, the bishop on g7 mates on h6. The f5-pawn covers e4 and g4, and the knight on c6 guards e5. The score ends here. The following moves are analysis. } 24. Kxf4 Bh6# { Analysis · White could also decline the queen with Kf2. The mate on h6 depends on accepting the sacrifice. } *

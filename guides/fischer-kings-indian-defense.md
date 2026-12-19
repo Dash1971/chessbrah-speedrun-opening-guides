@@ -50,7 +50,7 @@ Against Gligoric, Fischer began by controlling e4 with a knight. He then let Whi
 
 <div>
   <img src="assets/fischer-kings-indian-defense/diagram-01.svg" alt="1. Black to move. How can you discourage e4 without moving a pawn?" width="480"/>
-  <p><strong>1. Black to move. How can you discourage e4 without moving a pawn?</strong> <strong>1...Nf6.</strong> Develop the knight to f6. White needs a defender on e4 before pushing that pawn safely. After c4, the knight on c3 did that job. <a href="../sources/fischer-kings-indian-defense.md#g30">Game 30</a> · <a href="https://youtu.be/f0EDCb2IJJg?t=62s">MVP Chess 1:02</a></p>
+  <p><strong>1. Black to move. How can you discourage e4 without moving a pawn?</strong> <strong>1...Nf6.</strong> The knight on f6 controls e4. If White tries 2.e4 immediately, you can simply take it. Gligoric first played c4 and Nc3 so that his knight would protect the pawn on e4. <a href="../sources/fischer-kings-indian-defense.md#g30">Game 30</a> · <a href="https://youtu.be/f0EDCb2IJJg?t=62s">MVP Chess 1:02</a></p>
 </div>
 
 <a id="board-2"></a>
@@ -110,7 +110,7 @@ White has castled and left the central pawns where they are. The next four moves
 
 <div>
   <img src="assets/fischer-kings-indian-defense/diagram-07.svg" alt="7. Black to move. Can you free the f-pawn without putting the knight on the edge?" width="480"/>
-  <p><strong>7. Black to move. Can you free the f-pawn without putting the knight on the edge?</strong> <strong>9...Nd7.</strong> After ...Nd7, the f-pawn has a clear path. The knight on d7 still guards e5. White’s knight is heading to d3, where it will attack that pawn. <a href="../sources/fischer-kings-indian-defense.md#g28">Game 28</a> · <a href="https://youtu.be/K6S_DVvFcXc?t=82s">MVP Chess 1:22</a></p>
+  <p><strong>7. Black to move. Can you free the f-pawn without putting the knight on the edge?</strong> <strong>9...Nd7.</strong> On d7 the knight guards e5 and leaves the f-pawn free to advance. White’s knight is heading to d3, where it will attack e5. <a href="../sources/fischer-kings-indian-defense.md#g28">Game 28</a> · <a href="https://youtu.be/K6S_DVvFcXc?t=82s">MVP Chess 1:22</a></p>
 </div>
 
 <a id="board-8"></a>
@@ -274,8 +274,8 @@ Petrosian began with the English and reached a King’s Indian centre. The pawn 
 **Petrosian** · `10...f5 11. exf5 gxf5 12. Nxe5`
 
 <div>
-  <img src="assets/fischer-kings-indian-defense/diagram-22.svg" alt="22. Black to move. Can you take something before recovering the knight?" width="480"/>
-  <p><strong>22. Black to move. Can you take something before recovering the knight?</strong> <strong>12...Nxg3.</strong> The capture on g3 attacks the rook on f1. After 13.hxg3 Bxe5 the knights are gone and White’s h-pawn is on g3. The bishop on g7 made the whole sequence possible. <a href="../sources/fischer-kings-indian-defense.md#g3">Game 3</a> · <a href="https://youtu.be/wsJAiZJplbQ?t=48s">MVP Chess 0:48</a></p>
+  <img src="assets/fischer-kings-indian-defense/diagram-22.svg" alt="22. Black to move. Why take on g3 before you take the knight on e5?" width="480"/>
+  <p><strong>22. Black to move. Why take on g3 before you take the knight on e5?</strong> <strong>12...Nxg3.</strong> The knight on g3 attacks the rook on f1. If White moves the knight away from e5, Black can take the rook. After 13.hxg3 Bxe5, each side has traded a knight and White’s h-pawn has moved to g3. <a href="../sources/fischer-kings-indian-defense.md#g3">Game 3</a> · <a href="https://youtu.be/wsJAiZJplbQ?t=48s">MVP Chess 0:48</a></p>
 </div>
 
 <a id="board-23"></a>
@@ -299,7 +299,7 @@ Against Szabo, White’s bishop and queen are already lined up for Bh6, but the 
 
 <div>
   <img src="assets/fischer-kings-indian-defense/diagram-24.svg" alt="24. Black to move. Which pawn can you attack before White develops another piece?" width="480"/>
-  <p><strong>24. Black to move. Which pawn can you attack before White develops another piece?</strong> <strong>6...c5.</strong> The c-pawn attacks d4 and asks White to decide about the centre. After d5 you still have both central pawns to challenge the advanced pawn. <a href="../sources/fischer-kings-indian-defense.md#g22">Game 22</a> · <a href="https://youtu.be/B6A3psuwrVY?t=28s">MVP Chess 0:28</a></p>
+  <p><strong>24. Black to move. Which pawn can you attack before White develops another piece?</strong> <strong>6...c5.</strong> The c-pawn attacks d4. If White pushes past it with d5, you can attack that pawn again with ...e6. Watch how quickly Fischer gets his pieces into play once the centre opens. <a href="../sources/fischer-kings-indian-defense.md#g22">Game 22</a> · <a href="https://youtu.be/B6A3psuwrVY?t=28s">MVP Chess 0:28</a></p>
 </div>
 
 <a id="board-25"></a>
@@ -331,8 +331,8 @@ White advances four pawns, but the e-pawn is already on e5. Follow the e-file fr
 **Letelier** · `5...Ne8 6. f4 d6 7. Be3`
 
 <div>
-  <img src="assets/fischer-kings-indian-defense/diagram-27.svg" alt="27. Black to move. Which pawn protects the one that chased your knight?" width="480"/>
-  <p><strong>27. Black to move. Which pawn protects the one that chased your knight?</strong> <strong>7...c5.</strong> Attack d4 with ...c5. If White takes, the pawn leaves e5 behind. Fischer then developed with ...Nc6 and recovered on d6 with the e-pawn. <a href="../sources/fischer-kings-indian-defense.md#g21">Game 21</a> · <a href="https://youtu.be/iQDh_qZPLPM?t=0s">MVP Chess 0:00</a></p>
+  <img src="assets/fischer-kings-indian-defense/diagram-27.svg" alt="27. Black to move. How can you undermine e5 without taking it straight away?" width="480"/>
+  <p><strong>27. Black to move. How can you undermine e5 without taking it straight away?</strong> <strong>7...c5.</strong> Attack the d4-pawn with ...c5. After 8.dxc5 the pawn no longer protects e5. Fischer brought out his knight with ...Nc6, then met 9.cxd6 with ...exd6. His new d6-pawn attacks e5 again. <a href="../sources/fischer-kings-indian-defense.md#g21">Game 21</a> · <a href="https://youtu.be/iQDh_qZPLPM?t=0s">MVP Chess 0:00</a></p>
 </div>
 
 <a id="board-28"></a>
@@ -361,7 +361,7 @@ White advances four pawns, but the e-pawn is already on e5. Follow the e-file fr
 
 <div>
   <img src="assets/fischer-kings-indian-defense/diagram-30.svg" alt="30. Black to move. Which check lets you offer the queen as well?" width="480"/>
-  <p><strong>30. Black to move. Which check lets you offer the queen as well?</strong> <strong>23...Qxf4+.</strong> Letelier resigned after ...Qxf4+. If the king took, the bishop on g7 would mate on h6. The f5-pawn covers e4 and g4, and the knight on c6 guards e5. Play out the finish in the study line. <a href="../sources/fischer-kings-indian-defense.md#g21">Game 21</a> · <a href="https://youtu.be/iQDh_qZPLPM?t=0s">MVP Chess 0:00</a></p>
+  <p><strong>30. Black to move. Which check lets you offer the queen as well?</strong> <strong>23...Qxf4+.</strong> Letelier resigned after ...Qxf4+. If the king takes, the bishop on g7 mates on h6. The f5-pawn covers e4 and g4, and the knight on c6 guards e5. <a href="../sources/fischer-kings-indian-defense.md#g21">Game 21</a> · <a href="https://youtu.be/iQDh_qZPLPM?t=0s">MVP Chess 0:00</a></p>
 </div>
 
 **Analysis** · `23...Qxf4+ 24. Kxf4 Bh6#` White could also decline the queen with Kf2. The mate on h6 depends on accepting the sacrifice.
@@ -371,9 +371,9 @@ White advances four pawns, but the e-pawn is already on e5. Follow the e-file fr
 ## Three positions to try again
 
 <details>
-<summary>Board 8 · What has to happen before the f-pawn can advance two squares?</summary>
+<summary>Board 7 · Which knight needs to move before you can play ...f5?</summary>
 
-The knight on f6 has to move. In this position the e7-knight can use f5 if White takes. [Return to the board](#board-8)
+The knight on f6 blocks the f-pawn. Fischer played ...Nd7, keeping e5 defended. The knight on e7 can then recapture if White takes on f5. [Return to the board](#board-7)
 
 </details>
 

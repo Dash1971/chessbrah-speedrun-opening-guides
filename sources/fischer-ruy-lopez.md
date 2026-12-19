@@ -15,9 +15,9 @@ The selection is limited to this series. It illustrates Fischer’s decisions in
 | <a id="g33"></a>33 | Trifunovic | Bled 1961 | White | 1-0 | [0:25](https://youtu.be/QmUdYSluBK8?t=25s) | [24](../guides/fischer-ruy-lopez.md#board-24), [25](../guides/fischer-ruy-lopez.md#board-25) |
 | <a id="g36"></a>36 | Korchnoi | Stockholm Interzonal 1962 | White | 1-0 | [0:23](https://youtu.be/4t2FJ2uXVec?t=23s) | [22](../guides/fischer-ruy-lopez.md#board-22) |
 | <a id="g38"></a>38 | Keres | Curacao Candidates 1962 | White | 1-0 | [0:52](https://youtu.be/LE6DeYER8Sg?t=52s) | [17](../guides/fischer-ruy-lopez.md#board-17), [18](../guides/fischer-ruy-lopez.md#board-18) |
-| <a id="g47"></a>47 | Bisguier | US Championship 1963/64 1963 | White | 1-0 | [1:00](https://youtu.be/GnL0SEZmshg?t=60s) | [19](../guides/fischer-ruy-lopez.md#board-19) |
+| <a id="g47"></a>47 | Bisguier | US Championship 1963/64 | White | 1-0 | [1:00](https://youtu.be/GnL0SEZmshg?t=60s) | [19](../guides/fischer-ruy-lopez.md#board-19) |
 | <a id="g51"></a>51 | Smyslov | Havana 1965 | White | 1-0 | [1:30](https://youtu.be/G86AkiMZ73k?t=90s) | [26](../guides/fischer-ruy-lopez.md#board-26) |
-| <a id="g56"></a>56 | Gligoric | Havana ol (Men) fin-A 1966 | White | 1-0 | [1:00](https://youtu.be/GA6qtr_pFVk?t=60s) | [27](../guides/fischer-ruy-lopez.md#board-27), [28](../guides/fischer-ruy-lopez.md#board-28), [29](../guides/fischer-ruy-lopez.md#board-29) |
+| <a id="g56"></a>56 | Gligoric | Havana Olympiad, Final A 1966 | White | 1-0 | [1:00](https://youtu.be/GA6qtr_pFVk?t=60s) | [27](../guides/fischer-ruy-lopez.md#board-27), [28](../guides/fischer-ruy-lopez.md#board-28), [29](../guides/fischer-ruy-lopez.md#board-29) |
 | <a id="g60"></a>60 | Stein | Sousse Interzonal 1967 | White | 1-0 | [1:02](https://youtu.be/XvAyYLQ6Fxw?t=62s) | [20](../guides/fischer-ruy-lopez.md#board-20), [21](../guides/fischer-ruy-lopez.md#board-21) |
 
 ## Position checks

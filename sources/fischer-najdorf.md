@@ -15,10 +15,10 @@ The selection is limited to this series. It illustrates Fischer’s decisions in
 | <a id="g15"></a>15 | Smyslov | Bled-Zagreb-Belgrade Candidates 1959 | Black | 0-1 | [0:35](https://youtu.be/nbjQ-w9uRrY?t=35s) | [20](../guides/fischer-najdorf.md#board-20), [21](../guides/fischer-najdorf.md#board-21), [22](../guides/fischer-najdorf.md#board-22) |
 | <a id="g17"></a>17 | Tal | Bled-Zagreb-Belgrade Candidates 1959 | White | 0-1 | [0:28](https://youtu.be/D0cj5ut0ZsY?t=28s) | [28](../guides/fischer-najdorf.md#board-28) |
 | <a id="g35"></a>35 | Bolbochan | Stockholm Interzonal 1962 | White | 1-0 | [0:28](https://youtu.be/BPzhWlTVF3k?t=28s) | [24](../guides/fischer-najdorf.md#board-24), [25](../guides/fischer-najdorf.md#board-25) |
-| <a id="g40"></a>40 | Najdorf | Varna ol (Men) fin-A 1962 | White | 1-0 | [1:25](https://youtu.be/O0CkkvOn6ak?t=85s) | [26](../guides/fischer-najdorf.md#board-26) |
-| <a id="g42"></a>42 | Unzicker | Varna ol (Men) fin-A 1962 | Black | 0-1 | [0:56](https://youtu.be/k8r4la32X9o?t=56s) | [9](../guides/fischer-najdorf.md#board-9), [10](../guides/fischer-najdorf.md#board-10), [11](../guides/fischer-najdorf.md#board-11) |
+| <a id="g40"></a>40 | Najdorf | Varna Olympiad, Final A 1962 | White | 1-0 | [1:25](https://youtu.be/O0CkkvOn6ak?t=85s) | [26](../guides/fischer-najdorf.md#board-26) |
+| <a id="g42"></a>42 | Unzicker | Varna Olympiad, Final A 1962 | Black | 0-1 | [0:56](https://youtu.be/k8r4la32X9o?t=56s) | [9](../guides/fischer-najdorf.md#board-9), [10](../guides/fischer-najdorf.md#board-10), [11](../guides/fischer-najdorf.md#board-11) |
 | <a id="g43"></a>43 | Reshevsky | US Championship 1962 | White | 1-0 | [1:02](https://youtu.be/sC5cvP62nQA?t=62s) | [27](../guides/fischer-najdorf.md#board-27) |
-| <a id="g55"></a>55 | Bednarski | Havana ol (Men) qual-C 1966 | White | 1-0 | [0:51](https://youtu.be/qKuX0wRQYE4?t=51s) | [29](../guides/fischer-najdorf.md#board-29) |
+| <a id="g55"></a>55 | Bednarski | Havana Olympiad, Group C 1966 | White | 1-0 | [0:51](https://youtu.be/qKuX0wRQYE4?t=51s) | [29](../guides/fischer-najdorf.md#board-29) |
 
 ## Position checks
 

@@ -78,9 +78,9 @@
   ],
   "tests": [
     [
-      8,
-      "What has to happen before the f-pawn can advance two squares?",
-      "The knight on f6 has to move. In this position the e7-knight can use f5 if White takes."
+      7,
+      "Which knight needs to move before you can play ...f5?",
+      "The knight on f6 blocks the f-pawn. Fischer played ...Nd7, keeping e5 defended. The knight on e7 can then recapture if White takes on f5."
     ],
     [
       18,
@@ -102,7 +102,7 @@
           "game": 30,
           "move": 1,
           "question": "How can you discourage e4 without moving a pawn?",
-          "answer": "Develop the knight to f6. White needs a defender on e4 before pushing that pawn safely. After c4, the knight on c3 did that job.",
+          "answer": "The knight on f6 controls e4. If White tries 2.e4 immediately, you can simply take it. Gligoric first played c4 and Nc3 so that his knight would protect the pawn on e4.",
           "marks": [
             "Bf6e4"
           ]
@@ -165,7 +165,7 @@
           "game": 28,
           "move": 9,
           "question": "Can you free the f-pawn without putting the knight on the edge?",
-          "answer": "After ...Nd7, the f-pawn has a clear path. The knight on d7 still guards e5. White’s knight is heading to d3, where it will attack that pawn.",
+          "answer": "On d7 the knight guards e5 and leaves the f-pawn free to advance. White’s knight is heading to d3, where it will attack e5.",
           "marks": [
             "Bf7f5",
             "Bd7e5"
@@ -215,7 +215,8 @@
           "marks": [
             "Bf6e4",
             "Bf5d4"
-          ]
+          ],
+          "throughPly": 28
         }
       ],
       "note": "In both games the knight reached d4. In the second game White eventually traded a bishop for it. Look at what replaced the knight."
@@ -334,7 +335,8 @@
           "marks": [
             "Bh5g3",
             "Yf5"
-          ]
+          ],
+          "throughPly": 20
         },
         {
           "game": 3,
@@ -349,8 +351,8 @@
         {
           "game": 3,
           "move": 12,
-          "question": "Can you take something before recovering the knight?",
-          "answer": "The capture on g3 attacks the rook on f1. After 13.hxg3 Bxe5 the knights are gone and White’s h-pawn is on g3. The bishop on g7 made the whole sequence possible.",
+          "question": "Why take on g3 before you take the knight on e5?",
+          "answer": "The knight on g3 attacks the rook on f1. If White moves the knight away from e5, Black can take the rook. After 13.hxg3 Bxe5, each side has traded a knight and White’s h-pawn has moved to g3.",
           "marks": [
             "Bg3f1",
             "Bg7e5"
@@ -376,7 +378,7 @@
           "game": 22,
           "move": 6,
           "question": "Which pawn can you attack before White develops another piece?",
-          "answer": "The c-pawn attacks d4 and asks White to decide about the centre. After d5 you still have both central pawns to challenge the advanced pawn.",
+          "answer": "The c-pawn attacks d4. If White pushes past it with d5, you can attack that pawn again with ...e6. Watch how quickly Fischer gets his pieces into play once the centre opens.",
           "marks": [
             "Bc5d4",
             "Ye6"
@@ -406,13 +408,14 @@
           "marks": [
             "Bg7e5",
             "Bd7d6"
-          ]
+          ],
+          "throughPly": 34
         },
         {
           "game": 21,
           "move": 7,
-          "question": "Which pawn protects the one that chased your knight?",
-          "answer": "Attack d4 with ...c5. If White takes, the pawn leaves e5 behind. Fischer then developed with ...Nc6 and recovered on d6 with the e-pawn.",
+          "question": "How can you undermine e5 without taking it straight away?",
+          "answer": "Attack the d4-pawn with ...c5. After 8.dxc5 the pawn no longer protects e5. Fischer brought out his knight with ...Nc6, then met 9.cxd6 with ...exd6. His new d6-pawn attacks e5 again.",
           "marks": [
             "Bc5d4",
             "Rd4e5"
@@ -428,7 +431,8 @@
             "Ye6"
           ],
           "alternative": "gxf5 Nxf5",
-          "comment": "The engine preferred this simpler capture at the search limit. The game shows why the more complicated reply was dangerous too."
+          "comment": "The engine preferred this simpler capture at the search limit. The game shows why the more complicated reply was dangerous too.",
+          "throughPly": 40
         },
         {
           "game": 21,
@@ -444,7 +448,7 @@
           "game": 21,
           "move": 23,
           "question": "Which check lets you offer the queen as well?",
-          "answer": "Letelier resigned after ...Qxf4+. If the king took, the bishop on g7 would mate on h6. The f5-pawn covers e4 and g4, and the knight on c6 guards e5. Play out the finish in the study line.",
+          "answer": "Letelier resigned after ...Qxf4+. If the king takes, the bishop on g7 mates on h6. The f5-pawn covers e4 and g4, and the knight on c6 guards e5.",
           "marks": [
             "Bg7h6",
             "Bf5g4"

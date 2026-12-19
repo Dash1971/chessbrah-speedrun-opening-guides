@@ -48,7 +48,7 @@
     [
       10,
       "The c-pawn takes on d4",
-      "Nbd2, Nf1, Ne3",
+      "Bring the d2-knight to f1, then e3",
       "From e3, compare d5 and f5 before committing."
     ],
     [
@@ -132,7 +132,7 @@
         {
           "game": 6,
           "move": 8,
-          "question": "How do you prepare d4 and save a move on the bishop?",
+          "question": "Which pawn move prepares d4 and gives the bishop a retreat?",
           "answer": "If Black chases the bishop with ...Na5, c2 is ready. If Black takes on d4, the c-pawn can replace your d-pawn.",
           "marks": [
             "Bc3d4",
@@ -216,14 +216,15 @@
         {
           "game": 8,
           "move": 17,
-          "question": "Which knight can get within a check of the king?",
+          "question": "How would you bring a knight into the attack on the king?",
           "answer": "From f5 the knight can jump to h6. There’s a cost. Leaving e3 takes a defender away from d5 and Black can open the centre. Compare the immediate pawn push in the study line.",
           "marks": [
             "Bf5h6",
             "Yd5"
           ],
           "alternative": "d5 Nb4",
-          "comment": "This gains time against the c6-knight and shuts the bishop on b7 out of the fight for e4. It was the engine’s preference in the short search."
+          "comment": "This gains time against the c6-knight and shuts the bishop on b7 out of the fight for e4. It was the engine’s preference in the short search.",
+          "throughPly": 49
         },
         {
           "game": 8,
@@ -250,17 +251,19 @@
           "marks": [
             "Bd1f3",
             "Bh2g4"
-          ]
+          ],
+          "throughPly": 43
         },
         {
           "game": 6,
           "move": 19,
           "question": "Which recapture creates a route for a rook?",
-          "answer": "The h-pawn moves towards the king and the h-file opens for White. After g5 the other knight can use g4 too.",
+          "answer": "The h-file is now half-open. How do you get a rook to h1? Fischer first pushed g5 to make room for his other knight on g4, then moved his king off g1 to let the rook through.",
           "marks": [
             "Bg4g5",
             "Yh1"
-          ]
+          ],
+          "throughPly": 47
         }
       ],
       "note": "Both games continued 19...Qc6 20.g5 Nc4 21.Ng4 Bxg4 22.Qxg4. Shocron moved his knight back to b6. Unzicker attacked g5 with ...f6. Compare what Fischer did once the black bishop reached f6."
@@ -273,7 +276,7 @@
           "game": 6,
           "move": 25,
           "question": "What were g3 and Kg2 preparing?",
-          "answer": "With the king off g1 the rook can slide across. Follow the h-file from the rook to h7. The g5-pawn still takes f6 away from Black.",
+          "answer": "The rook slides from e1 to h1 and attacks h7. The g5-pawn covers f6, so Shocron brought his knight back to f8 to defend h7 instead.",
           "marks": [
             "Bh1h7",
             "Yg5"
@@ -283,7 +286,7 @@
           "game": 10,
           "move": 24,
           "question": "Where can you open another file?",
-          "answer": "Fischer challenges b5. After 24...Nb6 25.axb5 axb5, the a-file is open for White’s rook. Unzicker brought a rook back to a8 on the next move.",
+          "answer": "Fischer challenges b5. After 24...Nb6 25.axb5 axb5, the rook on a1 has an open file. Unzicker contested it with 26...Ra8.",
           "marks": [
             "Ba4b5",
             "Ya8"
@@ -293,7 +296,7 @@
     },
     {
       "heading": "When Black changes the move order",
-      "intro": "Look at the knight on f6 before copying the last game. If it moves, the pawn on e5 may need a new defender. If it heads for h5, ask where it wants to go next.",
+      "intro": "Against Keres, the knight went from f6 to d7, where it helped the d6-pawn defend e5. Watch what happens to those two defenders over the next few moves. Against Bisguier the same knight went to h5. Which square was it heading for?",
       "boards": [
         {
           "game": 38,
@@ -309,11 +312,14 @@
           "game": 38,
           "move": 17,
           "question": "Can you use d5 even if Black can exchange there?",
-          "answer": "After 17...Nxd5 18.exd5 Bxd5 the knight on f3 takes e5. The earlier exchange on c5 explains why there’s no d6-pawn to take it back.",
+          "answer": "After 17...Nxd5 18.exd5 Bxd5, Fischer played 19.Nxe5. The d6-pawn has gone to c5 and the d7-knight went to b6 before taking on d5. The queen on c7 still guards e5, but 19...Qxe5 would lose it to 20.Qxe5.",
           "marks": [
             "Bf3e5",
-            "Ye5"
-          ]
+            "Ye5",
+            "Be2e5"
+          ],
+          "alternative": "Nd5 Nxd5 exd5 Bxd5 Nxe5 Qxe5 Qxe5",
+          "comment": "The queen on e2 backs up the knight along the e-file. Keres played 19...Ra7 instead."
         },
         {
           "game": 47,
@@ -365,7 +371,7 @@
           "game": 29,
           "move": 8,
           "question": "Can you chase the bishop and open the centre in time?",
-          "answer": "The g-pawn drives the bishop off the diagonal to d1. Fischer followed ...Bg6 with d4. He was willing to leave e4 hanging because ...Bxe4 let him develop with Nbd2 and attack the bishop.",
+          "answer": "The bishop retreats to g6, leaving the knight on f3 free to move. Fischer played 9.d4. After 9...Bxe4, he developed with 10.Nbd2 and the bishop had to move again.",
           "marks": [
             "Bg4h5",
             "Yd4"
@@ -411,7 +417,8 @@
           "marks": [
             "Bb1d2",
             "Bd2f1"
-          ]
+          ],
+          "throughPly": 27
         },
         {
           "game": 56,
@@ -426,7 +433,7 @@
         {
           "game": 56,
           "move": 7,
-          "question": "How does the Exchange Variation lead back to a familiar position?",
+          "question": "How can you keep two pawns in the centre if Black plays ...exd4?",
           "answer": "The c-pawn can recapture on d4. Fischer got his two central pawns, then put the b1-knight on the newly vacant c3-square.",
           "marks": [
             "Bc3d4",

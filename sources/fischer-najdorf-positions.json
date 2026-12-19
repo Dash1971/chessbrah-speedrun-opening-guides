@@ -157,11 +157,12 @@
           "game": 4,
           "move": 12,
           "question": "How can the b-pawn help defend d5?",
-          "answer": "Once the pawn passes b6, the knight on d7 can use that square. From b6 it covers d5 and c4. White chose to trade a bishop for that knight.",
+          "answer": "From b6 the knight can guard d5 and c4. First Fischer played ...b5, clearing the b-file behind the pawn. After ...Nb6 and ...Rab8, his rook was ready to recapture on b6 when White traded bishop for knight.",
           "marks": [
             "Bd7b6",
             "Bb6d5"
-          ]
+          ],
+          "throughPly": 30
         },
         {
           "game": 4,
@@ -202,17 +203,18 @@
           "game": 42,
           "move": 13,
           "question": "Does a white pawn on a5 rule out a two-square advance?",
-          "answer": "Fischer allowed an en passant capture. After 14.axb6 Nxb6 the a-pawn has disappeared, and Black has developed the knight with the recapture.",
+          "answer": "Yes, but White can take en passant. After 14.axb6 Nxb6 Fischer’s knight has reached b6 and White’s a-pawn has gone. Watch how Black’s a-pawn leaves the file too, with 17...axb5.",
           "marks": [
             "Ra5b6",
             "Bd7b6"
-          ]
+          ],
+          "throughPly": 34
         },
         {
           "game": 42,
           "move": 19,
           "question": "How do you make the open a-file matter?",
-          "answer": "The rook attacks e4 from the side. The pawn on b5 protects a4. Once the queen leaves b6, it can join the rook on the a-file.",
+          "answer": "The rook attacks e4 along the fourth rank. The b5-pawn protects the rook on a4, and the queen can join it on the a-file with ...Qa6.",
           "marks": [
             "Ba4e4",
             "Bb5a4"
@@ -222,13 +224,13 @@
     },
     {
       "heading": "The bishop on g5 changes the answer",
-      "intro": "Compare the next position with board 4. Once White pins the knight, ...e5 would leave the f6-knight pinned and d5 inviting. Fischer keeps a pawn defending d5 instead.",
+      "intro": "Compare this position with board 4. The pawn on e7 still stands between White’s bishop and Black’s queen. As soon as it moves, the knight on f6 will be pinned. If that knight can’t move, what else can stop White from settling on d5?",
       "boards": [
         {
           "game": 9,
           "move": 6,
           "question": "How far should you move the e-pawn?",
-          "answer": "On e6 it controls d5 and opens the way for the bishop on f8. White’s f-pawn now has a target to attack with f5.",
+          "answer": "With ...e6 you keep a pawn covering d5 even if White trades off your knight. Now you can play ...Be7 to break the pin. The drawback is that White has a target on e6 for a later f5.",
           "marks": [
             "Be6d5",
             "Bf8e7"
@@ -258,7 +260,7 @@
           "game": 9,
           "move": 10,
           "question": "White’s king has arrived on c1. Which piece do you want to dislodge?",
-          "answer": "Fischer threatens ...b4, attacking the knight on c3. Moving the b-pawn also gives the c8-bishop a route to b7. In this game Fischer developed the bishop first after the trade on f6.",
+          "answer": "Black wants to play ...b4 to chase the knight off c3. There’s a second point to ...b5. After 11.Bxf6 Nxf6 12.Rhe1 Fischer used the newly vacant b7-square for his bishop.",
           "marks": [
             "Bb5b4",
             "Bc8b7"
@@ -294,11 +296,12 @@
           "game": 14,
           "move": 15,
           "question": "How can you draw the bishop back from a8?",
-          "answer": "The pawn on d5 blocks the bishop’s route back to e4. After 16.Bxd5 Bxd4 17.Rxd4 exd5 18.Nxd5, the queen comes to c5, attacking the rook and knight. Black still has to find a safe square for the king.",
+          "answer": "The pawn blocks the bishop’s way back to e4. After 16.Bxd5 Bxd4 17.Rxd4 exd5 18.Nxd5, Fischer forked the rook and knight with ...Qc5. Before you count the material, look for White’s check on e1.",
           "marks": [
             "Bf6d4",
             "Bc7c5"
-          ]
+          ],
+          "throughPly": 38
         }
       ]
     },
@@ -316,7 +319,8 @@
             "Yf6"
           ],
           "alternative": "Nxf6 g5 Nd7",
-          "comment": "The other game follows this line. The short engine search preferred keeping the g-pawn at home."
+          "comment": "The other game follows this line. The short engine search preferred keeping the g-pawn at home.",
+          "throughPly": 30
         },
         {
           "game": 15,
@@ -379,13 +383,14 @@
           "marks": [
             "Bh3g4",
             "Rf6g4"
-          ]
+          ],
+          "throughPly": 19
         },
         {
           "game": 35,
           "move": 20,
-          "question": "Which black piece could still challenge a knight on d5?",
-          "answer": "Black has lost both knights and the light-squared bishop. The remaining bishop cannot challenge a knight on d5. The jump attacks the queen on b6 and the bishop on e7.",
+          "question": "Can Black’s remaining bishop challenge a knight on d5?",
+          "answer": "No. The bishop on e7 stays on dark squares and d5 is light. Both black knights are gone. From d5 Fischer attacks the queen on b6 and the bishop on e7 at the same time.",
           "marks": [
             "Bd5b6",
             "Bd5e7"
@@ -399,7 +404,8 @@
           "marks": [
             "Bd5f6",
             "Rb5b4"
-          ]
+          ],
+          "throughPly": 16
         },
         {
           "game": 43,
@@ -409,7 +415,8 @@
           "marks": [
             "Bh3g4",
             "Yg5"
-          ]
+          ],
+          "throughPly": 43
         }
       ]
     },

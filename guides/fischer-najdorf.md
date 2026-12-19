@@ -101,7 +101,7 @@ Against 6.Be2, Fischer twice gained time with ...e5. Ask yourself which black pa
 
 <div>
   <img src="assets/fischer-najdorf/diagram-06.svg" alt="6. Black to move. How can the b-pawn help defend d5?" width="480"/>
-  <p><strong>6. Black to move. How can the b-pawn help defend d5?</strong> <strong>12...b5.</strong> Once the pawn passes b6, the knight on d7 can use that square. From b6 it covers d5 and c4. White chose to trade a bishop for that knight. <a href="../sources/fischer-najdorf.md#g4">Game 4</a> · <a href="https://youtu.be/rw3ciGGoTvQ?t=32s">MVP Chess 0:32</a></p>
+  <p><strong>6. Black to move. How can the b-pawn help defend d5?</strong> <strong>12...b5.</strong> From b6 the knight can guard d5 and c4. First Fischer played ...b5, clearing the b-file behind the pawn. After ...Nb6 and ...Rab8, his rook was ready to recapture on b6 when White traded bishop for knight. <a href="../sources/fischer-najdorf.md#g4">Game 4</a> · <a href="https://youtu.be/rw3ciGGoTvQ?t=32s">MVP Chess 0:32</a></p>
 </div>
 
 <a id="board-7"></a>
@@ -143,7 +143,7 @@ Unzicker played f4 and f5, then a4 and a5. Fischer used the very pawn that appea
 
 <div>
   <img src="assets/fischer-najdorf/diagram-10.svg" alt="10. Black to move. Does a white pawn on a5 rule out a two-square advance?" width="480"/>
-  <p><strong>10. Black to move. Does a white pawn on a5 rule out a two-square advance?</strong> <strong>13...b5.</strong> Fischer allowed an en passant capture. After 14.axb6 Nxb6 the a-pawn has disappeared, and Black has developed the knight with the recapture. <a href="../sources/fischer-najdorf.md#g42">Game 42</a> · <a href="https://youtu.be/k8r4la32X9o?t=56s">MVP Chess 0:56</a></p>
+  <p><strong>10. Black to move. Does a white pawn on a5 rule out a two-square advance?</strong> <strong>13...b5.</strong> Yes, but White can take en passant. After 14.axb6 Nxb6 Fischer’s knight has reached b6 and White’s a-pawn has gone. Watch how Black’s a-pawn leaves the file too, with 17...axb5. <a href="../sources/fischer-najdorf.md#g42">Game 42</a> · <a href="https://youtu.be/k8r4la32X9o?t=56s">MVP Chess 0:56</a></p>
 </div>
 
 <a id="board-11"></a>
@@ -152,14 +152,14 @@ Unzicker played f4 and f5, then a4 and a5. Fischer used the very pawn that appea
 
 <div>
   <img src="assets/fischer-najdorf/diagram-11.svg" alt="11. Black to move. How do you make the open a-file matter?" width="480"/>
-  <p><strong>11. Black to move. How do you make the open a-file matter?</strong> <strong>19...Ra4.</strong> The rook attacks e4 from the side. The pawn on b5 protects a4. Once the queen leaves b6, it can join the rook on the a-file. <a href="../sources/fischer-najdorf.md#g42">Game 42</a> · <a href="https://youtu.be/k8r4la32X9o?t=56s">MVP Chess 0:56</a></p>
+  <p><strong>11. Black to move. How do you make the open a-file matter?</strong> <strong>19...Ra4.</strong> The rook attacks e4 along the fourth rank. The b5-pawn protects the rook on a4, and the queen can join it on the a-file with ...Qa6. <a href="../sources/fischer-najdorf.md#g42">Game 42</a> · <a href="https://youtu.be/k8r4la32X9o?t=56s">MVP Chess 0:56</a></p>
 </div>
 
 <a id="section-4"></a>
 
 ## The bishop on g5 changes the answer
 
-Compare the next position with board 4. Once White pins the knight, ...e5 would leave the f6-knight pinned and d5 inviting. Fischer keeps a pawn defending d5 instead.
+Compare this position with board 4. The pawn on e7 still stands between White’s bishop and Black’s queen. As soon as it moves, the knight on f6 will be pinned. If that knight can’t move, what else can stop White from settling on d5?
 
 <a id="board-12"></a>
 
@@ -167,7 +167,7 @@ Compare the next position with board 4. Once White pins the knight, ...e5 would 
 
 <div>
   <img src="assets/fischer-najdorf/diagram-12.svg" alt="12. Black to move. How far should you move the e-pawn?" width="480"/>
-  <p><strong>12. Black to move. How far should you move the e-pawn?</strong> <strong>6...e6.</strong> On e6 it controls d5 and opens the way for the bishop on f8. White’s f-pawn now has a target to attack with f5. <a href="../sources/fischer-najdorf.md#g9">Game 9</a> · <a href="https://youtu.be/C_71LU7OiAw?t=33s">MVP Chess 0:33</a></p>
+  <p><strong>12. Black to move. How far should you move the e-pawn?</strong> <strong>6...e6.</strong> With ...e6 you keep a pawn covering d5 even if White trades off your knight. Now you can play ...Be7 to break the pin. The drawback is that White has a target on e6 for a later f5. <a href="../sources/fischer-najdorf.md#g9">Game 9</a> · <a href="https://youtu.be/C_71LU7OiAw?t=33s">MVP Chess 0:33</a></p>
 </div>
 
 <a id="board-13"></a>
@@ -194,7 +194,7 @@ Compare the next position with board 4. Once White pins the knight, ...e5 would 
 
 <div>
   <img src="assets/fischer-najdorf/diagram-15.svg" alt="15. Black to move. White’s king has arrived on c1. Which piece do you want to dislodge?" width="480"/>
-  <p><strong>15. Black to move. White’s king has arrived on c1. Which piece do you want to dislodge?</strong> <strong>10...b5.</strong> Fischer threatens ...b4, attacking the knight on c3. Moving the b-pawn also gives the c8-bishop a route to b7. In this game Fischer developed the bishop first after the trade on f6. <a href="../sources/fischer-najdorf.md#g9">Game 9</a> · <a href="https://youtu.be/C_71LU7OiAw?t=33s">MVP Chess 0:33</a></p>
+  <p><strong>15. Black to move. White’s king has arrived on c1. Which piece do you want to dislodge?</strong> <strong>10...b5.</strong> Black wants to play ...b4 to chase the knight off c3. There’s a second point to ...b5. After 11.Bxf6 Nxf6 12.Rhe1 Fischer used the newly vacant b7-square for his bishop. <a href="../sources/fischer-najdorf.md#g9">Game 9</a> · <a href="https://youtu.be/C_71LU7OiAw?t=33s">MVP Chess 0:33</a></p>
 </div>
 
 <a id="section-5"></a>
@@ -227,7 +227,7 @@ Keres chose 10.Be2. The queen on f3 and pawn on e4 sit on the same diagonal as b
 
 <div>
   <img src="assets/fischer-najdorf/diagram-18.svg" alt="18. Black to move. How can you draw the bishop back from a8?" width="480"/>
-  <p><strong>18. Black to move. How can you draw the bishop back from a8?</strong> <strong>15...d5.</strong> The pawn on d5 blocks the bishop’s route back to e4. After 16.Bxd5 Bxd4 17.Rxd4 exd5 18.Nxd5, the queen comes to c5, attacking the rook and knight. Black still has to find a safe square for the king. <a href="../sources/fischer-najdorf.md#g14">Game 14</a> · <a href="https://youtu.be/mjTvxehNLyE?t=31s">MVP Chess 0:31</a></p>
+  <p><strong>18. Black to move. How can you draw the bishop back from a8?</strong> <strong>15...d5.</strong> The pawn blocks the bishop’s way back to e4. After 16.Bxd5 Bxd4 17.Rxd4 exd5 18.Nxd5, Fischer forked the rook and knight with ...Qc5. Before you count the material, look for White’s check on e1. <a href="../sources/fischer-najdorf.md#g14">Game 14</a> · <a href="https://youtu.be/mjTvxehNLyE?t=31s">MVP Chess 0:31</a></p>
 </div>
 
 <a id="section-6"></a>
@@ -303,8 +303,8 @@ The last six boards show Fischer as White. When Black spends a move on ...a6, Wh
 **Bolbochan** · `6. h3 Nc6 7. g4 Nxd4 8. Qxd4 e5 9. Qd3 Be7 10. g5 Nd7 11. Be3 Nc5 12. Qd2 Be6 13. O-O-O O-O 14. f3 Rc8 15. Kb1 Nd7 16. h4 b5 17. Bh3 Bxh3 18. Rxh3 Nb6 19. Bxb6 Qxb6`
 
 <div>
-  <img src="assets/fischer-najdorf/diagram-25.svg" alt="25. White to move. Which black piece could still challenge a knight on d5?" width="480"/>
-  <p><strong>25. White to move. Which black piece could still challenge a knight on d5?</strong> <strong>20.Nd5.</strong> Black has lost both knights and the light-squared bishop. The remaining bishop cannot challenge a knight on d5. The jump attacks the queen on b6 and the bishop on e7. <a href="../sources/fischer-najdorf.md#g35">Game 35</a> · <a href="https://youtu.be/BPzhWlTVF3k?t=28s">MVP Chess 0:28</a></p>
+  <img src="assets/fischer-najdorf/diagram-25.svg" alt="25. White to move. Can Black’s remaining bishop challenge a knight on d5?" width="480"/>
+  <p><strong>25. White to move. Can Black’s remaining bishop challenge a knight on d5?</strong> <strong>20.Nd5.</strong> No. The bishop on e7 stays on dark squares and d5 is light. Both black knights are gone. From d5 Fischer attacks the queen on b6 and the bishop on e7 at the same time. <a href="../sources/fischer-najdorf.md#g35">Game 35</a> · <a href="https://youtu.be/BPzhWlTVF3k?t=28s">MVP Chess 0:28</a></p>
 </div>
 
 <a id="board-26"></a>
