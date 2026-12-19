@@ -309,10 +309,10 @@ Aman reaches the same position twice with `1.d4 d5 2.Bf4 Nf6 3.e3 g6 4.Nc3 Bg7 5
   <p><strong>Against ...d5 and ...g6: Nc3 and h4.</strong> After 5.h4: White supports a kingside expansion. If Black stops h5 with ...h5, change plans rather than push automatically.</p>
 </div>
 
-In both games Black puts something on c6. Which piece would you rather see there?
+Would you rather see Black play …c6 or …Nc6? Look at who controls b5 after each move.
 
-- **The pawn goes to c6.** Against [jrmalcovich2017](https://www.chess.com/game/live/50886017747), play continued `5…Nh5 6.Bh2 c6`. The pawn covers b5, so Aman carried on with his kingside attack. [Watch Aman plan h5 in Part 5 at 50:08](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3008s) and play `7.Be2 Nf6 8.h5`.
-- **The knight goes to c6.** In game 59, Black stopped h5 with `5…h5`. After `6.Nf3 Nc6`, the knight blocks its own c-pawn. Now look at b5 in the left diagram.
+- **The pawn goes to c6.** Against [jrmalcovich2017](https://www.chess.com/game/live/50886017747), play continued `5…Nh5 6.Bh2 c6`. The pawn covers b5. Aman carried on with his kingside attack. [Watch Aman plan h5 in Part 5 at 50:08](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3008s) and play `7.Be2 Nf6 8.h5`.
+- **The knight goes to c6.** In game 59, Black stopped h5 with `5…h5`. After `6.Nf3 Nc6`, the knight blocks its own c-pawn. That gives Aman time to play Nb5.
 
 ### Why play Nc3 against …g6?
 
@@ -321,10 +321,14 @@ In both games Black puts something on c6. Which piece would you rather see there
 | **…d5 leaves the diagonal open** · [Game 59 vs hsingh69](https://www.chess.com/game/live/51996105431) | **…d6 blocks the diagonal** · [Game 63 vs Azarnina](https://www.chess.com/game/live/52000814175) |
 | :---: | :---: |
 | <img src="assets/london-system/compare-nc3-d5.svg" width="390" alt="After 6…Nc6, the bishop on f4 attacks c7. White plays 7.Nb5 to attack it twice."/> | <img src="assets/london-system/compare-nc3-d6.svg" width="390" alt="After 3…Bg7, the d6-pawn blocks the bishop’s path to c7. White plays 4.e4 with the knight on c3 defending the pawn."/> |
-| **7.Nb5** brings a second attacker to c7. White threatens `Nxc7+`, forking the king and rook. If Black answers the fork with `…Qxc7`, the bishop takes the queen. | **4.e4** puts a second pawn in the centre. From d6, Black’s pawn blocks the bishop’s view of c7 but leaves e4 free. After `4…Nf6` the knight on c3 already defends e4, so Aman can play `5.Qd2`. |
+| **7.Nb5** brings a second attacker to c7. Black’s d-pawn controls e4, but it has left the bishop’s diagonal open. White threatens `Nxc7+`, forking king and rook. If the queen takes the knight, the bishop takes the queen. | **4.e4** puts a second pawn in the centre. Black’s d-pawn blocks the bishop’s path to c7, but it leaves e4 free. After `4…Nf6` the knight on c3 already defends e4, so Aman can play `5.Qd2`. |
 | [Part 10, 1:32 · Why now?](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=92s) · [2:17 · Why Nc3 and Nb5 work so well together](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=137s) | [Part 10, 23:40 · Watch Nc3 and e4](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1420s) · [24:04 · Aman’s plan to castle long](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1444s) |
 
-**Why wait for …Nc6?** If White had played `6.Nb5` straight away, Black could have defended c7 with `6…Na6` and chased the knight away later with …c6. After `6.Nf3 Nc6 7.Nb5`, Black has neither move. Black tried to block the bishop’s diagonal with `7…e5`. Aman cleared it with `8.Nxe5 Nxe5 9.Bxe5`. Now `9…c6` came too late. He played `10.Nc7+ Kf8 11.Nxa8`.
+**Why wait for …Nc6?** If White had played `6.Nb5` straight away, Black could have defended c7 with `6…Na6` and chased the knight away later with …c6. After `6.Nf3 Nc6 7.Nb5`, Black has neither move.
+
+**Can Black block the diagonal?** In game 59, `7…e5` cut the bishop off from c7 and attacked it. After `8.Nxe5 Nxe5 9.Bxe5`, the bishop was aiming at c7 again. Now `9…c6` came too late. Aman played `10.Nc7+ Kf8 11.Nxa8`.
+
+[Listen to Aman at 2:41 in Part 10](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=161s) as he tries to find a way out for the knight. Black eventually caught it with `16…Qxa8`. What did Aman gain? He traded a knight for a rook and picked up Black’s e-pawn along the way. He’s up the exchange and a pawn.
 
 [At 6:49 in Part 10](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=409s), Aman recommends Nc3 over c3 against …d5 and …g6. Before jumping to b5, check whether your bishop can still reach c7 and how Black can defend it.
 

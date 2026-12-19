@@ -187,11 +187,24 @@ def main():
     after = board_at(corpus[58], 13)
     assert after.attackers(chess.WHITE, chess.C7) == chess.SquareSet([chess.F4, chess.B5])
     assert {"Na6", "c6"}.isdisjoint(after.san(m) for m in after.legal_moves)
-    assert chess.C7 in after.attacks(chess.D8)
+    assert chess.E4 in after.attacks(chess.D5)
+    assert chess.C7 not in board_at(corpus[58], 14).attacks(chess.F4)
+    assert chess.C7 in board_at(corpus[58], 17).attacks(chess.E5)
     fork = board_at(corpus[58], 19)
     assert fork.is_check() and chess.A8 in fork.attacks(chess.C7)
+    recapture = fork.copy()
+    for san in ("Qxc7", "Bxc7"):
+        recapture.push_san(san)
+    assert not recapture.pieces(chess.QUEEN, chess.BLACK)
+    # The queen caught the knight in the game. White kept the exchange and a pawn.
+    assert list(corpus[58].mainline())[31].san() == "Qxa8"
+    material = board_at(corpus[58], 32)
+    for colour, expected in [(chess.WHITE, "KQRR" + "P" * 8), (chess.BLACK, "KQRB" + "P" * 7)]:
+        assert sorted(piece.symbol().upper() for piece in material.piece_map().values()
+                      if piece.color == colour) == sorted(expected)
     centre = board_at(corpus[62], 8)
     assert chess.C7 not in centre.attacks(chess.F4)
+    assert chess.E4 not in centre.attacks(chess.D6)
     assert centre.attackers(chess.BLACK, chess.E4) == chess.SquareSet([chess.F6])
     assert centre.attackers(chess.WHITE, chess.E4) == chess.SquareSet([chess.C3])
     for number, start, moves in [(30, 9, "Nh5 Bh2 c6 Be2 Nf6 h5"),
