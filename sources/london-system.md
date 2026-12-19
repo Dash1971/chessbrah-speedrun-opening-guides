@@ -104,6 +104,12 @@ These links locate caption passages, not independently measured game-start times
 - **Right diagram, game 63 after 3…Bg7.** [Part 10, 23:40](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1420s) shows how Aman plays against …d6. [At 24:04](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1444s) he discusses queenside castling and f3. The comparison of the bishop’s diagonal and the knight’s defence of e4 comes from replaying the games.
 - [Part 17, 45:42](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=2742s) covers Aman’s general preference for Nc3 against a fianchetto.
 
+### [When should you play Nb5?](../guides/london-system.md#when-should-you-play-nb5)
+
+- **Game 59, Part 10.** Aman considers [the …c5 alternative at 1:32](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=92s), replies to [the actual …Nc6 at 1:35](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=95s) and explains [the earlier …Na6 and …c6 defence at 1:47](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=107s). Only the middle diagram comes from the score. The left and right diagrams branch after 5…h5 and 6.Nf3 respectively.
+- [Part 17, 46:10](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=2770s) also mentions Nb5 against …c5. The 7…O-O alternative in the middle diagram and the line with 8.c3 and 9.a4 after 7…Na6 are editorial analysis.
+- **Game 126, Part 18.** Watch [the opening against falk6464 at 38:04](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2284s), [the support for b5 at 38:26](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2306s) and [the sequence leading to Bxd6 from 38:58](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2338s). Both diagrams follow the game score. Black played …cxd4 on move four.
+
 ## Complete recovered game index
 
 Ratings are preserved as returned by the archive. Game numbers here agree with the guide, manifest, engine records and study excerpts. Each video link is a checked point within the game or review, with precision `game-point`; it is not a game start.

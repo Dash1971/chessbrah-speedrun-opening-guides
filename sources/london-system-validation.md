@@ -104,7 +104,13 @@ The pawn after **13.Bxd4 exd4** is protected and advanced, but not passed. White
 
 At the displayed position after **5.e4**, the 10M-node recheck selects **5...Qxd4**, with **+1.10** for White. Its returned line continues **6.Qc2 Bd7 7.Nb5**. The guide now includes this counterattack and identifies e4 as an active pawn investment rather than an automatic material-winning attack on Bf5.
 
-## Integrity checks and reproduction
+## Nb5 comparison checks
+
+The current guide has 22 study diagrams and 11 additional boards. Nine of the additional boards follow the game scores. Two illustrate alternatives from game 59, after 5…h5 and 6.Nf3. The checker compares all 1,022 piece placements with positions rebuilt from the games and the specified moves. It also replays 17 complete opening lines from the guide.
+
+For the three positions after Nb5, the checker tests the early …Na6 and …c6 defence, the possible …O-O reply after …Nc6, and both the failed fork and the c3 and a4 plan after …c5. For game 126 it checks the two attackers and two defenders of b5 after 8.a4 and the bishop’s control of f8 after 12.Bxd6.
+
+## Original integrity checks and reproduction
 
 [The integrity checker](../scripts/check_london_system.py) now verifies:
 

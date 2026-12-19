@@ -143,6 +143,13 @@ def main():
         (7, 6, "e6", "h3", "compare-h3-d6.svg"),
         (59, 12, "Nc6", "Nb5", "compare-nc3-d5.svg"),
         (63, 6, "Bg7", "e4", "compare-nc3-d6.svg"),
+        (59, 13, "Nb5", "e5", "compare-nb5-nc6.svg"),
+        (126, 15, "a4", "e6", "compare-nb5-falk-a4.svg"),
+        (126, 20, "Qd8", "Nd6+", "compare-nb5-falk-d6.svg"),
+    ]
+    branches = [
+        (59, 10, "Nb5", "compare-nb5-early.svg"),
+        (59, 11, "c5 Nb5", "compare-nb5-c5.svg"),
     ]
     for number, ply, played, reply, filename in comparisons:
         source = corpus[number - 1]
@@ -153,6 +160,15 @@ def main():
         svg = (ROOT / "guides/assets/london-system" / filename).read_text()
         assert f"assets/london-system/{filename}" in guide
         assert board.fen() in svg and svg_pieces(svg) == board.piece_map()
+        piece_placements += len(board.piece_map())
+    for number, ply, line, filename in branches:
+        board = board_at(corpus[number - 1], ply)
+        for san in line.split():
+            board.push_san(san)
+        svg = (ROOT / "guides/assets/london-system" / filename).read_text()
+        assert f"assets/london-system/{filename}" in guide
+        assert "Analysis from here" in svg and board.fen() in svg
+        assert svg_pieces(svg) == board.piece_map()
         piece_placements += len(board.piece_map())
     for number, capture, recapture in [(25, "Bxf4", "exf4"), (117, "Bxg3", "hxg3")]:
         board = board_at(corpus[number - 1], 13)
@@ -184,9 +200,35 @@ def main():
     before.push_san("Nb5")
     before.push_san("Na6")
     assert chess.C7 in before.attacks(chess.A6)
+    before.push_san("Nf3")
+    before.push_san("c6")
+    assert chess.B5 in before.attacks(chess.C6)
+    before.push_san("Nc3")
+    # After ...c5, ...Na6 defends the empty fork square but ...c6 is gone.
+    alternative = board_at(corpus[58], 11)
+    for san in ("c5", "Nb5", "Na6"):
+        alternative.push_san(san)
+    assert not alternative.piece_at(chess.C7)
+    assert alternative.attackers(chess.BLACK, chess.C7) == chess.SquareSet([chess.A6, chess.D8])
+    failed_fork = alternative.copy()
+    for san in ("Nc7+", "Nxc7", "Bxc7", "Qxc7"):
+        failed_fork.push_san(san)
+    for san in ("c3", "O-O", "a4"):
+        alternative.push_san(san)
+    assert chess.D4 in alternative.attacks(chess.C3)
+    assert "c6" not in {alternative.san(m) for m in alternative.legal_moves}
+    falk = board_at(corpus[125], 15)
+    assert corpus[125].headers["Black"] == "falk6464"
+    assert falk.attackers(chess.BLACK, chess.B5) == chess.SquareSet([chess.B6, chess.D7])
+    for position in (alternative, falk):
+        assert position.attackers(chess.WHITE, chess.B5) == chess.SquareSet([chess.F1, chess.A4])
+    assert chess.F8 in board_at(corpus[125], 23).attacks(chess.D6)
     after = board_at(corpus[58], 13)
     assert after.attackers(chess.WHITE, chess.C7) == chess.SquareSet([chess.F4, chess.B5])
     assert {"Na6", "c6"}.isdisjoint(after.san(m) for m in after.legal_moves)
+    castles = after.copy()
+    for san in ("O-O", "Nxc7", "Rb8", "Nb5"):
+        castles.push_san(san)
     assert chess.E4 in after.attacks(chess.D5)
     assert chess.C7 not in board_at(corpus[58], 14).attacks(chess.F4)
     assert chess.C7 in board_at(corpus[58], 17).attacks(chess.E5)
@@ -209,6 +251,7 @@ def main():
     assert centre.attackers(chess.WHITE, chess.E4) == chess.SquareSet([chess.C3])
     for number, start, moves in [(30, 9, "Nh5 Bh2 c6 Be2 Nf6 h5"),
                                  (59, 9, "h5 Nf3 Nc6 Nb5 e5 Nxe5 Nxe5 Bxe5 c6 Nc7+ Kf8 Nxa8"),
+                                 (126, 9, "Nf6 Nb5 Na6 c3 Bd7 a4 e6 Nf3 Nh5 a5 Qd8 Nd6+ Bxd6 Bxd6"),
                                  (63, 6, "e4 Nf6 Qd2 h6 O-O-O"),
                                  (57, 6, "Nd2 Bd6 Ngf3 Nh5 Be5 Bxe5 Nxe5"),
                                  (7, 6, "h3 Bd7 Nf3 Bc6"), (7, 16, "Bh2 e5"),
@@ -322,8 +365,9 @@ def main():
                 quoted_moves = board.move_stack
                 assert any(list(game.mainline_moves())[:len(quoted_moves)] == quoted_moves for game in corpus), literal
                 prose_lines += 1
-    print(json.dumps(dict(corpus_games=len(corpus), diagrams=len(manifest) + len(comparisons),
-          comparison_boards=len(comparisons), excerpts=len(excerpts),
+    comparison_count = len(comparisons) + len(branches)
+    print(json.dumps(dict(corpus_games=len(corpus), diagrams=len(manifest) + comparison_count,
+          comparison_boards=comparison_count, excerpts=len(excerpts),
           repository_games_and_chapters=game_count, legal_moves_including_variations=move_count,
           local_links=local_links, bounded_video_timestamps=video_times,
           complete_initial_position_prose_lines=prose_lines,

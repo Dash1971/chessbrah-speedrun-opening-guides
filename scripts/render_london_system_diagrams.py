@@ -24,6 +24,16 @@ COMPARISON = [
          title="With ...d5, Aman plays 7.Nb5", caption="The knight joins the bishop in attacking c7."),
     dict(game=63, ply=6, diagram="compare-nc3-d6.svg", arrows=["Yd6", "Bc3e4", "Ge2e4"],
          title="With ...d6, Aman plays 4.e4", caption="The knight on c3 defends the new central pawn."),
+    dict(game=59, ply=10, line="Nb5", diagram="compare-nb5-early.svg", arrows=["Rb8a6", "Bc7c6"],
+         title="Analysis after 6.Nb5", caption="Black can defend c7 with ...Na6 and chase the knight with ...c6."),
+    dict(game=59, ply=13, diagram="compare-nb5-nc6.svg", arrows=["Yc6", "Gb5c7"],
+         title="Game 59 after 7.Nb5", caption="The knight on c6 rules out both ...Na6 and ...c6."),
+    dict(game=59, ply=11, line="c5 Nb5", diagram="compare-nb5-c5.svg", arrows=["Rb8a6", "Yc5"],
+         title="Analysis after 6...c5 7.Nb5", caption="Black still has ...Na6, but the pawn has passed c6."),
+    dict(game=126, ply=15, diagram="compare-nb5-falk-a4.svg", arrows=["Bf1b5", "Ga4b5"],
+         title="8.a4 against falk6464", caption="The bishop on f1 and pawn on a4 defend b5."),
+    dict(game=126, ply=20, diagram="compare-nb5-falk-d6.svg", arrows=["Bf4d6", "Gb5d6"],
+         title="After 10...Qd8 against falk6464", caption="White can play Nd6+ with support from the f4-bishop."),
 ]
 
 
@@ -44,8 +54,9 @@ def render_board(output, item, board):
                           check=board.king(board.turn) if board.is_check() else None,
                           lastmove=board.peek() if board.move_stack else None)
     cut = svg.index(">") + 1
+    branch = f" Analysis from here: {item['line']}." if "line" in item else ""
     notice = (f"<title>{escape(item['title'])}</title><desc>{escape(item['caption'])} "
-              f"Source game {item['game']}, ply {item['ply']}. {escape(board.fen())}</desc>"
+              f"Source game {item['game']}, ply {item['ply']}.{escape(branch)} {escape(board.fen())}</desc>"
               "<metadata>Generated with python-chess. Cburnett-derived pieces by "
               "Colin M. L. Burnett, GPL-2.0-or-later. See THIRD_PARTY_NOTICES.md.</metadata>")
     (output / item["diagram"]).write_text(svg[:cut] + notice + svg[cut:], encoding="utf-8")
@@ -96,7 +107,10 @@ def main():
     # Render the comparisons separately so the study PGN keeps its 22 chapters.
     for item in COMPARISON:
         node = list(games[item["game"] - 1].mainline())[item["ply"] - 1]
-        render_board(output, item, node.board())
+        board = node.board()
+        for san in item.get("line", "").split():
+            board.push_san(san)
+        render_board(output, item, board)
     (ROOT / "pgn/london-system-repertoire.pgn").write_text("\n\n".join(chapters) + "\n", encoding="utf-8")
     print(f"Rendered {len(items)} study boards and annotated excerpts, plus {len(COMPARISON)} comparison boards.")
 
