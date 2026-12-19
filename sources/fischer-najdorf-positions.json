@@ -1,0 +1,443 @@
+{
+  "title": "The Najdorf Sicilian",
+  "side": "Black and White",
+  "start": "1.e4 c5  2.Nf3 d6  3.d4 cxd4  4.Nxd4 Nf6  5.Nc3 a6",
+  "lead": "Gligoric and Smyslov reached exactly the same position against Fischer. Both took his knight on f6. Fischer took back with a pawn in one game and a knight in the other. Before choosing, work out which file each king would like to avoid.",
+  "focus": "Before you push the e-pawn, check the bishop on g5. Before you play …b5, check d5.",
+  "topic": "Three ways to fight for d5",
+  "cards": [
+    7,
+    22,
+    25
+  ],
+  "cardTitles": [
+    "Trade the knight",
+    "Strike in the centre",
+    "Occupy the hole"
+  ],
+  "cardNotes": [
+    "After exd5, a pawn occupies the square the knight wanted.",
+    "The pawn attacks e4. A capture there gains time against the queen on f3.",
+    "The knight attacks b6 and e7. Both black knights are gone."
+  ],
+  "rows": [
+    [
+      3,
+      "5.Nc3",
+      "…a6 takes b5 away",
+      "The a-pawn also backs a future …b5."
+    ],
+    [
+      4,
+      "6.Be2",
+      "…e5 chases the knight",
+      "You gain a tempo but leave d5 without pawn cover."
+    ],
+    [
+      6,
+      "White plays Rd1",
+      "…b5, then …Nb6",
+      "The knight on b6 helps cover d5 and c4."
+    ],
+    [
+      12,
+      "6.Bg5",
+      "…e6 keeps d5 covered",
+      "Develop the bishop on e7 to break the pin."
+    ],
+    [
+      14,
+      "8.Qf3",
+      "…Qc7 clears d8",
+      "Watch c3 and c2 if White castles long."
+    ],
+    [
+      18,
+      "White grabs a8",
+      "…d5 shuts off the bishop",
+      "Calculate …Bxd4 and …Qc5 against the rook."
+    ],
+    [
+      20,
+      "10.g4 b5 11.Bxf6",
+      "…Nxf6 invites g5",
+      "The knight can retreat to d7. Keep the g-pawn at home."
+    ],
+    [
+      24,
+      "As White against …a6",
+      "6.h3 prepares g4",
+      "If …b5 comes first, look for Nd5."
+    ],
+    [
+      29,
+      "As White with Bc4",
+      "Bb3, f4 and f5",
+      "Look for fxe6 while the bishop points at f7."
+    ]
+  ],
+  "tests": [
+    [
+      3,
+      "Why spend a move on the edge before developing the b8-knight?",
+      "You take b5 away from both white knights and prepare to support a pawn there. The b8-knight can still choose d7."
+    ],
+    [
+      17,
+      "Can you leave a knight under attack from the e5-pawn?",
+      "Check the line from b7 to f3. If the pawn takes on f6, the bishop takes the queen."
+    ],
+    [
+      26,
+      "After h3 and …b5, do you still want g4 straight away?",
+      "Check d5 first. Neither black pawn on c or e can take a knight there immediately. After ...e6 the opportunity may disappear."
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Why play …a6 before …Nc6?",
+      "intro": "Start with Pilnik. By move five Black will have spent four moves on pawns. Watch the white knights to see what Black gets for the time.",
+      "boards": [
+        {
+          "game": 4,
+          "move": 2,
+          "question": "Which square would White like to use to chase a knight from f6?",
+          "answer": "The pawn on d6 controls e5. After the exchange on d4, ...Nf6 attacks e4 and you can meet e5 with ...dxe5.",
+          "marks": [
+            "Bd6e5"
+          ]
+        },
+        {
+          "game": 4,
+          "move": 4,
+          "question": "Can you make White commit a knight before you commit yours on b8?",
+          "answer": "Attack e4. In all eleven games here White answered with Nc3, defending the pawn but blocking the c-pawn.",
+          "marks": [
+            "Bf6e4",
+            "Yc3"
+          ]
+        },
+        {
+          "game": 4,
+          "move": 5,
+          "question": "What do both white knights have in common?",
+          "answer": "Both can jump to b5. The a-pawn takes that square away and supports ...b5 later. The b8-knight is still free to go to d7.",
+          "marks": [
+            "Ba6b5",
+            "Yb5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The cost of gaining a tempo",
+      "intro": "Against 6.Be2, Fischer twice gained time with ...e5. Ask yourself which black pawn could ever drive a knight off d5. The c-pawn is gone and the e-pawn has moved past the square.",
+      "boards": [
+        {
+          "game": 4,
+          "move": 6,
+          "question": "Which pawn move gains space with tempo?",
+          "answer": "The e-pawn attacks the knight on d4. On b3 it no longer attacks e6, so a bishop can develop there. Mark d5 as the square you’ll need to defend with pieces.",
+          "marks": [
+            "Be5d4",
+            "Yd5"
+          ]
+        },
+        {
+          "game": 4,
+          "move": 9,
+          "question": "How can you cover d5 and develop at the same time?",
+          "answer": "The bishop on e6 joins the knight on f6 in guarding d5. A later ...Nb6 can bring a third defender.",
+          "marks": [
+            "Be6d5",
+            "Bf6d5"
+          ]
+        },
+        {
+          "game": 4,
+          "move": 12,
+          "question": "How can the b-pawn help defend d5?",
+          "answer": "Once the pawn passes b6, the knight on d7 can use that square. From b6 it covers d5 and c4. White chose to trade a bishop for that knight.",
+          "marks": [
+            "Bd7b6",
+            "Bb6d5"
+          ]
+        },
+        {
+          "game": 4,
+          "move": 16,
+          "question": "Do you want a knight or a pawn on d5?",
+          "answer": "Fischer removes the knight. After 17.exd5, the pawn attacks his bishop, but White can no longer park a knight there. The bishop retreats to d7.",
+          "marks": [
+            "Be4d5",
+            "Yd7"
+          ]
+        },
+        {
+          "game": 4,
+          "move": 23,
+          "question": "How do you create a target on a3 when two pawns cover b4?",
+          "answer": "Fischer has prepared ...a5. After 24.cxb4 axb4, his new b-pawn can take on a3 and the rook on b8 has a way into the game.",
+          "marks": [
+            "Ba5b4",
+            "Yb8"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "When White gets to a5 first",
+      "intro": "Unzicker played f4 and f5, then a4 and a5. Fischer used the very pawn that appeared to stop his queenside expansion to open a file for his rook.",
+      "boards": [
+        {
+          "game": 42,
+          "move": 10,
+          "question": "Where can the attacked bishop go with a threat?",
+          "answer": "From c4 the bishop attacks its opposite number on e2. Unzicker left the bishops facing each other and pushed a4. The bishop later went to b5 to force the trade.",
+          "marks": [
+            "Bc4e2"
+          ]
+        },
+        {
+          "game": 42,
+          "move": 13,
+          "question": "Does a white pawn on a5 rule out a two-square advance?",
+          "answer": "Fischer allowed an en passant capture. After 14.axb6 Nxb6 the a-pawn has disappeared, and Black has developed the knight with the recapture.",
+          "marks": [
+            "Ra5b6",
+            "Bd7b6"
+          ]
+        },
+        {
+          "game": 42,
+          "move": 19,
+          "question": "How do you make the open a-file matter?",
+          "answer": "The rook attacks e4 from the side. The pawn on b5 protects a4. Once the queen leaves b6, it can join the rook on the a-file.",
+          "marks": [
+            "Ba4e4",
+            "Bb5a4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The bishop on g5 changes the answer",
+      "intro": "Compare the next position with board 4. Once White pins the knight, ...e5 would leave the f6-knight pinned and d5 inviting. Fischer keeps a pawn defending d5 instead.",
+      "boards": [
+        {
+          "game": 9,
+          "move": 6,
+          "question": "How far should you move the e-pawn?",
+          "answer": "On e6 it controls d5 and opens the way for the bishop on f8. White’s f-pawn now has a target to attack with f5.",
+          "marks": [
+            "Be6d5",
+            "Bf8e7"
+          ]
+        },
+        {
+          "game": 14,
+          "move": 7,
+          "question": "How do you let the knight move without losing your queen?",
+          "answer": "Put the bishop between the knight and queen. If White exchanges on f6, watch which black pieces can recapture.",
+          "marks": [
+            "Ye7",
+            "Rg5f6"
+          ]
+        },
+        {
+          "game": 14,
+          "move": 8,
+          "question": "Why put the queen on the file your c-pawn left?",
+          "answer": "From c7 the queen protects d6. If White castles long, the queen also faces c2 through the knight on c3. A pawn on b4 might chase that knight away.",
+          "marks": [
+            "Bc7d6",
+            "Bc7c2"
+          ]
+        },
+        {
+          "game": 9,
+          "move": 10,
+          "question": "White’s king has arrived on c1. Which piece do you want to dislodge?",
+          "answer": "Fischer threatens ...b4, attacking the knight on c3. Moving the b-pawn also gives the c8-bishop a route to b7. In this game Fischer developed the bishop first after the trade on f6.",
+          "marks": [
+            "Bb5b4",
+            "Bc8b7"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "When the queen is behind the pawn",
+      "intro": "Keres chose 10.Be2. The queen on f3 and pawn on e4 sit on the same diagonal as b7. Once the pawn leaves e4, check that line again before retreating a piece.",
+      "boards": [
+        {
+          "game": 14,
+          "move": 11,
+          "question": "Can you recapture without moving a pawn?",
+          "answer": "The knight on d7 can take on f6. White can attack it with e5, but that puts the queen on f3 in the line of fire from b7.",
+          "marks": [
+            "Rb7f3",
+            "Ye4"
+          ]
+        },
+        {
+          "game": 14,
+          "move": 12,
+          "question": "What is worth more than the knight on f6?",
+          "answer": "The bishop attacks the queen. Keres took the knight anyway. After 13.exf6 Bxf3 14.Bxf3 Bxf6 he took the rook on a8. Count what’s left and look at the bishop on a8.",
+          "marks": [
+            "Bb7f3",
+            "Ya8"
+          ]
+        },
+        {
+          "game": 14,
+          "move": 15,
+          "question": "How can you draw the bishop back from a8?",
+          "answer": "The pawn on d5 blocks the bishop’s route back to e4. After 16.Bxd5 Bxd4 17.Rxd4 exd5 18.Nxd5, the queen comes to c5, attacking the rook and knight. Black still has to find a safe square for the king.",
+          "marks": [
+            "Bf6d4",
+            "Bc7c5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The same position twice",
+      "intro": "Gligoric and Smyslov both played 10.g4 b5 11.Bxf6. Cover the captions and choose a recapture. Would you rather let White chase a knight with g5 or give up the shelter of your g-pawn?",
+      "boards": [
+        {
+          "game": 12,
+          "move": 11,
+          "question": "What does the pawn recapture give you?",
+          "answer": "The g-file is half-open for Black. A rook can attack g4, but the king loses a pawn’s protection. Gligoric played f5, and Fischer eventually castled kingside, stepped to h8 and brought his rook to g8.",
+          "marks": [
+            "Yg8",
+            "Yf6"
+          ],
+          "alternative": "Nxf6 g5 Nd7",
+          "comment": "The other game follows this line. The short engine search preferred keeping the g-pawn at home."
+        },
+        {
+          "game": 15,
+          "move": 11,
+          "question": "Can you let White push g5 with tempo?",
+          "answer": "The knight came back to d7 after 12.g5. White gained space, but Black kept the g-pawn in front of the king. Now the b-pawn can chase a knight in return.",
+          "marks": [
+            "Bf6d7",
+            "Rg4g5"
+          ]
+        }
+      ],
+      "note": "The first game shows the price of opening the g-file. Compare the two kings when the centre opens. The short engine check favoured the knight recapture, as played against Smyslov."
+    },
+    {
+      "heading": "When does …d5 gain time?",
+      "intro": "Both games reached ...d5 on move sixteen. Only one white queen was still on f3. In which game will the pawn land on e4 with tempo?",
+      "boards": [
+        {
+          "game": 15,
+          "move": 13,
+          "question": "Whose knight is going to lose time next?",
+          "answer": "The pawn drives the knight off c3. After it goes to e2, the bishop can come to b7 with an eye on e4 and the queen behind it.",
+          "marks": [
+            "Bb4c3",
+            "Bc8b7"
+          ]
+        },
+        {
+          "game": 15,
+          "move": 16,
+          "question": "How do you bring the bishop on b7 into play?",
+          "answer": "After 17.f5 dxe4 the pawn on e4 attacks the queen. If White takes the pawn with the knight, the bishop on b7 can take that knight. In the game the queen went to g4.",
+          "marks": [
+            "Bd5e4",
+            "Bb7e4"
+          ]
+        },
+        {
+          "game": 12,
+          "move": 16,
+          "question": "The queen is on h3 this time. What does ...d5 do now?",
+          "answer": "The break attacks e4. After 17.fxe6 dxe4, the pawn doesn’t attack the queen on h3. Instead it stands one step from e3, and the rook on g8 still bears down on g4.",
+          "marks": [
+            "Bd5e4",
+            "Bg8g4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Turn the board around",
+      "intro": "The last six boards show Fischer as White. When Black spends a move on ...a6, White gets a choice too. Use the time to prepare g4 or put a bishop on the diagonal to f7.",
+      "boards": [
+        {
+          "game": 35,
+          "move": 6,
+          "question": "What would be wrong with pushing the g-pawn without support?",
+          "answer": "The knight on f6 attacks g4. Fischer prepared the push with h3. After ...Nc6 he advanced with g4, then g5 a few moves later.",
+          "marks": [
+            "Bh3g4",
+            "Rf6g4"
+          ]
+        },
+        {
+          "game": 35,
+          "move": 20,
+          "question": "Which black piece could still challenge a knight on d5?",
+          "answer": "Black has lost both knights and the light-squared bishop. The remaining bishop cannot challenge a knight on d5. The jump attacks the queen on b6 and the bishop on e7.",
+          "marks": [
+            "Bd5b6",
+            "Bd5e7"
+          ]
+        },
+        {
+          "game": 40,
+          "move": 7,
+          "question": "Why change plans after ...b5?",
+          "answer": "The c3-knight can get to d5 before ...b4 chases it away. The e-pawn is still on e7, so it can’t capture a knight on d5. Fischer traded on f6 with check and damaged Black’s kingside pawns.",
+          "marks": [
+            "Bd5f6",
+            "Rb5b4"
+          ]
+        },
+        {
+          "game": 43,
+          "move": 13,
+          "question": "Which trade will bring a fresh pawn to g4?",
+          "answer": "After ...Bxg4, the h-pawn recaptures. The pawns on g4 and g5 look awkward, but the front pawn can take on f6 and the second can follow it to g5.",
+          "marks": [
+            "Bh3g4",
+            "Yg5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The bishop on b3",
+      "intro": "Against Tal and Bednarski, Fischer used Bc4 and Bb3. In both games he pushed his f-pawn. Before following him, count how many times the e4-pawn is defended.",
+      "boards": [
+        {
+          "game": 17,
+          "move": 8,
+          "question": "What can Black attack while you prepare f5?",
+          "answer": "Tal hit the c3-knight with ...b4. After Na4 the knight no longer defended e4 and Tal took that pawn. Fischer got attacking chances but lost this game. Keep track of the knight on a4.",
+          "marks": [
+            "Rb5b4",
+            "Rf6e4"
+          ]
+        },
+        {
+          "game": 55,
+          "move": 9,
+          "question": "Can you afford to leave the bishop under attack?",
+          "answer": "Fischer went after e6. After 9...Nfxe4 10.fxe6 the pawn threatens to capture on f7 with check. Black had checks too. Replay 10...Qh4+ 11.g3 Nxg3 12.Nf3 and see how White attacks the queen.",
+          "marks": [
+            "Bf5e6",
+            "Rc5b3"
+          ]
+        }
+      ]
+    }
+  ]
+}
