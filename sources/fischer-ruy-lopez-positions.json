@@ -1,0 +1,458 @@
+{
+  "title": "The Ruy López",
+  "side": "White",
+  "start": "1.e4 e5  2.Nf3 Nc6  3.Bb5",
+  "lead": "Against Shocron and Unzicker, Fischer reached the same position after 22.Qxg4. Against one he brought a rook to h1. Against the other he played a4. What had Black changed?",
+  "focus": "The bishop on b3 needs a retreat. The pawn on d4 needs a defender. Which move helps both?",
+  "topic": "Three ways to use a knight",
+  "cards": [
+    11,
+    13,
+    29
+  ],
+  "cardTitles": [
+    "Take aim at h6",
+    "Make room for the queen",
+    "Clear the c-file"
+  ],
+  "cardNotes": [
+    "From f5 the knight can give check on h6 once the queen can reach g4.",
+    "The queen can reach f3. After Ng4, a trade may open the h-file for White.",
+    "The knight clears c5 for the rook. It can also jump back with check."
+  ],
+  "rows": [
+    [
+      3,
+      "…Nf6 attacks e4",
+      "Castle and play Re1",
+      "The rook protects e4 and frees f1 for a knight."
+    ],
+    [
+      4,
+      "…b5 drives you back",
+      "Bb3, then c3",
+      "The bishop can retreat to c2 and you can meet …exd4 with cxd4."
+    ],
+    [
+      5,
+      "…d6 before you play d4",
+      "Consider h3 first",
+      "Can …Bg4 pin a defender of d4 to your queen?"
+    ],
+    [
+      9,
+      "…cxd4",
+      "Recapture with the c-pawn",
+      "Keep two pawns in the centre. The knight can travel via d2."
+    ],
+    [
+      10,
+      "The c-pawn takes on d4",
+      "Bring the d2-knight to f1, then e3",
+      "From e3, compare d5 and f5 before committing."
+    ],
+    [
+      15,
+      "The h-pawn takes on g4",
+      "Kg2, then Rh1",
+      "The king must step aside before the rook can use the file."
+    ],
+    [
+      17,
+      "…Nd7 instead of …Qc7",
+      "Exchange on c5",
+      "After …dxc5 the pawn no longer guards e5."
+    ],
+    [
+      24,
+      "5.O-O Nxe4",
+      "Open the centre with d4",
+      "If Black also takes on d4, pin the knight with Re1."
+    ],
+    [
+      27,
+      "You trade on c6",
+      "Castle first and plan d4",
+      "Black can answer a quick Nxe5 with a queen fork."
+    ]
+  ],
+  "tests": [
+    [
+      5,
+      "What do you gain by playing a quiet move before d4?",
+      "You deny Black the pin. Compare board 22, where Fischer allows it and has to defend d4 again."
+    ],
+    [
+      12,
+      "What must you see before giving up the knight?",
+      "Qg4 comes with check and the queen can then take on d7. Without that second target, count the material again."
+    ],
+    [
+      16,
+      "The g5-pawn has gone and Black’s bishop stands on f6. What else can you attack?",
+      "Test b5 with a4. The move also prepares to open a file for your other rook."
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "The bishop and the two pawn moves",
+      "intro": "Play through the first nine moves against Shocron. Each time a piece moves, ask which square it has just made available to a teammate.",
+      "boards": [
+        {
+          "game": 6,
+          "move": 3,
+          "question": "Why attack a knight you might never take?",
+          "answer": "The knight defends e5. Bb5 makes Black think about losing that defender while you keep c3 free for a pawn.",
+          "marks": [
+            "Bb5c6",
+            "Yc3"
+          ]
+        },
+        {
+          "game": 6,
+          "move": 4,
+          "question": "Can you win a pawn by exchanging on c6?",
+          "answer": "After the exchange, a quick Nxe5 lets Black attack both the knight and e4. Fischer keeps the bishop and makes Black spend another pawn move to chase it.",
+          "marks": [
+            "Ba4b3"
+          ],
+          "alternative": "Bxc6 dxc6 Nxe5 Qd4",
+          "comment": "The queen attacks e5 and e4. After the knight moves Black can take on e4 with check."
+        },
+        {
+          "game": 6,
+          "move": 6,
+          "question": "Which rook can defend a pawn and clear a square?",
+          "answer": "The rook on e1 protects e4. If you later bring the b1-knight round to the kingside, it can pass through f1.",
+          "marks": [
+            "Be1e4",
+            "Yf1"
+          ]
+        },
+        {
+          "game": 6,
+          "move": 8,
+          "question": "Which pawn move prepares d4 and gives the bishop a retreat?",
+          "answer": "If Black chases the bishop with ...Na5, c2 is ready. If Black takes on d4, the c-pawn can replace your d-pawn.",
+          "marks": [
+            "Bc3d4",
+            "Bb3c2"
+          ]
+        },
+        {
+          "game": 6,
+          "move": 9,
+          "question": "Why give Black another move before d4?",
+          "answer": "After ...d6 the bishop on c8 can reach g4. The knight on f3 will help hold d4, so Fischer keeps it out of a pin.",
+          "marks": [
+            "Rc8g4",
+            "Bh3g4"
+          ],
+          "alternative": "d4 Bg4 Be3",
+          "comment": "Fischer chose this move order against Korchnoi in game 36. The bishop on e3 helps defend d4."
+        }
+      ]
+    },
+    {
+      "heading": "When the knight goes to the rim",
+      "intro": "The Chigorin starts here. Black attacks the bishop and clears c6 for the c-pawn. Both sides are about to fight for d4.",
+      "boards": [
+        {
+          "game": 10,
+          "move": 10,
+          "question": "Why is c2 a useful retreat?",
+          "answer": "The bishop still guards e4 along the diagonal through d3. Watch the c5-pawn arrive as soon as the bishop moves.",
+          "marks": [
+            "Bc2e4",
+            "Ya5"
+          ]
+        },
+        {
+          "game": 6,
+          "move": 11,
+          "question": "Can you occupy d4 even with two black pawns attacking it?",
+          "answer": "The knight on f3 and pawn on c3 both cover d4. If Black exchanges one pair, you can still have a pawn on d4.",
+          "marks": [
+            "Bc3d4",
+            "Bf3d4"
+          ]
+        },
+        {
+          "game": 8,
+          "move": 12,
+          "question": "Where can the last knight go without getting in the way?",
+          "answer": "From d2 it defends e4. That gives the bishop on c2 some freedom and starts a journey to the kingside.",
+          "marks": [
+            "Bd2f1",
+            "Bf1e3"
+          ]
+        },
+        {
+          "game": 8,
+          "move": 13,
+          "question": "Why take with a pawn when a knight could do it?",
+          "answer": "The pawn on d4 keeps the option of advancing to d5. The knight on f3 stays close to its king. Look down the newly opened c-file as well.",
+          "marks": [
+            "Bd4d5",
+            "Yc1"
+          ]
+        },
+        {
+          "game": 8,
+          "move": 14,
+          "question": "Which piece made this route possible eight moves ago?",
+          "answer": "The rook left f1 on move six. Now the knight can reach e3 without getting in the way of the d-pawn. From e3 it can go to d5 or f5.",
+          "marks": [
+            "Bf1e3",
+            "Be3f5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The price of a knight on f5",
+      "intro": "Against Keres in Zürich, Fischer had a choice. He could gain time against the knight on c6 or let the centre come under fire and head straight for the king.",
+      "boards": [
+        {
+          "game": 8,
+          "move": 17,
+          "question": "How would you bring a knight into the attack on the king?",
+          "answer": "From f5 the knight can jump to h6. There’s a cost. Leaving e3 takes a defender away from d5 and Black can open the centre. Compare the immediate pawn push in the study line.",
+          "marks": [
+            "Bf5h6",
+            "Yd5"
+          ],
+          "alternative": "d5 Nb4",
+          "comment": "This gains time against the c6-knight and shuts the bishop on b7 out of the fight for e4. It was the engine’s preference in the short search.",
+          "throughPly": 49
+        },
+        {
+          "game": 8,
+          "move": 23,
+          "question": "Can you give a check that opens another check?",
+          "answer": "If the g-pawn takes, the queen has a clear line from g4 to the king. After 23...gxh6 24.Qg4+ Kh8, the queen can take the knight on d7. Find that last capture before sacrificing.",
+          "marks": [
+            "Bg4g8",
+            "Yd7"
+          ]
+        }
+      ],
+      "note": "Replay the moves between the diagrams. The f3-knight left for d4, and Black’s e-pawn took it there. That cleared the queen’s diagonal from d1 through e2 and f3 to g4."
+    },
+    {
+      "heading": "The same position against two opponents",
+      "intro": "Follow the next two boards in both games 6 and 10. Fischer gave his knights different jobs. The one on e3 held the centre while its partner made way for the queen.",
+      "boards": [
+        {
+          "game": 6,
+          "move": 16,
+          "question": "How can the queen reach f3?",
+          "answer": "Moving the knight to h2 opens the diagonal from d1. The knight can still reach g4 in one move, with the h3-pawn ready to take back.",
+          "marks": [
+            "Bd1f3",
+            "Bh2g4"
+          ],
+          "throughPly": 43
+        },
+        {
+          "game": 6,
+          "move": 19,
+          "question": "Which recapture creates a route for a rook?",
+          "answer": "The h-file is now half-open. How do you get a rook to h1? Fischer first pushed g5 to make room for his other knight on g4, then moved his king off g1 to let the rook through.",
+          "marks": [
+            "Bg4g5",
+            "Yh1"
+          ],
+          "throughPly": 47
+        }
+      ],
+      "note": "Both games continued 19...Qc6 20.g5 Nc4 21.Ng4 Bxg4 22.Qxg4. Shocron moved his knight back to b6. Unzicker attacked g5 with ...f6. Compare what Fischer did once the black bishop reached f6."
+    },
+    {
+      "heading": "Which rook belongs in the attack?",
+      "intro": "Against Shocron the h-file still leads to h7. Against Unzicker the exchange on f6 has removed White’s advanced g-pawn. Look for a second target.",
+      "boards": [
+        {
+          "game": 6,
+          "move": 25,
+          "question": "What were g3 and Kg2 preparing?",
+          "answer": "The rook slides from e1 to h1 and attacks h7. The g5-pawn covers f6, so Shocron brought his knight back to f8 to defend h7 instead.",
+          "marks": [
+            "Bh1h7",
+            "Yg5"
+          ]
+        },
+        {
+          "game": 10,
+          "move": 24,
+          "question": "Where can you open another file?",
+          "answer": "Fischer challenges b5. After 24...Nb6 25.axb5 axb5, the rook on a1 has an open file. Unzicker contested it with 26...Ra8.",
+          "marks": [
+            "Ba4b5",
+            "Ya8"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "When Black changes the move order",
+      "intro": "Against Keres, the knight went from f6 to d7, where it helped the d6-pawn defend e5. Watch what happens to those two defenders over the next few moves. Against Bisguier the same knight went to h5. Which square was it heading for?",
+      "boards": [
+        {
+          "game": 38,
+          "move": 12,
+          "question": "What does the pawn on d6 defend?",
+          "answer": "It guards e5. Fischer draws it away with a capture on c5. With the pawn on c5, a white knight may be able to settle on d5.",
+          "marks": [
+            "Rd6e5",
+            "Yd5"
+          ]
+        },
+        {
+          "game": 38,
+          "move": 17,
+          "question": "Can you use d5 even if Black can exchange there?",
+          "answer": "After 17...Nxd5 18.exd5 Bxd5, Fischer played 19.Nxe5. The d6-pawn has gone to c5 and the d7-knight went to b6 before taking on d5. The queen on c7 still guards e5, but 19...Qxe5 would lose it to 20.Qxe5.",
+          "marks": [
+            "Bf3e5",
+            "Ye5",
+            "Be2e5"
+          ],
+          "alternative": "Nd5 Nxd5 exd5 Bxd5 Nxe5 Qxe5 Qxe5",
+          "comment": "The queen on e2 backs up the knight along the e-file. Keres played 19...Ra7 instead."
+        },
+        {
+          "game": 47,
+          "move": 16,
+          "question": "What is the knight on h5 aiming for?",
+          "answer": "The pawn on g3 covers f4. It can also support a pawn on h4. Fischer used that extra space to keep the knight out and start his own attack.",
+          "marks": [
+            "Rh5f4",
+            "Bg3f4"
+          ]
+        },
+        {
+          "game": 60,
+          "move": 12,
+          "question": "How can you dislodge the knight on c4?",
+          "answer": "It attacks b2 and makes it awkward to develop on d2. Push the b-pawn with tempo. After ...Nb6, the knight on b1 can finally come out.",
+          "marks": [
+            "Bb3c4",
+            "Yd2"
+          ]
+        },
+        {
+          "game": 60,
+          "move": 17,
+          "question": "Black has just challenged d4. Which pawn can you push with tempo?",
+          "answer": "The advance attacks the f6-knight. After ...dxe5, the pawn on d4 recaptures on e5 and attacks that knight all over again.",
+          "marks": [
+            "Be5f6",
+            "Bd4e5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How much does the pin matter?",
+      "intro": "Korchnoi pinned the knight after d4. Geller pinned it before Fischer had played d4 and brought his queen to f6. Compare the cost of breaking each pin.",
+      "boards": [
+        {
+          "game": 36,
+          "move": 10,
+          "question": "Can you defend d4 without weakening your king?",
+          "answer": "The bishop adds a defender. After ...exd4 and cxd4 it still protects the new pawn on d4. The bishop later retreats when the knight reaches c4.",
+          "marks": [
+            "Be3d4",
+            "Rg4d1"
+          ]
+        },
+        {
+          "game": 29,
+          "move": 8,
+          "question": "Can you chase the bishop and open the centre in time?",
+          "answer": "The bishop retreats to g6, leaving the knight on f3 free to move. Fischer played 9.d4. After 9...Bxe4, he developed with 10.Nbd2 and the bishop had to move again.",
+          "marks": [
+            "Bg4h5",
+            "Yd4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "If Black takes e4",
+      "intro": "Against Trifunovic the knight took on e4 before Fischer had played Re1. Black’s king was on e8. That matters more than counting pawns for the next few moves.",
+      "boards": [
+        {
+          "game": 33,
+          "move": 6,
+          "question": "How do you get at the king in the middle?",
+          "answer": "Challenge e5. If the e-pawn leaves its file, a rook on e1 can pin the knight on e4. In the game Black first chased the bishop with ...b5.",
+          "marks": [
+            "Bd4e5",
+            "Ye1"
+          ]
+        },
+        {
+          "game": 33,
+          "move": 9,
+          "question": "Why put a knight where the c-pawn usually goes?",
+          "answer": "The knight attacks d5 as well as the pinned knight on e4. After ...Be6, Fischer exchanged on e4 and his rook took the last pawn there.",
+          "marks": [
+            "Bc3e4",
+            "Be1e8"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two ways out of the main line",
+      "intro": "The move Ba4 keeps the bishop. The move Bxc6 gives it up. Both choices can lead to a fight over the same two central squares.",
+      "boards": [
+        {
+          "game": 51,
+          "move": 5,
+          "question": "How can the knight get to f1 without moving a rook first?",
+          "answer": "Defend e4 with the d-pawn and delay castling. Fischer played c3, Nbd2 and Nf1 before castling on move fourteen. Black had time to strike with ...d5.",
+          "marks": [
+            "Bb1d2",
+            "Bd2f1"
+          ],
+          "throughPly": 27
+        },
+        {
+          "game": 56,
+          "move": 4,
+          "question": "Why trade the bishop this time?",
+          "answer": "After ...dxc6 Black gets two bishops but has two c-pawns. Fischer castled and played d4. The next decision is about rebuilding the centre once Black takes.",
+          "marks": [
+            "Yc7",
+            "Yd4"
+          ]
+        },
+        {
+          "game": 56,
+          "move": 7,
+          "question": "How can you keep two pawns in the centre if Black plays ...exd4?",
+          "answer": "The c-pawn can recapture on d4. Fischer got his two central pawns, then put the b1-knight on the newly vacant c3-square.",
+          "marks": [
+            "Bc3d4",
+            "Bb1c3"
+          ]
+        },
+        {
+          "game": 56,
+          "move": 18,
+          "question": "Which piece is standing in front of your rook?",
+          "answer": "The knight on c5 blocks the c-file. Taking on a6 clears it, attacks c7 and leaves the knight ready to return to c5 with discovered check from the queen on a4.",
+          "marks": [
+            "Bc1c6",
+            "Ba6c5"
+          ],
+          "alternative": "Nxa6 bxa6 Rxc6",
+          "comment": "If the b-pawn takes, the rook attacks the queen on d6. In the game Black took on h3 instead."
+        }
+      ]
+    }
+  ]
+}

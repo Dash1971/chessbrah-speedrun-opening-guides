@@ -24,6 +24,16 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [The King's Indian Defense, as Aman Hambleton Plays It](guides/kings-indian-defense.md)
 - [The King's Indian Attack, as Aman Hambleton Plays It](guides/kings-indian-attack.md)
 
+## Openings as Bobby Fischer played them
+
+These companion guides follow 30 games from the [MVP Chess playlist](https://www.youtube.com/playlist?list=PLkxRMn8Tms4v5j4hyw6xTHWxJuaU3ADiZ). Each board shows Fischer’s side to move. Choose a plan, then play through the study line to see how his opponent answered.
+
+| Illustrated guide | What to compare | Study material | Full games |
+| --- | --- | --- | --- |
+| [Ruy López](guides/fischer-ruy-lopez.md) | When to play d4 and how the knights reach the kingside | [Cheat sheet](guides/fischer-ruy-lopez-cheat-sheet.pdf) · [29 positions](pgn/fischer-ruy-lopez-repertoire.pgn) | [11 games](pgn/fischer-ruy-lopez-games.pgn) · [Videos](sources/fischer-ruy-lopez.md) |
+| [Najdorf Sicilian](guides/fischer-najdorf.md) | Two recaptures on f6, then five games from White’s side | [Cheat sheet](guides/fischer-najdorf-cheat-sheet.pdf) · [29 positions](pgn/fischer-najdorf-repertoire.pgn) | [11 games](pgn/fischer-najdorf-games.pgn) · [Videos](sources/fischer-najdorf.md) |
+| [King’s Indian Defense](guides/fischer-kings-indian-defense.md) | The knight routes after d5 and the moment to open the g7-bishop’s diagonal | [Cheat sheet](guides/fischer-kings-indian-defense-cheat-sheet.pdf) · [30 positions](pgn/fischer-kings-indian-defense-repertoire.pgn) | [8 games](pgn/fischer-kings-indian-defense-games.pgn) · [Videos](sources/fischer-kings-indian-defense.md) |
+
 ## Study material
 
 - Taimanov V1 — [84 complete games from 20 episodes](pgn/taimanov-v1-games.pgn) · [game index, video links and 21 additional games](sources/taimanov-v1.md)
@@ -98,7 +108,11 @@ python3 scripts/render_building_habits_v1_diagrams.py
 python3 scripts/build_ruy_lopez.py
 python3 scripts/build_ruy_lopez.py --check
 python3 scripts/render_building_habits_v2_diagrams.py
+python3 scripts/build_fischer.py
+python3 scripts/build_fischer.py --check
 ```
+
+The Fischer guides use the full game PGNs, position notes and recorded Stockfish searches in this repository. To rebuild their optional print sheets, install `scripts/requirements-fischer.txt` with pip and run `python3 scripts/fischer_sheets.py`. The print layout uses Georgia Bold where available and Times Bold elsewhere.
 
 ## Method
 
@@ -112,7 +126,7 @@ Engine checks are not used to rewrite the repertoire into a computer opening boo
 
 ## Credits and rights
 
-The teaching sources are Aman Hambleton and Eric Hansen of Chessbrah, attributed separately in each guide. The guides are study aids built from the speedruns and linked game material; the videos remain the authoritative source.
+The speedrun guides follow Aman Hambleton and Eric Hansen of Chessbrah. The separate Fischer guides credit [MVP Chess](https://www.youtube.com/channel/UCexWbUt25FlM6AYWIYAqJMQ) for the video series and [PGN Mentor](https://www.pgnmentor.com/files.html) for the game scores. Their commentary and diagrams are original. The links point to the opening of each game in the video.
 
 The chess presentation defaults to Lichess conventions: a board-first interface, the Cburnett piece style, restrained controls, responsive layouts, accessible coordinates, and familiar move-navigation behaviour. Lichess is a credited design and open-source reference; this independent project is not affiliated with or endorsed by Lichess. See [DESIGN.md](DESIGN.md).
 

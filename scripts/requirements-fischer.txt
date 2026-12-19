@@ -1,0 +1,3 @@
+-r requirements.txt
+reportlab==4.4.10
+resvg-py==0.5.0
