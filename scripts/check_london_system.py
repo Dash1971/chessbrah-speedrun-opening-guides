@@ -141,6 +141,12 @@ def main():
         (117, 13, "Bg3", "O-O", "compare-bg3.svg"),
         (57, 6, "e6", "Nd2", "compare-h3-d5.svg"),
         (7, 6, "e6", "h3", "compare-h3-d6.svg"),
+        (35, 7, "h3", "Bb7", "compare-h3-dutch-b6.svg"),
+        (62, 7, "h3", "Bg7", "compare-h3-dutch-g6.svg"),
+        (42, 12, "cxd4", "exd4", "compare-h3-centre.svg"),
+        (46, 12, "Nbd7", "Bh2", "compare-h3-retreat.svg"),
+        (89, 8, "e5", "Bh2", "compare-h3-e5.svg"),
+        (18, 12, "g5", "Bh2", "compare-h3-g5.svg"),
         (59, 12, "Nc6", "Nb5", "compare-nc3-d5.svg"),
         (63, 6, "Bg7", "e4", "compare-nc3-d6.svg"),
         (59, 13, "Nb5", "e5", "compare-nb5-nc6.svg"),
@@ -193,6 +199,41 @@ def main():
         assert pawn == chess.Piece(chess.PAWN, chess.BLACK)
     assert d5 == d6
     assert chess.H5 in board_at(corpus[56], 13).attacks(chess.D1)
+    # Count h2-h3 by White's sixth move, even when the bishop never uses h2.
+    early = {}
+    for number, game in enumerate(corpus, 1):
+        moves = list(game.mainline_moves())
+        for ply, move in enumerate(moves[:11], 1):
+            if move.uci() == "h2h3":
+                board = board_at(game, ply)
+                assert board.piece_at(chess.F4) == chess.Piece(chess.BISHOP, chess.WHITE)
+                early[number] = ((ply + 1) // 2, board)
+    assert {i for i, (turn, _) in early.items() if turn == 4} == {
+        6, 7, 20, 35, 37, 42, 46, 56, 62, 87, 89, 93, 94, 95, 101, 113}
+    assert {i for i, (turn, _) in early.items() if turn == 5} == {11, 26, 82}
+    assert {i for i, (turn, _) in early.items() if turn == 6} == {3, 18, 128}
+    assert len(early) == 22
+    for square, count in [(chess.D7, 12), (chess.D6, 10)]:
+        assert sum(b.piece_at(square) == chess.Piece(chess.PAWN, chess.BLACK)
+                   for _, b in early.values()) == count
+
+    def first_bh2(number):
+        return next(((n.ply() + 1) // 2 for n in corpus[number - 1].mainline()
+                     if n.ply() % 2 and n.san().startswith("Bh2")), None)
+
+    assert {i for i in early if first_bh2(i) is None} == {35, 42, 82, 101, 128}
+    assert first_bh2(62) == 13 and first_bh2(94) == 8
+    # In the Dutch, ...g6 changes the tactics on h5 even before White plays Nf3.
+    for number, ply, moves in [(35, 6, "Nf3 Nh5 Be5"), (35, 7, "Nh5 Qxh5+"),
+                               (35, 7, "Bb7 Nf3 Nh5 Bh2"), (62, 7, "Nh5 Bh2"),
+                               (62, 7, "Nh5 Qxh5 gxh5"), (18, 12, "Bg3 hxg3")]:
+        line = board_at(corpus[number - 1], ply)
+        for san in moves.split():
+            move = line.parse_san(san)
+            assert line.san(move) == san
+            line.push(move)
+    assert board_at(corpus[41], 7) == board_at(corpus[45], 7)
+    assert board_at(corpus[86], 9) == board_at(corpus[88], 9)
     # Same position after 5.h4. A pawn on c6 controls b5, a knight on c6 blocks ...c6.
     assert board_at(corpus[29], 9) == board_at(corpus[58], 9)
     assert chess.B5 in board_at(corpus[29], 12).attacks(chess.C6)
@@ -252,6 +293,10 @@ def main():
     for number, start, moves in [(30, 9, "Nh5 Bh2 c6 Be2 Nf6 h5"),
                                  (59, 9, "h5 Nf3 Nc6 Nb5 e5 Nxe5 Nxe5 Bxe5 c6 Nc7+ Kf8 Nxa8"),
                                  (126, 9, "Nf6 Nb5 Na6 c3 Bd7 a4 e6 Nf3 Nh5 a5 Qd8 Nd6+ Bxd6 Bxd6"),
+                                 (35, 7, "Bb7 Nf3 e6 Be2 Be7 c4 d6 Nc3"),
+                                 (42, 7, "d5 Nf3 c5 c3 cxd4 exd4"),
+                                 (46, 7, "O-O Nf3 d6 c3 Nbd7 Bh2 Re8 Be2"),
+                                 (89, 5, "Nbd7 h3 e5 Bh2"), (18, 10, "h3 g5 Bh2"),
                                  (63, 6, "e4 Nf6 Qd2 h6 O-O-O"),
                                  (57, 6, "Nd2 Bd6 Ngf3 Nh5 Be5 Bxe5 Nxe5"),
                                  (7, 6, "h3 Bd7 Nf3 Bc6"), (7, 16, "Bh2 e5"),
@@ -367,7 +412,7 @@ def main():
                 prose_lines += 1
     comparison_count = len(comparisons) + len(branches)
     print(json.dumps(dict(corpus_games=len(corpus), diagrams=len(manifest) + comparison_count,
-          comparison_boards=comparison_count, excerpts=len(excerpts),
+          comparison_boards=comparison_count, early_h3_games=len(early), excerpts=len(excerpts),
           repository_games_and_chapters=game_count, legal_moves_including_variations=move_count,
           local_links=local_links, bounded_video_timestamps=video_times,
           complete_initial_position_prose_lines=prose_lines,

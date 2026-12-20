@@ -97,6 +97,23 @@ These links locate caption passages, not independently measured game-start times
 - The diagrams show games 57 and 7 after `3…e6`. [Part 9, 26:26](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1586s) explains Be5 against …Nh5. [Part 2, 0:51](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=51s) shows the early h3 against …d6.
 - In game 26 Aman plays h3 before Black commits the d-pawn. See [Part 5, 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). [At 13:34](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=814s), he questions the timing of 11.Bh2. In game 6, [Part 1, 42:31](https://www.youtube.com/watch?v=3bULUDwHYtc&t=2551s), he uses h2 immediately after …e5.
 
+#### Early h3 in the game scores
+
+Here “early” means White played the h-pawn from h2 to h3 by move six. This cutoff is for counting games. Aman bases the decision on the position. The numbers below refer to the [game index](#complete-recovered-game-index).
+
+| Move | Games | Count |
+| --- | --- | ---: |
+| 4.h3 | 6, 7, 20, 35, 37, 42, 46, 56, 62, 87, 89, 93, 94, 95, 101, 113 | 16 |
+| 5.h3 | 11, 26, 82 | 3 |
+| 6.h3 | 3, 18, 128 | 3 |
+
+Black’s d-pawn was on d6 in ten of these games and still on d7 in twelve. In games 35, 42, 82, 101 and 128 White never played Bh2. These counts describe the positions when Aman chose h3. They don’t measure how often he chose h3 whenever …d6 was on the board.
+
+- **Dutch Defence.** In game 35 against blacklisted8, [Part 6, 18:51](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1131s) identifies the opening and [19:02](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1142s) gives the reason for h3. In game 62 against Ahirsa1953, [Part 10, 12:19](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=739s) gives the same preference with …g6. The lines with …Nh5 are analysis. Neither opponent played it on move four. In game 94 Aman repeated the first four moves of game 62 and played Bh2 on move eight.
+- **Black keeps the d-pawn at home.** For games 82 and 93 see [Part 13, 9:59](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=599s) and [Part 14, 50:36](https://www.youtube.com/watch?v=3PohHinhSHY&t=3036s). In both games …b6 and …Bb7 came before …d6.
+- **Same position after 4.h3, different positions on move seven.** See games 42 and 46 in Part 7 at [6:09](https://www.youtube.com/watch?v=-guvn4tkgmU&t=369s), [29:10](https://www.youtube.com/watch?v=-guvn4tkgmU&t=1750s) and [29:22](https://www.youtube.com/watch?v=-guvn4tkgmU&t=1762s). Compare the early retreat in game 11 at [24:47 in Part 2](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=1487s) and in game 56 at [15:40 in Part 9](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=940s).
+- **Immediate pawn attacks.** For games 87 and 89, compare the identical positions after 5.Bh2. Aman recognises the repeat in [Part 14, 12:54](https://www.youtube.com/watch?v=3PohHinhSHY&t=774s). In game 18, [Part 4, 1:36](https://www.youtube.com/watch?v=rwsumP3aq_I&t=96s) shows the threat of …g5. The losing Bg3 line is analysis.
+
 ### [Why play Nc3 against …g6?](../guides/london-system.md#why-play-nc3-against-g6)
 
 - Games 30 and 59 reach the same position after `5.h4`. Compare [Part 5, 50:08](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3008s) with [Part 10, 0:51](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=51s).
