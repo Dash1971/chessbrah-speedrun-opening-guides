@@ -97,12 +97,36 @@ These links locate caption passages, not independently measured game-start times
 - The diagrams show games 57 and 7 after `3…e6`. [Part 9, 26:26](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1586s) explains Be5 against …Nh5. [Part 2, 0:51](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=51s) shows the early h3 against …d6.
 - In game 26 Aman plays h3 before Black commits the d-pawn. See [Part 5, 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). [At 13:34](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=814s), he questions the timing of 11.Bh2. In game 6, [Part 1, 42:31](https://www.youtube.com/watch?v=3bULUDwHYtc&t=2551s), he uses h2 immediately after …e5.
 
+#### Early h3 in the game scores
+
+Here “early” means White played the h-pawn from h2 to h3 by move six. This cutoff is for counting games. Aman bases the decision on the position. The numbers below refer to the [game index](#complete-recovered-game-index).
+
+| Move | Games | Count |
+| --- | --- | ---: |
+| 4.h3 | 6, 7, 20, 35, 37, 42, 46, 56, 62, 87, 89, 93, 94, 95, 101, 113 | 16 |
+| 5.h3 | 11, 26, 82 | 3 |
+| 6.h3 | 3, 18, 128 | 3 |
+
+Black’s d-pawn was on d6 in ten of these games and still on d7 in twelve. In games 35, 42, 82, 101 and 128 White never played Bh2. These counts describe the positions when Aman chose h3. They don’t measure how often he chose h3 whenever …d6 was on the board.
+
+- **Dutch Defence.** In game 35 against blacklisted8, [Part 6, 18:51](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1131s) identifies the opening and [19:02](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1142s) gives the reason for h3. In game 62 against Ahirsa1953, [Part 10, 12:19](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=739s) gives the same preference with …g6. The lines with …Nh5 are analysis. Neither opponent played it on move four. In game 94 Aman repeated the first four moves of game 62 and played Bh2 on move eight.
+- **The queen’s path to h5.** Game 35 reaches the same piece placement with 4.Nf3 Bb7 5.h3 in analysis. In games 1 and 30 the g6-pawn protects the knight on h5. Watch [Part 1, 1:18](https://www.youtube.com/watch?v=3bULUDwHYtc&t=78s) and [1:36](https://www.youtube.com/watch?v=3bULUDwHYtc&t=96s) for Bg5 and [Part 5, 50:18](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3018s) for Bh2.
+- **Black keeps the d-pawn at home.** For games 82 and 93 see [Part 13, 9:59](https://www.youtube.com/watch?v=izNk3Dd4zZA&t=599s) and [Part 14, 50:36](https://www.youtube.com/watch?v=3PohHinhSHY&t=3036s). In both games …b6 and …Bb7 came before …d6.
+- **Same position after 4.h3, different positions on move seven.** See games 42 and 46 in Part 7 at [6:09](https://www.youtube.com/watch?v=-guvn4tkgmU&t=369s), [29:10](https://www.youtube.com/watch?v=-guvn4tkgmU&t=1750s) and [29:22](https://www.youtube.com/watch?v=-guvn4tkgmU&t=1762s). Compare the early retreat in game 11 at [24:47 in Part 2](https://www.youtube.com/watch?v=pkOkSGuQvh8&t=1487s) and in game 56 at [15:40 in Part 9](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=940s).
+- **Immediate pawn attacks.** For games 87 and 89, compare the identical positions after 5.Bh2. Aman recognises the repeat in [Part 14, 12:54](https://www.youtube.com/watch?v=3PohHinhSHY&t=774s). In game 18, [Part 4, 1:36](https://www.youtube.com/watch?v=rwsumP3aq_I&t=96s) shows the threat of …g5. The losing Bg3 line is analysis.
+
 ### [Why play Nc3 against …g6?](../guides/london-system.md#why-play-nc3-against-g6)
 
 - Games 30 and 59 reach the same position after `5.h4`. Compare [Part 5, 50:08](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3008s) with [Part 10, 0:51](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=51s).
 - **Left diagram, game 59 after 6…Nc6.** In Part 10 Aman explains [the timing of Nb5 at 1:32](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=92s), [the pressure on c7 at 2:17](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=137s) and [his preference for Nc3 over c3 at 6:49](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=409s).
 - **Right diagram, game 63 after 3…Bg7.** [Part 10, 23:40](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1420s) shows how Aman plays against …d6. [At 24:04](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=1444s) he discusses queenside castling and f3. The comparison of the bishop’s diagonal and the knight’s defence of e4 comes from replaying the games.
 - [Part 17, 45:42](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=2742s) covers Aman’s general preference for Nc3 against a fianchetto.
+
+### [When should you play Nb5?](../guides/london-system.md#when-should-you-play-nb5)
+
+- **Game 59, Part 10.** Aman considers [the …c5 alternative at 1:32](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=92s), replies to [the actual …Nc6 at 1:35](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=95s) and explains [the earlier …Na6 and …c6 defence at 1:47](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=107s). Only the middle diagram comes from the score. The left and right diagrams branch after 5…h5 and 6.Nf3 respectively.
+- [Part 17, 46:10](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=2770s) also mentions Nb5 against …c5. The 7…O-O alternative in the middle diagram and the line with 8.c3 and 9.a4 after 7…Na6 are editorial analysis.
+- **Game 126, Part 18.** Watch [the opening against falk6464 at 38:04](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2284s), [the support for b5 at 38:26](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2306s) and [the sequence leading to Bxd6 from 38:58](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2338s). Both diagrams follow the game score. Black played …cxd4 on move four.
 
 ## Complete recovered game index
 

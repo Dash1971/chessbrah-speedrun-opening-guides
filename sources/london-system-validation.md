@@ -104,9 +104,17 @@ The pawn after **13.Bxd4 exd4** is protected and advanced, but not passed. White
 
 At the displayed position after **5.e4**, the 10M-node recheck selects **5...Qxd4**, with **+1.10** for White. Its returned line continues **6.Qc2 Bd7 7.Nb5**. The guide now includes this counterattack and identifies e4 as an active pawn investment rather than an automatic material-winning attack on Bf5.
 
+## Early h3 and Nb5 comparison checks
+
+The current guide has 22 study diagrams and 20 additional boards. Eighteen of the additional boards follow the game scores. Two illustrate alternatives from game 59, after 5…h5 and 6.Nf3. The checker compares all 1,309 piece placements with positions rebuilt from the games and the specified moves. It also replays 20 complete opening lines from the guide.
+
+The checker counts [early h3 games](london-system.md#early-h3-in-the-game-scores), records the d-pawn’s square and checks whether White ever plays Bh2. It replays both Dutch lines with …Nh5, verifies the common starting position in games 42 and 46, and checks that games 87 and 89 reach the same position after 5.Bh2.
+
+For the three positions after Nb5, the checker tests the early …Na6 and …c6 defence, the possible …O-O reply after …Nc6, and both the failed fork and the c3 and a4 plan after …c5. For game 126 it checks the two attackers and two defenders of b5 after 8.a4 and the bishop’s control of f8 after 12.Bxd6.
+
 ## Integrity checks and reproduction
 
-[The integrity checker](../scripts/check_london_system.py) now verifies:
+The original review recorded the following results from [the integrity checker](../scripts/check_london_system.py). The updated counts for the expanded guide appear above.
 
 - All **130 recovered games**, their preserved results, time controls, game links and canonical move hashes.
 - All **22 FEN/source-game matches**, all **674 SVG piece placements**, orientation, exact caption move labels, and agreement between guide captions and the manifest.
