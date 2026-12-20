@@ -142,6 +142,9 @@ def main():
         (57, 6, "e6", "Nd2", "compare-h3-d5.svg"),
         (7, 6, "e6", "h3", "compare-h3-d6.svg"),
         (35, 7, "h3", "Bb7", "compare-h3-dutch-b6.svg"),
+        (35, 9, "Nf3", "e6", "compare-h3-dutch-nf3.svg"),
+        (1, 8, "Nh5", "Bg5", "compare-h3-nh5-bg5.svg"),
+        (30, 10, "Nh5", "Bh2", "compare-h3-nh5-bh2.svg"),
         (62, 7, "h3", "Bg7", "compare-h3-dutch-g6.svg"),
         (42, 12, "cxd4", "exd4", "compare-h3-centre.svg"),
         (46, 12, "Nbd7", "Bh2", "compare-h3-retreat.svg"),
@@ -232,6 +235,21 @@ def main():
             move = line.parse_san(san)
             assert line.san(move) == san
             line.push(move)
+    # In game 35 the moves can be reversed. Nf3 blocks the queen in either order.
+    dutch = board_at(corpus[34], 6)
+    assert chess.H5 in dutch.attacks(chess.D1)
+    for san in ("Nf3", "Bb7", "h3"):
+        dutch.push_san(san)
+    assert dutch.board_fen() == board_at(corpus[34], 9).board_fen()
+    assert chess.H5 not in dutch.attacks(chess.D1)
+    for number, ply, retreat in [(1, 8, "Bg5"), (30, 10, "Bh2")]:
+        line = board_at(corpus[number - 1], ply)
+        assert {chess.F4, chess.G3} <= set(line.attacks(chess.H5))
+        assert chess.H5 in line.attacks(chess.G6)
+        assert ("Bh2" in {line.san(m) for m in line.legal_moves}) == (retreat == "Bh2")
+        line.push_san("Qxh5")
+        line.push_san("gxh5")
+        assert not line.pieces(chess.QUEEN, chess.WHITE)
     assert board_at(corpus[41], 7) == board_at(corpus[45], 7)
     assert board_at(corpus[86], 9) == board_at(corpus[88], 9)
     # Same position after 5.h4. A pawn on c6 controls b5, a knight on c6 blocks ...c6.
@@ -254,6 +272,10 @@ def main():
     failed_fork = alternative.copy()
     for san in ("Nc7+", "Nxc7", "Bxc7", "Qxc7"):
         failed_fork.push_san(san)
+    assert len(failed_fork.pieces(chess.KNIGHT, chess.WHITE)) == 1
+    assert len(failed_fork.pieces(chess.BISHOP, chess.WHITE)) == 1
+    assert len(failed_fork.pieces(chess.KNIGHT, chess.BLACK)) == 1
+    assert len(failed_fork.pieces(chess.BISHOP, chess.BLACK)) == 2
     for san in ("c3", "O-O", "a4"):
         alternative.push_san(san)
     assert chess.D4 in alternative.attacks(chess.C3)

@@ -6,7 +6,7 @@ A practical guide to Aman's London speedrun: develop the f4-bishop, choose the r
 
 **Corpus and scope.** The games were recovered directly from Chess.com's public archives. Aman used **systemplayer** in the videos; the historical account is now **systematic**. This collection contains the 130 five-minute games with White from the matched first game on June 30, 2022 through the finale game on August 18. It excludes 23 earlier games before the rating reset, an intervening bullet session, Black's games and later activity. The archive records 2498 after the last game. Full provenance, episode windows and the limits of video matching are in the source index.
 
-The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. All 39 boards show White’s side. Two show alternative lines from game 59, labelled as analysis. The other 37 show positions from the games. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
+The guide draws on selected teaching passages across all 18 recovered caption tracks, PGN replay and Stockfish 18 analysis. It is an editorial synthesis. In-guide video links locate teaching passages. Both PGNs also embed verified game/review-point links with explicit precision labels; those timestamps are not exact game starts. All 42 boards show White’s side. Two show alternative lines from game 59, labelled as analysis. The other 40 show positions from the games. Arrows show candidate moves, pressure or plans, sometimes requiring preparation. A board depicting a mistake is a warning. Study chapters end at `*` because they are excerpts; the complete game scores retain their actual results.
 
 ## Guide map
 
@@ -59,7 +59,7 @@ Game 60 gives the direct example:
 
 `1.d4 d5 2.Bf4 Nf6 3.e3 e6 4.Nd2 Nh5? 5.Qxh5`
 
-This does **not** mean that …Nh5 is always a blunder. If Nf3 has blocked the queen's diagonal, e2 is occupied, the knight arrives from another square, or a tactical detail changes the line, recalculate. A theme is useful only when you can see why it works.
+Before taking on h5, trace the queen’s path through e2, f3 and g4. Is it clear? Then check whether Black can take your queen. [A pawn on g6 makes all the difference](#what-does-g6-change).
 
 ## 3. c3: hold d4 and prepare a central break
 
@@ -242,11 +242,12 @@ For a concrete comparison, in game 14’s position after 6…Bd6, the illustrati
 
 Before you play Nf3, ask **“If Black plays …Nh5, where will my bishop go?”** If Be5 is safe, you can usually carry on developing. If Black controls e5 or is about to play …d6, consider h3 while you have time. From h2 the bishop still looks down the same diagonal towards b8.
 
-**Playing h3 and playing Bh2 are two separate decisions.** Across the 130 games, Aman played h3 by move six in [22 games](../sources/london-system.md#early-h3-in-the-game-scores). Black’s d-pawn was still on d7 in 12 of those games and on d6 in the other ten. In five of the 22 games, Aman never needed Bh2.
+**Playing h3 and playing Bh2 are two separate decisions.** Across the 130 games, Aman played h3 by move six in [22 games](../sources/london-system.md#early-h3-in-the-game-scores). Black’s d-pawn was still on d7 in 12 of those games and on d6 in the other ten. In five of the 22 games, Aman never played Bh2.
 
 - [Compare …d5 and …d6](#can-the-bishop-go-to-e5) to see when Be5 works.
 - [Compare two Dutch Defences](#why-play-h3-against-the-dutch) to see why Aman makes room even before …d6.
-- [Decide when to use h2](#when-should-the-bishop-actually-move) against a kingside fianchetto, …e5 or …g5.
+- [See why …g6 changes the tactics](#what-does-g6-change) even when the queen can still reach h5.
+- [Decide when to use h2](#when-should-the-bishop-actually-move) and when to deal with the centre first.
 
 #### Can the bishop go to e5?
 
@@ -266,19 +267,37 @@ Try `4.Nf3 Nh5` in the position on the right. If you play `5.Be5?`, Black can ta
 
 #### Why play h3 against the Dutch?
 
-[Against blacklisted8](https://www.chess.com/game/live/50981434911), Aman played `1.d4 f5 2.Bf4 Nf6 3.e3 b6 4.h3`. The d-pawn is still on d7 and Be5 is available. So why spend a move on h3?
+[Against blacklisted8](https://www.chess.com/game/live/50981434911), Aman played `1.d4 f5 2.Bf4 Nf6 3.e3 b6 4.h3`. **If the queen can already take a knight on h5, why play h3?**
 
-[In Part 6 at 19:02](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1142s), Aman explains that he likes to have Bh2 available against …Nh5 in the Dutch. **Look at the queen on d1.** Right now she can take a knight on h5. Once White plays Nf3, she can’t. Black can also play …d6 later and take e5 away. Aman makes room while d4 is safe. You could play 4.Nf3 here and still meet …Nh5 with Be5. The point of 4.h3 is to keep a retreat available even if Black changes the centre.
+Look one move ahead. Aman wants to play **Nf3**, which will block his own queen. By moving the h-pawn first he gives the bishop a way out before the knight goes to f3. [At 19:02 in Part 6](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1142s), he explains why he likes having that choice against the Dutch.
 
-| **Game 35 · …b6** | **[Game 62 · …g6](https://www.chess.com/game/live/52000182985)** |
-| :---: | :---: |
-| <img src="assets/london-system/compare-h3-dutch-b6.svg" width="390" alt="After 4.h3 against blacklisted8, White’s queen can still reach h5 through e2, f3 and g4. The bishop can retreat to h2."/> | <img src="assets/london-system/compare-h3-dutch-g6.svg" width="390" alt="After 4.h3 against Ahirsa1953, the g6-pawn guards h5, and the f4-bishop can retreat to h2."/> |
-| **Try 4…Nh5?** White wins the knight with `5.Qxh5+`. After `4…Bb7 5.Nf3`, the answer to `5…Nh5` would be **6.Bh2**. Black played **5…e6** instead. Aman played Be2, c4 and Nc3. He never needed Bh2. | **What changed?** The pawn on g6 protects h5. Now `4…Nh5 5.Qxh5? gxh5` would cost White the queen. Aman has **5.Bh2** ready. In the game Black played **4…Bg7** and Aman waited until move 13 to retreat. |
-| [Part 6, 18:51 · The Dutch](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1131s) · [19:02 · Why h3](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1142s) | [Part 10, 12:19 · Why Aman likes h3 here too](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=739s) |
+| **Game 35 · After 4.h3** | **Same game · After 4…Bb7 5.Nf3** | **[Game 62 · …g6 instead of …b6](https://www.chess.com/game/live/52000182985)** |
+| :---: | :---: | :---: |
+| <img src="assets/london-system/compare-h3-dutch-b6.svg" width="265" alt="After 4.h3 against blacklisted8 the queen still sees h5 through e2, f3 and g4."/> | <img src="assets/london-system/compare-h3-dutch-nf3.svg" width="265" alt="After 4…Bb7 5.Nf3 the knight blocks the queen. If Black plays Nh5, White can retreat to h2."/> | <img src="assets/london-system/compare-h3-dutch-g6.svg" width="265" alt="After 4.h3 against Ahirsa1953 the g6-pawn protects h5. The bishop can retreat to h2."/> |
+| **The queen can take.** Try `4…Nh5? 5.Qxh5+`. White wins the knight with check because Black’s f-pawn has left f7. | **The queen is blocked.** If Black plays `5…Nh5`, the knight attacks both f4 and g3. The bishop can go all the way to h2 with **6.Bh2**. | **The queen can reach h5, but Black can take her.** After `4…Nh5 5.Qxh5? gxh5`, White has given up a queen for a knight. Instead, **5.Bh2** keeps the bishop. |
+| [Part 6, 18:51 · The opening](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1131s) | [19:02 · Why keep h2 free?](https://www.youtube.com/watch?v=PqFwbmSvm38&t=1142s) | [Part 10, 12:19 · The other Dutch setup](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=739s) |
+
+**Could Aman have waited?** Yes. In game 35, `4.Nf3 Bb7 5.h3` reaches the middle diagram too. Even `4.Nf3 Nh5` allows `5.Be5` because Black hasn’t played …d6. Aman prefers to make room while d4 is safe. That way, even if Black later plays …d6 and takes e5 away, the bishop still has h2.
+
+The …Nh5 lines above are examples. In the middle diagram Black played **5…e6**. Aman developed with Be2, c4 and Nc3 and never played Bh2. In game 62 Black played **4…Bg7** and Aman waited until move 13 to retreat.
 
 **What about …b6 without …f5?** In [game 93](https://www.chess.com/game/live/53734794643), Aman played `1.d4 b6 2.Bf4 Bb7 3.e3 Nf6 4.h3 d6 5.Nf3 Nbd7 6.Bh2`. [Listen at 50:36 in Part 14](https://www.youtube.com/watch?v=3PohHinhSHY&t=3036s). He expects …e5. With the bishop already on h2, that push won’t attack it.
 
 **Can you play h3 after Nf3?** Against [ellwright](https://www.chess.com/game/live/50881257961), Black had played `…b5`, `…Bb7` and `…a6`. White’s knight was already on f3 and Black could still play `…d6`. Aman played [5.h3 in Part 5 at 12:53](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=773s) and [pointed out the retreat at 13:20](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=800s). Black eventually played `9…d6`. [At 13:34](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=814s), Aman wonders whether he’s moving the bishop a little early with `11.Bh2`. Black replied `11…e5`.
+
+#### What does …g6 change?
+
+A kingside fianchetto means Black plays …g6 and develops the bishop to g7. **It’s the pawn on g6 that protects h5.** If Black plays …Nh5, the knight attacks your bishop on f4 and also covers g3. Moving the h-pawn frees h2 so your bishop can retreat past g3. It doesn’t stop …Nh5.
+
+Here Black actually played …Nh5 in both games. White’s queen has a clear path to h5 in each diagram. Would you take the knight?
+
+| **[Game 1 · The h-pawn is still on h2](https://www.chess.com/game/live/50356815043)** | **[Game 30 · The h-pawn has gone to h4](https://www.chess.com/game/live/50886017747)** |
+| :---: | :---: |
+| <img src="assets/london-system/compare-h3-nh5-bg5.svg" width="390" alt="After 4.c3 Nh5 Black’s g6-pawn defends the knight. With h2 occupied, White plays 5.Bg5."/> | <img src="assets/london-system/compare-h3-nh5-bh2.svg" width="390" alt="After 5.h4 Nh5 Black’s g6-pawn defends the knight. White has freed h2 and plays 6.Bh2."/> |
+| After `4.c3 Nh5`, Aman plays **5.Bg5**, attacking e7. Taking the knight would lose the queen to …gxh5. | After `5.h4 Nh5`, Aman plays **6.Bh2**. Advancing two squares freed h2 just as h3 would have, and now he can attack g6 with h5 once the knight moves. |
+| [Part 1, 1:18 · The threat](https://www.youtube.com/watch?v=3bULUDwHYtc&t=78s) · [1:36 · Bg5](https://www.youtube.com/watch?v=3bULUDwHYtc&t=96s) | [Part 5, 50:18 · Bh2](https://www.youtube.com/watch?v=0hlDcA0Zc9M&t=3018s) |
+
+So …g6 tells you to **check whether Qxh5 is safe**. Your choice of h3, h4 or another developing move depends on what you want to do in the centre and where your bishop can go.
 
 #### When should the bishop actually move?
 
@@ -378,10 +397,10 @@ Look at Black’s queenside in each diagram. **Can the knight get to a6 to defen
 | **6.Nb5 straight away** · Analysis | **6.Nf3 Nc6 7.Nb5** · Game 59 | **6.Nf3 c5 7.Nb5** · Analysis |
 | :---: | :---: | :---: |
 | <img src="assets/london-system/compare-nb5-early.svg" width="265" alt="After 6.Nb5 the b8-knight can defend c7 from a6 and the c7-pawn can advance to c6."/> | <img src="assets/london-system/compare-nb5-nc6.svg" width="265" alt="After 6.Nf3 Nc6 7.Nb5 the knight on c6 blocks the c-pawn and cannot reach a6."/> | <img src="assets/london-system/compare-nb5-c5.svg" width="265" alt="After 6.Nf3 c5 7.Nb5 the b8-knight can still defend c7 from a6, but the pawn has passed c6."/> |
-| **Black has both moves.** After `6…Na6 7.Nf3 c6 8.Nc3` your knight is back where it started. | **Both moves are gone.** The knight on c6 blocks its own pawn and can’t reach a6. You threaten `Nxc7+`. | **…Na6 still works.** Even with c7 empty, `Nc7+` would fork the king and rook. After `7…Na6` the fork is covered, but the pawn on c5 can’t go back to c6. |
+| **Black has both moves.** After `6…Na6 7.Nf3 c6 8.Nc3` your knight is back where it started. | **Neither move is available now.** The knight on c6 blocks its own pawn and can’t reach a6. You threaten `Nxc7+`. | **…Na6 still works.** Even with c7 empty, `Nc7+` would fork the king and rook. After `7…Na6` the fork is covered, but the pawn on c5 can’t go back to c6. |
 | [Part 10, 1:47 · Why wait?](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=107s) | [1:35 · Black plays …Nc6](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=95s) | [1:32 · What if Black plays …c5?](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=92s) |
 
-**What happened in the middle diagram?** Black could castle to avoid the fork. After `7…O-O 8.Nxc7 Rb8 9.Nb5`, White has won a pawn. In the game, [Black played 7…e5](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=118s). That cut the bishop off from c7 and attacked it. After `8.Nxe5 Nxe5 9.Bxe5`, the bishop was aiming at c7 again. Now `9…c6` came too late. Aman played `10.Nc7+ Kf8 11.Nxa8`.
+**What happened in the middle diagram?** Black could have castled to avoid the fork. After `7…O-O 8.Nxc7 Rb8 9.Nb5`, White has won a pawn. In the game, [Black played 7…e5](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=118s). That cut the bishop off from c7 and attacked it. After `8.Nxe5 Nxe5 9.Bxe5`, the bishop was aiming at c7 again. Now `9…c6` came too late. Aman played `10.Nc7+ Kf8 11.Nxa8`.
 
 [Listen to Aman at 2:41 in Part 10](https://www.youtube.com/watch?v=NtcXbhKBWwI&t=161s) as he tries to find a way out for the knight. Black eventually caught it with `16…Qxa8`. What did Aman gain? He traded a knight for a rook and picked up Black’s e-pawn along the way. He’s up the exchange and a pawn.
 
