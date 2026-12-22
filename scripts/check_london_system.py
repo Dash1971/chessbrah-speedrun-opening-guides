@@ -157,6 +157,8 @@ def main():
         (126, 20, "Qd8", "Nd6+", "compare-nb5-falk-d6.svg"),
     ]
     branches = [
+        (56, 14, "O-O e5", "compare-c-pawn-e5.svg"),
+        (56, 14, "O-O c5", "compare-c-pawn-c5.svg"),
         (59, 10, "Nb5", "compare-nb5-early.svg"),
         (59, 11, "c5 Nb5", "compare-nb5-c5.svg"),
     ]
@@ -184,6 +186,30 @@ def main():
         board.push_san(capture)
         board.push_san(recapture)
         assert board.is_valid()
+    # Game 56: both breaks attack d4. Check the recommendations after castling first.
+    for push, response in [("e5", "c4"), ("c5", "c3")]:
+        line = board_at(corpus[55], 14)
+        line.push_san("O-O")
+        pawn = line.push_san(push)
+        assert chess.D4 in line.attacks(pawn.to_square)
+        if push == "c5":
+            # Compare board, turn and rights. Different move orders reset the clock differently.
+            played = line.copy()
+            played.push_san("c4")
+            assert played.epd() == board_at(corpus[55], 17).epd()
+        line.push_san(response)
+        if push == "e5":
+            assert chess.D5 in line.attacks(chess.C4)
+            assert chess.C3 in line.attacks(chess.B1) and not line.piece_at(chess.C3)
+        else:
+            assert chess.D4 in line.attacks(chess.C3)
+            assert line.epd() == board_at(corpus[45], 17).epd()
+            line.push_san("cxd4")
+            game_46 = line.copy()
+            game_46.push_san("exd4")
+            assert game_46.epd() == board_at(corpus[45], 19).epd()
+            line.push_san("cxd4")
+            assert line.piece_at(chess.E3) == chess.Piece(chess.PAWN, chess.WHITE)
     # At move four only the d-pawn differs. Before Nf3 the queen can still take on h5.
     d5, d6 = (board_at(corpus[n - 1], 6) for n in (57, 7))
     assert d5.turn == d6.turn == chess.WHITE
@@ -316,8 +342,9 @@ def main():
                                  (59, 9, "h5 Nf3 Nc6 Nb5 e5 Nxe5 Nxe5 Bxe5 c6 Nc7+ Kf8 Nxa8"),
                                  (126, 9, "Nf6 Nb5 Na6 c3 Bd7 a4 e6 Nf3 Nh5 a5 Qd8 Nd6+ Bxd6 Bxd6"),
                                  (35, 7, "Bb7 Nf3 e6 Be2 Be7 c4 d6 Nc3"),
+                                 (56, 12, "Be2 Nbd7 c4 c5 O-O"),
                                  (42, 7, "d5 Nf3 c5 c3 cxd4 exd4"),
-                                 (46, 7, "O-O Nf3 d6 c3 Nbd7 Bh2 Re8 Be2"),
+                                 (46, 7, "O-O Nf3 d6 c3 Nbd7 Bh2 Re8 Be2 c5 O-O cxd4 exd4"),
                                  (89, 5, "Nbd7 h3 e5 Bh2"), (18, 10, "h3 g5 Bh2"),
                                  (63, 6, "e4 Nf6 Qd2 h6 O-O-O"),
                                  (57, 6, "Nd2 Bd6 Ngf3 Nh5 Be5 Bxe5 Nxe5"),

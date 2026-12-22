@@ -128,6 +128,12 @@ Black’s d-pawn was on d6 in ten of these games and still on d7 in twelve. In g
 - [Part 17, 46:10](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=2770s) also mentions Nb5 against …c5. The 7…O-O alternative in the middle diagram and the line with 8.c3 and 9.a4 after 7…Na6 are editorial analysis.
 - **Game 126, Part 18.** Watch [the opening against falk6464 at 38:04](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2284s), [the support for b5 at 38:26](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2306s) and [the sequence leading to Bxd6 from 38:58](https://www.youtube.com/watch?v=Zkcyyj9xTT8&t=2338s). Both diagrams follow the game score. Black played …cxd4 on move four.
 
+### [c3 or c4 after castling?](../guides/london-system.md#c3-or-c4-after-castling)
+
+- **Game 56, Part 9.** Aman explains [why he waits at 15:53](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=953s). The score continues 8.c4 c5 9.O-O. Both diagrams follow [his suggested 8.O-O at 24:47](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1487s). He [compares the two replies at 25:10](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1510s), explains [why c3 can feel cramped at 25:19](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1519s), then discusses [c4 and Nc3 at 25:48](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1548s) and [c3 followed by e4 and e5 at 25:58](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1558s).
+- **Game 46, Part 7.** Watch [the opening against ThAnt82 at 29:10](https://www.youtube.com/watch?v=-guvn4tkgmU&t=1750s). After 6.c3 Nbd7 7.Bh2 Re8 8.Be2 c5 9.O-O the position matches the right-hand diagram after White plays 9.c3. The game continued 9…cxd4 10.exd4. The alternative 10.cxd4 illustrates White’s other option.
+- **Game 42, Part 7.** In the [earlier example at 6:17](https://www.youtube.com/watch?v=-guvn4tkgmU&t=377s), Black has played …d5 and …c5. The score continues 6.c3 cxd4 7.exd4.
+
 ## Complete recovered game index
 
 Ratings are preserved as returned by the archive. Game numbers here agree with the guide, manifest, engine records and study excerpts. Each video link is a checked point within the game or review, with precision `game-point`; it is not a game start.

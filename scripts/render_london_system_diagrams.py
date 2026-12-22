@@ -52,6 +52,10 @@ COMPARISON = [
          title="8.a4 against falk6464", caption="The bishop on f1 and pawn on a4 defend b5."),
     dict(game=126, ply=20, diagram="compare-nb5-falk-d6.svg", arrows=["Bf4d6", "Gb5d6"],
          title="After 10...Qd8 against falk6464", caption="White can play Nd6+ with support from the f4-bishop."),
+    dict(game=56, ply=14, line="O-O e5", diagram="compare-c-pawn-e5.svg", arrows=["Gc2c4"],
+         title="Analysis after 8.O-O e5", caption="9.c4 controls d5 and leaves c3 for the knight."),
+    dict(game=56, ply=14, line="O-O c5", diagram="compare-c-pawn-c5.svg", arrows=["Gc2c3"],
+         title="Analysis after 8.O-O c5", caption="9.c3 supports d4 so White can prepare e4."),
 ]
 
 
