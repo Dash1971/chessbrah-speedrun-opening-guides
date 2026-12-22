@@ -354,6 +354,13 @@ def main():
                                  (6, 6, "h3 e5 Bh2")]:
         nodes = list(corpus[number - 1].mainline())
         assert [n.san() for n in nodes[start:start + len(moves.split())]] == moves.split(), number
+    # In game 42 the knight reaches e5. In game 117 both f3 and f4 clear for the pawn.
+    assert list(corpus[41].mainline())[26].san() == "Ne5"
+    attack_setup = board_at(corpus[116], 18)
+    assert attack_setup.piece_at(chess.G3) == chess.Piece(chess.BISHOP, chess.WHITE)
+    assert attack_setup.piece_at(chess.E5) == chess.Piece(chess.KNIGHT, chess.WHITE)
+    attack_setup.push_san("f4")
+    assert chess.E5 in attack_setup.attacks(chess.F4)
     # In game 38 the trade happened, and the h1-rook took on h7 after the queens came off.
     attack = list(corpus[37].mainline())
     assert [node.san() for node in attack[12:15]] == ["Bg3", "Bxg3", "hxg3"]

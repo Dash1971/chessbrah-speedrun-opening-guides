@@ -150,19 +150,19 @@ At [15:53 in Part 9](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=953s), Aman e
 
 **What does c3 give you after …c5?** Try both moves on the right-hand board. With **9.c4** you’re back in the game against mhallexpantaran. Play **9.c3** instead and you’ve reached the position Aman had against [ThAnt82 in game 46](https://www.chess.com/game/live/51048035907). He’d played c3 on move six and castled on move nine. After **9…cxd4**, **10.cxd4** would keep the e-pawn free to advance. Aman chose **10.exd4**, keeping the c-pawn on c3 to defend d4.
 
-Compare [game 42 against clevs1103 (Part 7, 6:17)](https://www.youtube.com/watch?v=-guvn4tkgmU&t=377s). Black had already played **…d5** and followed up with **…c5**. Aman played **6.c3**. He still had the option of putting a knight on e5.
+Compare [game 42 against clevs1103 (Part 7, 6:17)](https://www.youtube.com/watch?v=-guvn4tkgmU&t=377s). Black had already played **…d5** and followed up with **…c5**. Aman played **6.c3** and later put his knight on e5 with **14.Ne5**.
 
 #### Where will your play come from?
 
-Before you play **c3**, look at **e5**. Can you put a knight there and support it with f4? If the knight can’t settle there, can you work towards e4 and e5 instead? If both plans look difficult, consider **c4**. You gain space on the queenside and leave c3 free for your knight.
+Before you play **c3**, look at **e5**. Can you put a knight there and support it with f4? If the knight can’t stay there, could you push your e-pawn to e4 and eventually e5? If neither plan looks promising, consider **c4**. You gain space on the queenside and leave c3 free for your knight.
 
 | Black’s setup | White’s plan | Why it works |
 | --- | --- | --- |
-| [**…d5 and …c5** · Chapter 24](https://lichess.org/study/uaNjetG3/qVMhS0QK) | **c3, Ne5, f4** | The d5-pawn no longer guards e5. Once the knight leaves f3, the f-pawn can advance to support it and help build a kingside attack. |
+| [**…d5 and …c5** · Chapter 24](https://lichess.org/study/uaNjetG3/qVMhS0QK) | **c3, then Ne5 and f4 for a kingside attack** | Black’s d-pawn has gone past d6, so it can’t chase a knight off e5. Aman’s bishop has already moved to g3. Once the knight leaves f3, the f-pawn is free to advance. |
 | [**…d6 and …e5** · Chapter 57](https://lichess.org/study/uaNjetG3/78Vre5MX) | **c4, Nc3** | Black occupies e5 and defends it with the d6-pawn. The c4-pawn and the knight on c3 can fight for d5 instead. |
-| [**…d6 and …c5** · Chapter 58](https://lichess.org/study/uaNjetG3/190GH1Y9) | **c3, then prepare e4–e5** | The d6-pawn still guards e5, but Black’s e-pawn is back on e7. With d4 secure, you can prepare to challenge Black’s centre with your own e-pawn. |
+| [**…d6 and …c5** · Chapter 58](https://lichess.org/study/uaNjetG3/190GH1Y9) | **c3, then prepare e4–e5** | Black’s e-pawn is still on e7. With c3 supporting d4, you can prepare e4. Black’s d6-pawn still guards e5, but trading pawns there can open lines for your pieces. |
 
-Watch [Aman play 9.Ne5 and 10.f4 against Gionabaldo2 (Part 17, 2:29)](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=149s). Then listen to [why he prefers c4 against …e5 (Part 9, 25:19)](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1519s). He says c3 is playable, but pushing the a- and b-pawns afterwards feels slow. With c4 and Nc3, White can put pressure on the centre straight away.
+Watch [Aman play 9.Ne5 and 10.f4 against Gionabaldo2 (Part 17, 2:29)](https://www.youtube.com/watch?v=qm5t3xAdJMk&t=149s). In Part 9, Aman [says c3 is playable against …e5 (25:19)](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1519s), then [explains why he misses the Ne5 and f4 plan (25:34)](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1534s). Pushing the a- and b-pawns feels slow to him. With c4 and Nc3, White can put pressure on the centre straight away.
 
 ## 5. …Qb6: identify which position you actually have
 
