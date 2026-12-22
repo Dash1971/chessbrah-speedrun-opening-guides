@@ -28,7 +28,7 @@ Begin with `1.d4`, then usually `2.Bf4`. The bishop develops before e3 closes it
 | Dutch Defence with `…f5`, `…Nf6` and either `…b6` or `…g6` | [h3 before Nf3](#why-play-h3-against-the-dutch) | Give the bishop a retreat on h2 in case of …Nh5. It can stay on f4 while you develop. |
 | `…d6`, with the e-pawn ready to advance | Early `h3`, often `Bh2`, usually `Be2` | Avoid developing both bishops into an …e5-e4 tempo sequence. |
 | `…d5` and `…g6` | Later episodes favor `Nc3`, `e3`, `h4` | Look for Nb5 to attack c7 with the f4-bishop. Use h4 to threaten h5. |
-| `…d6` and `…g6` with White’s bishop on h2 and knight still on b1 | [Castle before deciding between c3 and c4](#c3-or-c4-after-castling) | Against …e5, leave c3 for the knight. Against …c5, support d4 with c3. |
+| `…d6` and `…g6` with White’s bishops on h2 and e2, knight on b1 and c-pawn on c2 | [Castle before deciding between c3 and c4](#c3-or-c4-after-castling) | Against …e5, leave c3 for the knight. Against …c5, support d4 with c3. |
 | `…d6` and `…g6` with White’s e-pawn still on e2 | Early `Nc3`, often `e4`, `Qd2`, queenside castling | The knight on c3 defends e4. Take the space alongside your d4-pawn. |
 | Early `…Qb6` | A concrete defense, counterattack or gambit | Check b2, d4, …c4 and …Nh5 before following a standard sequence. |
 | `1…e5` | `2.dxe5`, then simple development | Leave the usual London and avoid defending the extra pawn at any cost. |
@@ -139,16 +139,18 @@ In [game 56 against mhallexpantaran](https://www.chess.com/game/live/51157789599
 
 `1.d4 Nf6 2.Bf4 d6 3.e3 g6 4.h3 Bg7 5.Nf3 O-O 6.Bh2 Re8 7.Be2 Nbd7`
 
-At [15:53 in Part 9](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=953s), Aman explains why he’s waiting to move the c-pawn. With the rook on e8 and knight on d7 both supporting …e5, he expected that push and played **8.c4**. Black surprised him with **8…c5** and he castled on move nine. [Looking back at 24:47](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1487s), he says he probably moved it a turn too soon.
+At [15:53 in Part 9](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=953s), Aman explains why he’s waiting to move the c-pawn. With the rook on e8 and knight on d7 both supporting …e5, he expected that push and played **8.c4**. Black replied **8…c5** and Aman castled on move nine. [Looking back at 24:47](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1487s), he says he probably pushed the c-pawn a move too soon.
 
-**Try 8.O-O first.** Now Black has to move. Both diagrams come from [Aman’s analysis at 25:10](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1510s). Black attacks d4 in both positions. The difference is what White can do next.
+**Try 8.O-O first.** You get your king to safety and give Black a chance to show which pawn will attack d4. [Aman compares these two positions at 25:10](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1510s).
 
 | **After 8…e5** | **After 8…c5** |
 | :---: | :---: |
 | <img src="assets/london-system/compare-c-pawn-e5.svg" width="390" alt="Analysis of game 56 after 8.O-O e5. White can play c4 and leave c3 for the knight."/> | <img src="assets/london-system/compare-c-pawn-c5.svg" width="390" alt="Analysis of game 56 after 8.O-O c5. White can play c3 to support d4."/> |
-| **9.c4** takes space and leaves c3 for the knight. After Nc3, both the pawn and the knight control d5. [Watch at 25:48](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1548s) | **9.c3** backs up d4. If Black exchanges on d4, you can recapture with the c-pawn and keep the e-pawn free to advance. Aman wants to prepare e4 and eventually e5. [Watch at 25:58](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1558s) |
+| **9.c4** takes space and leaves c3 for the knight. After Nc3, both the pawn and the knight control d5. [Watch at 25:48](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1548s) | **9.c3** backs up d4. With Black’s e-pawn still on e7, you can prepare e4 and aim for e5. If Black takes on d4, you can recapture with either pawn. [Watch at 25:58](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1558s) |
 
 **Why not play c3 in both?** [Aman says c3 is playable against …e5 (25:19)](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1519s), but he finds it hard to make progress. In a typical London with Black’s pawn on d5, you can plant a knight on e5 and support it with f4. Here Black’s d6-pawn guards e5 and Black has already occupied it. If you play c3 as well, where will you find room for your pieces? That’s why Aman prefers to leave c3 for the knight.
+
+**What does c3 give you after …c5?** Try both moves on the right-hand board. With **9.c4** you’re back in the game against mhallexpantaran. Play **9.c3** instead and you’ve reached the position Aman had against [ThAnt82 in game 46](https://www.chess.com/game/live/51048035907). He’d played c3 on move six and castled on move nine. After **9…cxd4**, **10.cxd4** would keep the e-pawn free to advance. Aman chose **10.exd4**, keeping the c-pawn on c3 to defend d4.
 
 Compare [game 42 against clevs1103 (Part 7, 6:17)](https://www.youtube.com/watch?v=-guvn4tkgmU&t=377s). Black had already played **…d5** and followed up with **…c5**. Aman played **6.c3**. Look at which black pawn attacks d4 before you decide how far to push yours.
 

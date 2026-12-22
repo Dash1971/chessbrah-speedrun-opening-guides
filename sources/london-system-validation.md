@@ -108,7 +108,7 @@ At the displayed position after **5.e4**, the 10M-node recheck selects **5...Qxd
 
 The current guide has 22 study diagrams and 22 additional boards. Eighteen of the additional boards follow the game scores. Four illustrate alternatives from games 56 and 59. The checker compares all 1,373 piece placements with positions rebuilt from the games and the specified moves. It also replays 21 complete opening lines from the guide.
 
-For [the c-pawn comparison](../guides/london-system.md#c3-or-c4-after-castling), the checker verifies the recorded 8.c4 c5 9.O-O in game 56. It then returns to 7…Nbd7 and tests both 8.O-O e5 9.c4 and 8.O-O c5 9.c3, including the option of 9…cxd4 10.cxd4.
+For [the c-pawn comparison](../guides/london-system.md#c3-or-c4-after-castling), the checker verifies the recorded 8.c4 c5 9.O-O in game 56. It then returns to 7…Nbd7 and tests both 8.O-O e5 9.c4 and 8.O-O c5 9.c3, and verifies that 9.c3 reaches the position from game 46 after 9.O-O. It checks both recaptures after 9…cxd4. Playing 9.c4 against …c5 instead reproduces game 56 after 9.O-O.
 
 The checker counts [early h3 games](london-system.md#early-h3-in-the-game-scores), records the d-pawn’s square and checks whether White ever plays Bh2. It replays both Dutch lines with …Nh5, verifies the common starting position in games 42 and 46, and checks that games 87 and 89 reach the same position after 5.Bh2.
 

@@ -131,6 +131,7 @@ Black’s d-pawn was on d6 in ten of these games and still on d7 in twelve. In g
 ### [c3 or c4 after castling?](../guides/london-system.md#c3-or-c4-after-castling)
 
 - **Game 56, Part 9.** Aman explains [why he waits at 15:53](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=953s). The score continues 8.c4 c5 9.O-O. Both diagrams follow [his suggested 8.O-O at 24:47](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1487s). He [compares the two replies at 25:10](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1510s), explains [why c3 can feel cramped at 25:19](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1519s), then discusses [c4 and Nc3 at 25:48](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1548s) and [c3 followed by e4 and e5 at 25:58](https://www.youtube.com/watch?v=rfbOu4mA-hQ&t=1558s).
+- **Game 46, Part 7.** Watch [the opening against ThAnt82 at 29:10](https://www.youtube.com/watch?v=-guvn4tkgmU&t=1750s). After 6.c3 Nbd7 7.Bh2 Re8 8.Be2 c5 9.O-O the position matches the right-hand diagram after White plays 9.c3. The game continued 9…cxd4 10.exd4. The alternative 10.cxd4 illustrates White’s other option.
 - **Game 42, Part 7.** In the [earlier example at 6:17](https://www.youtube.com/watch?v=-guvn4tkgmU&t=377s), Black has played …d5 and …c5. The score continues 6.c3 cxd4 7.exd4.
 
 ## Complete recovered game index
