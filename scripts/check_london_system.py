@@ -342,6 +342,7 @@ def main():
                                  (59, 9, "h5 Nf3 Nc6 Nb5 e5 Nxe5 Nxe5 Bxe5 c6 Nc7+ Kf8 Nxa8"),
                                  (126, 9, "Nf6 Nb5 Na6 c3 Bd7 a4 e6 Nf3 Nh5 a5 Qd8 Nd6+ Bxd6 Bxd6"),
                                  (35, 7, "Bb7 Nf3 e6 Be2 Be7 c4 d6 Nc3"),
+                                 (117, 6, "c3 Nc6 Nd2 e6 Ngf3 Bd6 Bg3 O-O Bd3 a6 Ne5 Qc7 f4"),
                                  (56, 12, "Be2 Nbd7 c4 c5 O-O"),
                                  (42, 7, "d5 Nf3 c5 c3 cxd4 exd4"),
                                  (46, 7, "O-O Nf3 d6 c3 Nbd7 Bh2 Re8 Be2 c5 O-O cxd4 exd4"),
