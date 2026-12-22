@@ -80,6 +80,21 @@ Against Gligoric, Fischer began by controlling e4 with a knight. He then let Whi
   <p><strong>4. Black to move. Which white pawn controls both c5 and e5?</strong> <strong>6...e5.</strong> Challenge the pawn on d4. If White pushes, the position closes. If White takes, the d-file can open and the queens may come off. Watch for a third choice in the next diagram. <a href="../sources/fischer-kings-indian-defense.md#g30">Game 30</a> · <a href="https://youtu.be/f0EDCb2IJJg?t=62s">MVP Chess 1:02</a></p>
 </div>
 
+### Same position, two plans
+
+After 6.Be2, [Aman faced exactly this position against Alimousav](kings-indian-defense.md#start). He played **6...Nbd7**. Fischer played **6...e5**. Both opponents castled. Follow the knight that started on b8 and see how its job changes.
+
+| **Aman against Alimousav** | **Fischer against Gligoric** |
+| :---: | :---: |
+| `6...Nbd7 7.O-O` | `6...e5 7.O-O` |
+| <img src="assets/kings-indian-defense/diagram-03-break.svg" width="390" alt="Aman has a knight on d7 and is ready to play e5."/> | <img src="assets/fischer-kings-indian-defense/diagram-05.svg" width="390" alt="Fischer has played e5 and can attack d4 again with Nc6."/> |
+| **7...e5 8.dxe5 dxe5.** The knight on d7 supports e5 and stands between the queens. After 9.Qc2, Aman used 9...c6 to keep White’s knight out of d5. | **7...Nc6 8.d5 Ne7.** The knight attacks d4 from c6. Once White pushes past it, the knight heads for e7, ready to take on f5 if White exchanges there. |
+| [Chessbrah · Part 9, 30:16](https://youtu.be/B4CQtns8Vpk?t=1816s) | [MVP Chess · Game 30, 1:02](https://youtu.be/f0EDCb2IJJg?t=62s) |
+
+**What does Fischer allow by playing ...e5 first?** Imagine White takes immediately instead of castling. After `7.dxe5 dxe5 8.Qxd8 Rxd8`, the queens are off and Black has a rook on the open file. With Aman’s knight on d7, White can’t force that trade.
+
+Now try **7.d5** straight away. Where would you put the b8-knight if White already controls c6? [See what Fischer did against Olafsson.](#board-14)
+
 <a id="section-2"></a>
 
 ## Which knight should move first?
