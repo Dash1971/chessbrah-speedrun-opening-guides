@@ -61,7 +61,7 @@ These companion guides follow 30 games from the [MVP Chess playlist](https://www
 - [Building Habits V2 — all 527 games](pgn/building-habits-v2-games.pgn)
 - [Building Habits V2 complete source index](sources/building-habits-v2.md)
 - Nimzo-Indian — [one-page cheat sheet](guides/nimzo-indian-cheat-sheet.pdf) · [30 annotated positions](pgn/nimzo-indian-repertoire.pgn) · [6 complete games](pgn/nimzo-indian-games.pgn)
-- [Nimzo-Indian — 33 practice chapters for Lichess](pgn/nimzo-indian-lichess.pgn) · [game and video index](sources/nimzo-indian.md) · [Stockfish checks](sources/nimzo-indian-validation.md)
+- [Nimzo-Indian — 33 interactive lessons on Lichess](https://lichess.org/study/Ht5TZQ4C) · [Editable study PGN](pgn/nimzo-indian-lichess.pgn) · [game and video index](sources/nimzo-indian.md) · [Stockfish checks](sources/nimzo-indian-validation.md)
 - Ruy López — [one-page cheat sheet](guides/ruy-lopez-cheat-sheet.pdf) · [30 annotated positions](pgn/ruy-lopez-repertoire.pgn) · [26 complete games](pgn/ruy-lopez-games.pgn)
 - [Ruy López — game and video index](sources/ruy-lopez.md) · [Stockfish checks](sources/ruy-lopez-validation.md)
 - [Ruy López — 34 interactive lessons on Lichess](https://lichess.org/study/g42PJebG) · [Editable study PGN](pgn/ruy-lopez-lichess.pgn)

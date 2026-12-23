@@ -392,12 +392,56 @@ SHEET = [
 ]
 
 
+STUDY = "https://lichess.org/study/Ht5TZQ4C"
+# Chapter order matches the published practice PGN, including its three tests.
+CHAPTERS = [
+    "Jswx7mhq",
+    "QLA24nG3",
+    "zPm2OEVl",
+    "kxPwjftx",
+    "l0JUk8Ho",
+    "mmCNaQUR",
+    "KU1BTxzZ",
+    "TCtndMee",
+    "o6QgIqTf",
+    "8GZOA9dv",
+    "TPXnytiF",
+    "xAt6WDDO",
+    "9oR7RP29",
+    "GA0p8uSx",
+    "lpbfr5aI",
+    "14hskgq3",
+    "miHkoC4Z",
+    "vsILDnYy",
+    "xd9Q3cs2",
+    "sIcKBK0I",
+    "WpZQBJqx",
+    "PNiKhB6b",
+    "wAN4Mu7P",
+    "oOcVMQV7",
+    "O7IT7WA8",
+    "hGIBsODS",
+    "7hjwVYdi",
+    "T1fOHVRs",
+    "E0UFAGzp",
+    "FrdYujGS",
+    "v4Nlb3A1",
+    "1IKgNYAg",
+    "o9SrHBlF",
+]
+
+
+def lesson(number):
+    return f"{STUDY}/{CHAPTERS[number - 1]}"
+
+
 def guide():
+    assert len(set(CHAPTERS)) == len(CHAPTERS) == len(items) + len(TESTS)
     parts = [
         "# The Nimzo-Indian, as Aman Hambleton Plays It",
         "**A Black repertoire from Level 4 of the original Building Chess Habits series**",
         "Aman went out of his way to double White’s c-pawns. Five moves later he let White straighten them out. Why spend a bishop creating a weakness and then help your opponent fix it? [Try the position from game 368](#order).",
-        "[One-page cheat sheet](nimzo-indian-cheat-sheet.pdf) · [30 annotated examples](../pgn/nimzo-indian-repertoire.pgn) · [Six complete games](../pgn/nimzo-indian-games.pgn) · [33 practice chapters for Lichess](../pgn/nimzo-indian-lichess.pgn) · [Games and videos](../sources/nimzo-indian.md) · [Stockfish checks](../sources/nimzo-indian-validation.md)",
+        f"[Play all 33 lessons on Lichess]({STUDY}) · [One-page cheat sheet](nimzo-indian-cheat-sheet.pdf) · [30 annotated examples](../pgn/nimzo-indian-repertoire.pgn) · [Six complete games](../pgn/nimzo-indian-games.pgn) · [Editable study PGN](../pgn/nimzo-indian-lichess.pgn) · [Games and videos](../sources/nimzo-indian.md) · [Stockfish checks](../sources/nimzo-indian-validation.md)",
         "In [Part 27](https://youtu.be/x82SIL6XCHI?t=11454s) Aman introduces the Nimzo as a way to study pawn weaknesses. In [Part 30](https://youtu.be/LBj4zu_aXZg?t=3405s) he explains why he chose it for Level 4. Giving up a bishop for a knight leaves you with a practical question every time the pawns meet. **Whose pieces would improve if I opened the position?**",
         "All 30 boards show **Black to move**, with Black at the bottom. Green shows Aman’s move, blue shows support or a route, red marks a threat or a problem and gold picks out a square. Click any board to replay the position in the full game. The practice PGN leaves out the arrows. The [engine notes](../sources/nimzo-indian-validation.md) flag alternatives, particularly in the loss on [board 23](#danger).",
         "## Guide map",
@@ -432,7 +476,7 @@ def guide():
                 f'<a href="{link(n, p)}"><img src="{filename(i, x)}" width="480" alt="Black to move. {escape(question)}"/></a>',
                 f"**{i}. {question}** {x['caption']}",
                 f"`{san(start.variation_san(played))}` — {x['lesson']}",
-                f"[Game {n}](../sources/nimzo-indian.md#g{n}) · [Replay from here]({link(n, p)}) · [{h['YouTubeVideo'].split(' (')[0]} at {stamp(x['discussion'])}]({clip(x)})",
+                f"[Play lesson {i} on Lichess]({lesson(i)}) · [Game {n}](../sources/nimzo-indian.md#g{n}) · [Replay from here]({link(n, p)}) · [{h['YouTubeVideo'].split(' (')[0]} at {stamp(x['discussion'])}]({clip(x)})",
             ]
         )
         if i in BRIDGES:
@@ -444,9 +488,9 @@ def guide():
     parts.extend(
         [
             "## Three positions to try again",
-            "Open the [practice PGN](../pgn/nimzo-indian-lichess.pgn) at chapters 31–33, or use these links to the complete games. Play Black and give a reason for each move.",
+            "Play Black in these three interactive tests on Lichess. Give a reason for each move. To practise offline, open chapters 31–33 in the [practice PGN](../pgn/nimzo-indian-lichess.pgn).",
             "\n".join(
-                f"{j}. [{label}]({link(n, 2 * num - 1)}) — {notes[0]} [Answer](#{slug})"
+                f"{j}. [{label}]({lesson(30 + j)}) — {notes[0]} [Full game]({link(n, 2 * num - 1)}) · [Answer](#{slug})"
                 for j, ((n, num, label, notes), slug) in enumerate(
                     zip(TESTS, ["close", "order", "fork"]), 1
                 )
@@ -460,11 +504,11 @@ def guide():
 def sources():
     a = [
         "# Nimzo-Indian · games and video index",
-        "[Illustrated guide](../guides/nimzo-indian.md) · [One-page sheet](../guides/nimzo-indian-cheat-sheet.pdf) · [Complete games](../pgn/nimzo-indian-games.pgn) · [Repertoire](../pgn/nimzo-indian-repertoire.pgn) · [Practice](../pgn/nimzo-indian-lichess.pgn) · [Validation](nimzo-indian-validation.md)",
+        f"[Illustrated guide](../guides/nimzo-indian.md) · [Interactive study]({STUDY}) · [One-page sheet](../guides/nimzo-indian-cheat-sheet.pdf) · [Complete games](../pgn/nimzo-indian-games.pgn) · [Repertoire](../pgn/nimzo-indian-repertoire.pgn) · [Practice](../pgn/nimzo-indian-lichess.pgn) · [Validation](nimzo-indian-validation.md)",
         "GM Aman Hambleton played Black as VBKN in the [original Building Chess Habits series on chessbrah EXTRA](https://www.youtube.com/playlist?list=PL8N8j2e7RpPnpqbISqi1SJ9_wrnNU3rEm). These are the six games in the [394-game archive](../pgn/building-habits-v1-games.pgn) with Aman as Black and the exact first moves `1.d4 Nf6 2.c4 e6 3.Nc3 Bb4`. The sample has five wins and one loss. It covers three fourth moves, two games each. The earlier decision to play 1...Nf6 occurred 14 times against 1.d4 at Level 4.",
         "The original collection comes from [SicilianSalad](https://lichess.org/@/SicilianSalad). The full PGN retains moves, clocks, results and archive links. The diagrams link to the corresponding full games in the [speedrun collection](speedrun-results.csv). The introductory links below use the archive’s game markers. The numbered links use the episode transcripts and game scores to locate the relevant passage or play, sometimes a little before or after the move. The questions, annotations and additional lines are editorial. Original videos belong to their respective rights holders.",
         "For the teaching sequence, start at [Part 27, 3:10:54](https://youtu.be/x82SIL6XCHI?t=11454s) for pawn structure, [Part 30, 56:18](https://youtu.be/LBj4zu_aXZg?t=3378s) for the castling cue and [Part 30, 56:45](https://youtu.be/LBj4zu_aXZg?t=3405s) for the bishop and knight comparison. In game 368 the opening discussion [starts before the archive marker](https://youtu.be/QJy3p0TOfQw?t=1031s).",
-        "The repertoire chapters replay the opening from move one. The practice chapters start at the decision, with no solution arrows. The last three chapters repeat key decisions with a question at each turn. Import the practice PGN into a board or Lichess study and play Black.",
+        "The repertoire chapters replay the opening from move one. The practice chapters start at the decision, with no solution arrows. The last three chapters repeat key decisions with a question at each turn. Play Black in the linked Lichess study or import the practice PGN into your own study.",
     ]
     for n, g in games.items():
         h = g.headers

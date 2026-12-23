@@ -4,7 +4,7 @@
 
 Aman went out of his way to double White’s c-pawns. Five moves later he let White straighten them out. Why spend a bishop creating a weakness and then help your opponent fix it? [Try the position from game 368](#order).
 
-[One-page cheat sheet](nimzo-indian-cheat-sheet.pdf) · [30 annotated examples](../pgn/nimzo-indian-repertoire.pgn) · [Six complete games](../pgn/nimzo-indian-games.pgn) · [33 practice chapters for Lichess](../pgn/nimzo-indian-lichess.pgn) · [Games and videos](../sources/nimzo-indian.md) · [Stockfish checks](../sources/nimzo-indian-validation.md)
+[Play all 33 lessons on Lichess](https://lichess.org/study/Ht5TZQ4C) · [One-page cheat sheet](nimzo-indian-cheat-sheet.pdf) · [30 annotated examples](../pgn/nimzo-indian-repertoire.pgn) · [Six complete games](../pgn/nimzo-indian-games.pgn) · [Editable study PGN](../pgn/nimzo-indian-lichess.pgn) · [Games and videos](../sources/nimzo-indian.md) · [Stockfish checks](../sources/nimzo-indian-validation.md)
 
 In [Part 27](https://youtu.be/x82SIL6XCHI?t=11454s) Aman introduces the Nimzo as a way to study pawn weaknesses. In [Part 30](https://youtu.be/LBj4zu_aXZg?t=3405s) he explains why he chose it for Level 4. Giving up a bishop for a knight leaves you with a practical question every time the pawns meet. **Whose pieces would improve if I opened the position?**
 
@@ -51,7 +51,7 @@ Start with `1.d4 Nf6 2.c4 e6 3.Nc3`. White is one pawn move away from putting th
 
 `3...Bb4` — The knight on f6 still attacks e4. White can prepare e4 in other ways, so watch where the queen and bishop go.
 
-[Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#5) · [Part 27 at 3:10:44](https://youtu.be/x82SIL6XCHI?t=11444s)
+[Play lesson 1 on Lichess](https://lichess.org/study/Ht5TZQ4C/Jswx7mhq) · [Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#5) · [Part 27 at 3:10:44](https://youtu.be/x82SIL6XCHI?t=11444s)
 
 **The usual setup against e3.** In both examples Aman played `4.e3 O-O 5.Bd3 d6 6.Nf3`. The order matters. Moving the d-pawn prepares a square for the knight.
 
@@ -63,7 +63,7 @@ Start with `1.d4 Nf6 2.c4 e6 3.Nc3`. White is one pawn move away from putting th
 
 `6...Nbd7` — For now the knight blocks the bishop’s route from c8 to g4. Moving the b-pawn will give the bishop another option.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#11) · [Part 30 at 56:00](https://youtu.be/LBj4zu_aXZg?t=3360s)
+[Play lesson 2 on Lichess](https://lichess.org/study/Ht5TZQ4C/QLA24nG3) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#11) · [Part 30 at 56:00](https://youtu.be/LBj4zu_aXZg?t=3360s)
 
 <a id="release"></a>
 
@@ -73,7 +73,7 @@ Start with `1.d4 Nf6 2.c4 e6 3.Nc3`. White is one pawn move away from putting th
 
 `7...Bxc3 8.bxc3` — After bxc3 White has the bishop pair and extra support for d4. The doubled pawns are a target only if Black can keep them from moving.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#13) · [Part 30 at 56:18](https://youtu.be/LBj4zu_aXZg?t=3378s)
+[Play lesson 3 on Lichess](https://lichess.org/study/Ht5TZQ4C/zPm2OEVl) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#13) · [Part 30 at 56:18](https://youtu.be/LBj4zu_aXZg?t=3378s)
 
 [Listen to Aman’s rule of thumb in Part 30](https://youtu.be/LBj4zu_aXZg?t=3378s). Castling releases the pin. If the knight leaves c3, the bishop can end up stranded on b4. First check what White can take back with. In [game 325](#recapture) there is a second option.
 
@@ -85,7 +85,7 @@ Start with `1.d4 Nf6 2.c4 e6 3.Nc3`. White is one pawn move away from putting th
 
 `8...b6` — In this game the bishop never went to b7. The knight left d7 and the bishop went straight to g4. Compare game 368.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#15) · [Part 30 at 56:33](https://youtu.be/LBj4zu_aXZg?t=3393s)
+[Play lesson 4 on Lichess](https://lichess.org/study/Ht5TZQ4C/kxPwjftx) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#15) · [Part 30 at 56:33](https://youtu.be/LBj4zu_aXZg?t=3393s)
 
 **Compare the next move in the two games.**
 
@@ -106,7 +106,7 @@ Set up `4.e3 O-O 5.Bd3 d6 6.Nf3 Nbd7 7.O-O Bxc3 8.bxc3 b6`. Games 357 and 368 ar
 
 `9...e5` — If the pawn on d5 stays there, it cannot chase a knight from c5. White’s b-pawn is already on c3. Find a route to the square both pawns have given up.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#17) · [Part 30 at 56:56](https://youtu.be/LBj4zu_aXZg?t=3416s)
+[Play lesson 5 on Lichess](https://lichess.org/study/Ht5TZQ4C/l0JUk8Ho) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#17) · [Part 30 at 56:56](https://youtu.be/LBj4zu_aXZg?t=3416s)
 
 <a id="blockade"></a>
 
@@ -116,7 +116,7 @@ Set up `4.e3 O-O 5.Bd3 d6 6.Nf3 Nbd7 7.O-O Bxc3 8.bxc3 b6`. Games 357 and 368 ar
 
 `10...Nc5` — The queen on c2 backs up the d3-bishop against ...e4. On c5 the knight gives Black one more attacker on e4. White played e4 next.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#19) · [Part 30 at 57:51](https://youtu.be/LBj4zu_aXZg?t=3471s)
+[Play lesson 6 on Lichess](https://lichess.org/study/Ht5TZQ4C/mmCNaQUR) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#19) · [Part 30 at 57:51](https://youtu.be/LBj4zu_aXZg?t=3471s)
 
 **Now rewind to move nine.** Put White’s pawn back on d4 and move the e-pawn to e4 instead. The apparently identical doubled pawns have very different prospects.
 
@@ -128,7 +128,7 @@ Set up `4.e3 O-O 5.Bd3 d6 6.Nf3 Nbd7 7.O-O Bxc3 8.bxc3 b6`. Games 357 and 368 ar
 
 `9...e5` — The central tension survives. Before committing a knight to c5, check whether the d4-pawn could simply take it.
 
-[Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#17) · [Part 31 at 17:31](https://youtu.be/QJy3p0TOfQw?t=1051s)
+[Play lesson 7 on Lichess](https://lichess.org/study/Ht5TZQ4C/KU1BTxzZ) · [Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#17) · [Part 31 at 17:31](https://youtu.be/QJy3p0TOfQw?t=1051s)
 
 <a id="long-diagonal"></a>
 
@@ -138,7 +138,7 @@ Set up `4.e3 O-O 5.Bd3 d6 6.Nf3 Nbd7 7.O-O Bxc3 8.bxc3 b6`. Games 357 and 368 ar
 
 `11...Bb7` — White chose Bg3, attacking e5. Black has to decide which central pawn to capture first.
 
-[Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#21) · [Part 31 at 17:44](https://youtu.be/QJy3p0TOfQw?t=1064s)
+[Play lesson 8 on Lichess](https://lichess.org/study/Ht5TZQ4C/TCtndMee) · [Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#21) · [Part 31 at 17:44](https://youtu.be/QJy3p0TOfQw?t=1064s)
 
 <a id="order"></a>
 
@@ -148,7 +148,7 @@ Set up `4.e3 O-O 5.Bd3 d6 6.Nf3 Nbd7 7.O-O Bxc3 8.bxc3 b6`. Games 357 and 368 ar
 
 `12...exd4 13.cxd4 Nxe4` — After ...Nxe4 the knight also attacks g3. White has a healthier pawn structure and one fewer pawn. Black can afford that trade.
 
-[Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#23) · [Part 31 at 18:12](https://youtu.be/QJy3p0TOfQw?t=1092s)
+[Play lesson 9 on Lichess](https://lichess.org/study/Ht5TZQ4C/o6QgIqTf) · [Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#23) · [Part 31 at 18:12](https://youtu.be/QJy3p0TOfQw?t=1092s)
 
 **Try the reverse order.** In the analysis line `12...Nxe4 13.dxe5`, White gets the e-pawn back. In the game Black removed that target first. After `14.Qc2 Nxg3 15.hxg3 Nf6` White had also lost the bishop pair. [Aman explains why he started on d4](https://youtu.be/QJy3p0TOfQw?t=1106s).
 
@@ -160,7 +160,7 @@ Set up `4.e3 O-O 5.Bd3 d6 6.Nf3 Nbd7 7.O-O Bxc3 8.bxc3 b6`. Games 357 and 368 ar
 
 `22...Bc8 23.Qf2 Bxf5 24.Bxf5` — After Qf2, Black took on f5. White’s remaining bishop moves on light squares. Black’s pawns on b6, c7 and d6 are all on dark squares, out of its reach.
 
-[Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#43) · [Part 31 at 20:46](https://youtu.be/QJy3p0TOfQw?t=1246s)
+[Play lesson 10 on Lichess](https://lichess.org/study/Ht5TZQ4C/8GZOA9dv) · [Game 368](../sources/nimzo-indian.md#g368) · [Replay from here](https://lichess.org/study/Hp5lBBED/nx9OJrT3#43) · [Part 31 at 20:46](https://youtu.be/QJy3p0TOfQw?t=1246s)
 
 Remember this retreat. In [game 393](#recycle) the same bishop will make the same move for a different reason.
 
@@ -176,7 +176,7 @@ Return to game 357. After `10...Nc5 11.e4 h6 12.Re1 Bg4 13.Nh4` the knight has l
 
 `13...Nfxe4 14.Bxe4 Qxh4` — White took the knight with the bishop. Black took the knight on h4. The c5-knight stayed on its outpost and Black kept the extra pawn.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#25) · [Part 30 at 59:26](https://youtu.be/LBj4zu_aXZg?t=3566s)
+[Play lesson 11 on Lichess](https://lichess.org/study/Ht5TZQ4C/TPXnytiF) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#25) · [Part 30 at 59:26](https://youtu.be/LBj4zu_aXZg?t=3566s)
 
 **Test the other knight.** After `13...Ncxe4` the queen still cannot see h4. If you announce only ‘knight takes e4’, you have left out the most important part of the move.
 
@@ -188,7 +188,7 @@ Return to game 357. After `10...Nc5 11.e4 h6 12.Re1 Bg4 13.Nh4` the knight has l
 
 `16...Bf3 17.Be3 Bxg2` — After Be3 Bxg2 the white king can recapture. Compare the knight on c5 with the one remaining bishop on e3.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#31) · [Part 30 at 1:01:24](https://youtu.be/LBj4zu_aXZg?t=3684s)
+[Play lesson 12 on Lichess](https://lichess.org/study/Ht5TZQ4C/xAt6WDDO) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#31) · [Part 30 at 1:01:24](https://youtu.be/LBj4zu_aXZg?t=3684s)
 
 After `18.Kxg2 f5 19.Qe2 Qxe2 20.Rxe2 f4 21.Bxc5` White finally removes the knight. Pause before taking the bishop back.
 
@@ -200,7 +200,7 @@ After `18.Kxg2 f5 19.Qe2 Qxe2 20.Rxe2 f4 21.Bxc5` White finally removes the knig
 
 `21...f3+ 22.Kf1 fxe2+ 23.Kxe2 bxc5` — That second check gives Black time to take the bishop on c5 at the end. Count the material before and after the sequence.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#41) · [Part 30 at 1:02:16](https://youtu.be/LBj4zu_aXZg?t=3736s)
+[Play lesson 13 on Lichess](https://lichess.org/study/Ht5TZQ4C/9oR7RP29) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#41) · [Part 30 at 1:02:16](https://youtu.be/LBj4zu_aXZg?t=3736s)
 
 The pawn that started on b7 has just arrived on c5. White’s b-pawn left the file much earlier. Aman spotted the empty file with `24...Rab8 25.Rd2 Rb6 26.Kf1 Rfb8`.
 
@@ -212,7 +212,7 @@ The pawn that started on b7 has just arrived on c5. White’s b-pawn left the fi
 
 `27...Rb2 28.Rd3 Rxa2` — After ...Rxa2 the a-pawn has a clear road. The b-file that made this possible began to open on move eight.
 
-[Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#53) · [Part 30 at 1:02:35](https://youtu.be/LBj4zu_aXZg?t=3755s)
+[Play lesson 14 on Lichess](https://lichess.org/study/Ht5TZQ4C/GA0p8uSx) · [Game 357](../sources/nimzo-indian.md#g357) · [Replay from here](https://lichess.org/study/rIuP5exC/QFQrJW2x#53) · [Part 30 at 1:02:35](https://youtu.be/LBj4zu_aXZg?t=3755s)
 
 The passed a-pawn cost White a rook. Black then collected both doubled pawns with `38...Rxc3 39.Kf5 Rxc4`. [Watch the finish](https://youtu.be/LBj4zu_aXZg?t=3836s) to see why giving back one rook made promotion easier.
 
@@ -228,7 +228,7 @@ The two games with `4.Bg5` had opposite results. Start with game 315. Count the 
 
 `4...h6 5.Bxf6 Qxf6` — Here Bxf6 Qxf6 removes White’s dark-squared bishop. If Black now trades on c3, White cannot claim the bishop pair. In game 325 White kept the bishop.
 
-[Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#7) · [Part 27 at 3:10:54](https://youtu.be/x82SIL6XCHI?t=11454s)
+[Play lesson 15 on Lichess](https://lichess.org/study/Ht5TZQ4C/lpbfr5aI) · [Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#7) · [Part 27 at 3:10:54](https://youtu.be/x82SIL6XCHI?t=11454s)
 
 <a id="check"></a>
 
@@ -238,7 +238,7 @@ The two games with `4.Bg5` had opposite results. Start with game 315. Count the 
 
 `7...Bxc3+ 8.bxc3 O-O` — After castling, Black will challenge d4 with ...e5. White has only one bishop and it will need open diagonals.
 
-[Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#13) · [Part 27 at 3:11:48](https://youtu.be/x82SIL6XCHI?t=11508s)
+[Play lesson 16 on Lichess](https://lichess.org/study/Ht5TZQ4C/14hskgq3) · [Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#13) · [Part 27 at 3:11:48](https://youtu.be/x82SIL6XCHI?t=11508s)
 
 Aman played `9.Nf3 e5 10.Bd3 Nc6 11.Bc2 Bg4`. He wanted White to chase his knight. [He explains the invitation before White plays d5](https://youtu.be/x82SIL6XCHI?t=11544s).
 
@@ -250,7 +250,7 @@ Aman played `9.Nf3 e5 10.Bd3 Nc6 11.Bc2 Bg4`. He wanted White to chase his knigh
 
 `12...Nb8 13.Qd3 Bxf3 14.gxf3 Nd7` — Black also traded the bishop on g4 for the knight on f3. White has doubled pawns on two files. The immediate ...Na5 was another route out of danger.
 
-[Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#23) · [Part 27 at 3:13:12](https://youtu.be/x82SIL6XCHI?t=11592s)
+[Play lesson 17 on Lichess](https://lichess.org/study/Ht5TZQ4C/miHkoC4Z) · [Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#23) · [Part 27 at 3:13:12](https://youtu.be/x82SIL6XCHI?t=11592s)
 
 <a id="arrival"></a>
 
@@ -260,7 +260,7 @@ Aman played `9.Nf3 e5 10.Bd3 Nc6 11.Bc2 Bg4`. He wanted White to chase his knigh
 
 `15...Nc5 16.Qe3` — After Qe3 the queen has moved but the knight’s job remains. The white bishop on c2 cannot chase it. The bishop and the outpost are on opposite colours.
 
-[Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#29) · [Part 27 at 3:13:48](https://youtu.be/x82SIL6XCHI?t=11628s)
+[Play lesson 18 on Lichess](https://lichess.org/study/Ht5TZQ4C/vsILDnYy) · [Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#29) · [Part 27 at 3:13:48](https://youtu.be/x82SIL6XCHI?t=11628s)
 
 **Choose the rook file before it opens.** Which white pawn can still challenge Black’s kingside? Aman anticipated h4. He played `16...Kh7 17.O-O-O g5 18.Rg3 Rg8 19.Rdg1 Rg6 20.Qe2 Rag8`. Lifting the first rook to g6 let the second rook join it. [Aman’s review](https://youtu.be/x82SIL6XCHI?t=11844s) is a useful companion to the [V1 rook lessons](../sources/building-habits-v1.md#rook-placement).
 
@@ -272,7 +272,7 @@ Aman played `9.Nf3 e5 10.Bd3 Nc6 11.Bc2 Bg4`. He wanted White to chase his knigh
 
 `21...gxh4 22.Rxg6 Rxg6 23.Rxg6 fxg6` — After both pairs of rooks come off, the f-pawn recaptures on g6. It guards h5 and f5. Black still has a knight on c5 and now has a passed h-pawn.
 
-[Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#41) · [Part 27 at 3:15:32](https://youtu.be/x82SIL6XCHI?t=11732s)
+[Play lesson 19 on Lichess](https://lichess.org/study/Ht5TZQ4C/xd9Q3cs2) · [Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#41) · [Part 27 at 3:15:32](https://youtu.be/x82SIL6XCHI?t=11732s)
 
 <a id="trade"></a>
 
@@ -282,7 +282,7 @@ Aman played `9.Nf3 e5 10.Bd3 Nc6 11.Bc2 Bg4`. He wanted White to chase his knigh
 
 `24...Qf4 25.Qxf4 exf4 26.Kd2 h3` — White’s bishop and the promotion square h1 are the same colour. But the knight covers d3 and White’s own pawn blocks e4. After Kd2 h3 the king is too far away.
 
-[Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#47) · [Part 27 at 3:16:14](https://youtu.be/x82SIL6XCHI?t=11774s)
+[Play lesson 20 on Lichess](https://lichess.org/study/Ht5TZQ4C/sIcKBK0I) · [Game 315](../sources/nimzo-indian.md#g315) · [Replay from here](https://lichess.org/study/rIuP5exC/SkIclGCj#47) · [Part 27 at 3:16:14](https://youtu.be/x82SIL6XCHI?t=11774s)
 
 White tried `27.e5 dxe5` and resigned. A useful way to remember this game is to replay it from White’s side. Find a way to activate the c2-bishop while a knight controls d3 and the king is still on c1.
 
@@ -298,7 +298,7 @@ Compare `4.Bg5 h6 5.Bh4 O-O 6.Nf3 d6 7.e3 Nbd7 8.Bd3 b6 9.O-O Bb7 10.Qc2` with t
 
 `10...Bxc3 11.bxc3 e5` — White chose the b-pawn. After ...e5 Black has the familiar target on c4, while White has the bishop pair and a queen on c2.
 
-[Game 325](../sources/nimzo-indian.md#g325) · [Replay from here](https://lichess.org/study/rIuP5exC/yLI1w1IN#19) · [Part 28 at 1:13:24](https://youtu.be/TtlvE8PM0Yc?t=4404s)
+[Play lesson 21 on Lichess](https://lichess.org/study/Ht5TZQ4C/WpZQBJqx) · [Game 325](../sources/nimzo-indian.md#g325) · [Replay from here](https://lichess.org/study/rIuP5exC/yLI1w1IN#19) · [Part 28 at 1:13:24](https://youtu.be/TtlvE8PM0Yc?t=4404s)
 
 <a id="risk"></a>
 
@@ -308,7 +308,7 @@ Compare `4.Bg5 h6 5.Bh4 O-O 6.Nf3 d6 7.e3 Nbd7 8.Bd3 b6 9.O-O Bb7 10.Qc2` with t
 
 `12...g5 13.Bg3 Qe7` — After Bg3 Qe7 White opened the d-file. Before pushing the pawns in front of your king, count the white pieces that could use the open lines.
 
-[Game 325](../sources/nimzo-indian.md#g325) · [Replay from here](https://lichess.org/study/rIuP5exC/yLI1w1IN#23) · [Part 28 at 1:14:12](https://youtu.be/TtlvE8PM0Yc?t=4452s)
+[Play lesson 22 on Lichess](https://lichess.org/study/Ht5TZQ4C/PNiKhB6b) · [Game 325](../sources/nimzo-indian.md#g325) · [Replay from here](https://lichess.org/study/rIuP5exC/yLI1w1IN#23) · [Part 28 at 1:14:12](https://youtu.be/TtlvE8PM0Yc?t=4452s)
 
 After `14.dxe5 Nxe5 15.Nxe5 dxe5` White used the d-file. By `24.Rd7 Qe6 25.Rxc7 Rh8 26.Qd7 Qf6 27.Qe7` the white queen and rook had both reached the seventh rank. Black was short of time. Find the danger before looking at the next board.
 
@@ -320,7 +320,7 @@ After `14.dxe5 Nxe5 15.Nxe5 dxe5` White used the d-file. By `24.Rd7 Qe6 25.Rxc7 
 
 `27...Qf5 28.Qxe5+ Kh7 29.Qxf5+ Bxf5` — White actually took with the queen and later won. In analysis the bishop capture is sharper. Black could have traded queens on e7 immediately instead.
 
-[Game 325](../sources/nimzo-indian.md#g325) · [Replay from here](https://lichess.org/study/rIuP5exC/yLI1w1IN#53) · [Part 28 at 1:17:42](https://youtu.be/TtlvE8PM0Yc?t=4662s)
+[Play lesson 23 on Lichess](https://lichess.org/study/Ht5TZQ4C/wAN4Mu7P) · [Game 325](../sources/nimzo-indian.md#g325) · [Replay from here](https://lichess.org/study/rIuP5exC/yLI1w1IN#53) · [Part 28 at 1:17:42](https://youtu.be/TtlvE8PM0Yc?t=4662s)
 
 **Analysis.** Stockfish prefers `27...Qxe7 28.Rxe7`, leaving White better. After the game move, `27...Qf5 28.Bxe5+ Kg6 29.Bxh8` wins the rook. In the actual game White played `28.Qxe5+ Kh7 29.Qxf5+ Bxf5` and eventually won. Black had real counterplay earlier. The doubled pawns alone tell you very little about who stands better.
 
@@ -336,7 +336,7 @@ Both remaining opponents chose `4.Qc2`. Against Boris_Rossija, Aman played ...d5
 
 `4...d5 5.c5 O-O` — White pushed c5 and Black castled. The white c-pawn can no longer capture on d5. That gives Black time to attack the centre again.
 
-[Game 331](../sources/nimzo-indian.md#g331) · [Replay from here](https://lichess.org/study/rIuP5exC/5emKNEvy#7) · [Part 28 at 2:00:12](https://youtu.be/TtlvE8PM0Yc?t=7212s)
+[Play lesson 24 on Lichess](https://lichess.org/study/Ht5TZQ4C/oOcVMQV7) · [Game 331](../sources/nimzo-indian.md#g331) · [Replay from here](https://lichess.org/study/rIuP5exC/5emKNEvy#7) · [Part 28 at 2:00:12](https://youtu.be/TtlvE8PM0Yc?t=7212s)
 
 <a id="break"></a>
 
@@ -346,7 +346,7 @@ Both remaining opponents chose `4.Qc2`. Against Boris_Rossija, Aman played ...d5
 
 `7...e5 8.f4 exd4 9.exd4 Nxd4` — After f4 exd4 exd4 Nxd4, Black’s knight attacked the queen on c2. The queen moved and the rook came to e8 with check.
 
-[Game 331](../sources/nimzo-indian.md#g331) · [Replay from here](https://lichess.org/study/rIuP5exC/5emKNEvy#13) · [Part 28 at 2:00:38](https://youtu.be/TtlvE8PM0Yc?t=7238s)
+[Play lesson 25 on Lichess](https://lichess.org/study/Ht5TZQ4C/O7IT7WA8) · [Game 331](../sources/nimzo-indian.md#g331) · [Replay from here](https://lichess.org/study/rIuP5exC/5emKNEvy#13) · [Part 28 at 2:00:38](https://youtu.be/TtlvE8PM0Yc?t=7238s)
 
 The b4-bishop stayed put even when the queen left c2. White attacked it with a3, but Black found `14.a3 Ne4 15.Qe1 Bxc5+`. The bishop has a new diagonal. Follow it from c5 towards the white king.
 
@@ -358,7 +358,7 @@ The b4-bishop stayed put even when the queen left c2. White attacked it with a3,
 
 `18...Nf2+ 19.Rxf2 Bxf2` — White gave up a rook for the knight. The bishop took back on f2. It reached that square because Aman had left the c3-knight alone.
 
-[Game 331](../sources/nimzo-indian.md#g331) · [Replay from here](https://lichess.org/study/rIuP5exC/5emKNEvy#35) · [Part 28 at 2:04:47](https://youtu.be/TtlvE8PM0Yc?t=7487s)
+[Play lesson 26 on Lichess](https://lichess.org/study/Ht5TZQ4C/hGIBsODS) · [Game 331](../sources/nimzo-indian.md#g331) · [Replay from here](https://lichess.org/study/rIuP5exC/5emKNEvy#35) · [Part 28 at 2:04:47](https://youtu.be/TtlvE8PM0Yc?t=7487s)
 
 ## A second answer to Qc2
 
@@ -372,7 +372,7 @@ In game 393 White developed the kingside instead of playing an early c5. Black c
 
 `10...Bxc3 11.bxc3 Re8` — The rook moves to e8 before ...e5. That will also leave a square on f8 for a knight. The queen recapture would have kept White’s pawns intact.
 
-[Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#19) · [Part 32 at 2:01:35](https://youtu.be/H53lXaYoavc?t=7295s)
+[Play lesson 27 on Lichess](https://lichess.org/study/Ht5TZQ4C/7hjwVYdi) · [Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#19) · [Part 32 at 2:01:35](https://youtu.be/H53lXaYoavc?t=7295s)
 
 <a id="reroute"></a>
 
@@ -382,7 +382,7 @@ In game 393 White developed the kingside instead of playing an early c5. Black c
 
 `13...Nf8 14.e4 g5 15.Bg3 Ng6` — In the game ...g5 chased the bishop first. The knight followed to g6. With the centre locked, Black had time to bring more pieces to the kingside.
 
-[Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#25) · [Part 32 at 2:02:18](https://youtu.be/H53lXaYoavc?t=7338s)
+[Play lesson 28 on Lichess](https://lichess.org/study/Ht5TZQ4C/T1fOHVRs) · [Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#25) · [Part 32 at 2:02:18](https://youtu.be/H53lXaYoavc?t=7338s)
 
 The knight has done its job. The bishop on b7 now needs a new one. Compare its view here with the open diagonal in [game 368](#long-diagonal).
 
@@ -394,7 +394,7 @@ The knight has done its job. The bishop on b7 now needs a new one. Compare its v
 
 `17...Bc8 18.Kh2 h5 19.f3 h4` — Black played ...h5 and ...h4. Later the bishop moved to d7, still on the same diagonal. Remember the pawn on h3.
 
-[Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#33) · [Part 32 at 2:02:57](https://youtu.be/H53lXaYoavc?t=7377s)
+[Play lesson 29 on Lichess](https://lichess.org/study/Ht5TZQ4C/E0UFAGzp) · [Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#33) · [Part 32 at 2:02:57](https://youtu.be/H53lXaYoavc?t=7377s)
 
 [Aman explains the king move to g7](https://youtu.be/H53lXaYoavc?t=7420s). Once the h-pawn leaves the file, a rook can go to h8. The route in the game was `23...Rh8` followed by `27...Rh7`, making room for its partner.
 
@@ -406,14 +406,14 @@ The knight has done its job. The bishop on b7 now needs a new one. Compare its v
 
 `28...Rah8 29.Nf1 Bxh3` — After Nf1 Bxh3 Black broke into the king’s shelter. The bishop that had stared at a wall of pawns on b7 made the first capture.
 
-[Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#55) · [Part 32 at 2:06:14](https://youtu.be/H53lXaYoavc?t=7574s)
+[Play lesson 30 on Lichess](https://lichess.org/study/Ht5TZQ4C/FrdYujGS) · [Game 393](../sources/nimzo-indian.md#g393) · [Replay from here](https://lichess.org/study/Hp5lBBED/sP5w1UJ3#55) · [Part 32 at 2:06:14](https://youtu.be/H53lXaYoavc?t=7574s)
 
 ## Three positions to try again
 
-Open the [practice PGN](../pgn/nimzo-indian-lichess.pgn) at chapters 31–33, or use these links to the complete games. Play Black and give a reason for each move.
+Play Black in these three interactive tests on Lichess. Give a reason for each move. To practise offline, open chapters 31–33 in the [practice PGN](../pgn/nimzo-indian-lichess.pgn).
 
-1. [Hold the centre](https://lichess.org/study/rIuP5exC/QFQrJW2x#17) — White has just pushed d5. How can Black keep the centre closed and threaten a pawn fork? [Answer](#close)
-2. [Which pawn first?](https://lichess.org/study/Hp5lBBED/nx9OJrT3#23) — The bishop on g3 attacks e5. Win a pawn without leaving your own e-pawn available for recapture. [Answer](#order)
-3. [Delay the recapture](https://lichess.org/study/rIuP5exC/QFQrJW2x#41) — White just took the c5-knight. Find a forcing move that wins more than the bishop. [Answer](#fork)
+1. [Hold the centre](https://lichess.org/study/Ht5TZQ4C/v4Nlb3A1) — White has just pushed d5. How can Black keep the centre closed and threaten a pawn fork? [Full game](https://lichess.org/study/rIuP5exC/QFQrJW2x#17) · [Answer](#close)
+2. [Which pawn first?](https://lichess.org/study/Ht5TZQ4C/1IKgNYAg) — The bishop on g3 attacks e5. Win a pawn without leaving your own e-pawn available for recapture. [Full game](https://lichess.org/study/Hp5lBBED/nx9OJrT3#23) · [Answer](#order)
+3. [Delay the recapture](https://lichess.org/study/Ht5TZQ4C/o9SrHBlF) — White just took the c5-knight. Find a forcing move that wins more than the bishop. [Full game](https://lichess.org/study/rIuP5exC/QFQrJW2x#41) · [Answer](#fork)
 
 For the other side of Aman’s Level 4 repertoire see the [Ruy López](ruy-lopez.md). For the switch back to 1...d5 in the next run see [Habits V1 and V2](building-habits-v2-comparison.md#3-black-against-the-queens-pawn).
