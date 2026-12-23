@@ -1,0 +1,602 @@
+[
+  {
+    "id": "pin",
+    "version": "Stockfish 18",
+    "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bb4",
+      "pv": "3...Bb4 4. Nf3 O-O 5. Bg5 c5 6. e3 h6 7. Bh4 cxd4 8. exd4",
+      "score": "-24",
+      "depth": 20,
+      "nodes": 420276
+    },
+    "played": {
+      "san": "Bb4",
+      "pv": "3...Bb4 4. e3 O-O 5. Bd3 d5 6. cxd5 exd5 7. a3 Be7 8. Nge2",
+      "score": "-21",
+      "depth": 21,
+      "nodes": 420413
+    }
+  },
+  {
+    "id": "develop",
+    "version": "Stockfish 18",
+    "fen": "rnbq1rk1/ppp2ppp/3ppn2/8/1bPP4/2NBPN2/PP3PPP/R1BQK2R b KQ - 1 6",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "e5",
+      "pv": "6...e5 7. Bc2",
+      "score": "+11",
+      "depth": 19,
+      "nodes": 420237
+    },
+    "played": {
+      "san": "Nbd7",
+      "pv": "6...Nbd7",
+      "score": "-37",
+      "depth": 21,
+      "nodes": 420001
+    }
+  },
+  {
+    "id": "release",
+    "version": "Stockfish 18",
+    "fen": "r1bq1rk1/pppn1ppp/3ppn2/8/1bPP4/2NBPN2/PP3PPP/R1BQ1RK1 b - - 3 7",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "e5",
+      "pv": "7...e5",
+      "score": "-35",
+      "depth": 18,
+      "nodes": 420016
+    },
+    "played": {
+      "san": "Bxc3",
+      "pv": "7...Bxc3 8. bxc3",
+      "score": "-50",
+      "depth": 20,
+      "nodes": 420129
+    }
+  },
+  {
+    "id": "b6",
+    "version": "Stockfish 18",
+    "fen": "r1bq1rk1/pppn1ppp/3ppn2/8/2PP4/2PBPN2/P4PPP/R1BQ1RK1 b - - 0 8",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Re8",
+      "pv": "8...Re8 9. e4",
+      "score": "-56",
+      "depth": 19,
+      "nodes": 420448
+    },
+    "played": {
+      "san": "b6",
+      "pv": "8...b6 9. e4",
+      "score": "-72",
+      "depth": 19,
+      "nodes": 420067
+    }
+  },
+  {
+    "id": "close",
+    "version": "Stockfish 18",
+    "fen": "r1bq1rk1/p1pn1ppp/1p1ppn2/3P4/2P5/2PBPN2/P4PPP/R1BQ1RK1 b - - 0 9",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Nc5",
+      "pv": "9...Nc5 10. Bc2 Bb7 11. Bb2 Re8 12. Nd4 exd5 13. cxd5 Nxd5 14. Qg4",
+      "score": "+115",
+      "depth": 20,
+      "nodes": 420305
+    },
+    "played": {
+      "san": "e5",
+      "pv": "9...e5 10. Nd2 Nc5 11. Bc2 e4 12. Ba3 Qe7 13. h3 Nfd7 14. Bxc5",
+      "score": "+103",
+      "depth": 18,
+      "nodes": 420050
+    }
+  },
+  {
+    "id": "blockade",
+    "version": "Stockfish 18",
+    "fen": "r1bq1rk1/p1pn1ppp/1p1p1n2/3Pp3/2P5/2PBPN2/P1Q2PPP/R1B2RK1 b - - 1 10",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Nc5",
+      "pv": "10...Nc5 11. e4 Nxd3 12. Qxd3 h6 13. Be3 Ng4 14. Nd2 f5 15. h3",
+      "score": "+124",
+      "depth": 20,
+      "nodes": 420060
+    },
+    "played": {
+      "san": "Nc5",
+      "pv": "10...Nc5",
+      "score": "+132",
+      "depth": 20,
+      "nodes": 420414
+    }
+  },
+  {
+    "id": "stop",
+    "version": "Stockfish 18",
+    "fen": "r1bq1rk1/p1pn1ppp/1p1ppn2/8/2PPP3/2PB1N2/P4PPP/R1BQ1RK1 b - - 0 9",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "e5",
+      "pv": "9...e5 10. Nh4 c5 11. Nf5 cxd4 12. cxd4 Nb8 13. Ng3 exd4 14. Bb2",
+      "score": "-69",
+      "depth": 18,
+      "nodes": 420534
+    },
+    "played": {
+      "san": "e5",
+      "pv": "9...e5 10. Ne1",
+      "score": "-73",
+      "depth": 18,
+      "nodes": 420528
+    }
+  },
+  {
+    "id": "long-diagonal",
+    "version": "Stockfish 18",
+    "fen": "r1bq1rk1/p1pn1pp1/1p1p1n1p/4p3/2PPP2B/2PB1N2/P4PPP/R2Q1RK1 b - - 1 11",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Ba6",
+      "pv": "11...Ba6 12. Nd2",
+      "score": "-45",
+      "depth": 16,
+      "nodes": 420440
+    },
+    "played": {
+      "san": "Bb7",
+      "pv": "11...Bb7 12. Re1",
+      "score": "-51",
+      "depth": 18,
+      "nodes": 420421
+    }
+  },
+  {
+    "id": "order",
+    "version": "Stockfish 18",
+    "fen": "r2q1rk1/pbpn1pp1/1p1p1n1p/4p3/2PPP3/2PB1NB1/P4PPP/R2Q1RK1 b - - 3 12",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bxe4",
+      "pv": "12...Bxe4 13. Nh4 Re8 14. Nf5 Bxd3 15. Qxd3 g6 16. Ne3 Nh5 17. Rae1",
+      "score": "+144",
+      "depth": 20,
+      "nodes": 420192
+    },
+    "played": {
+      "san": "exd4",
+      "pv": "12...exd4 13. cxd4 Nxe4 14. Qc2 Nxg3 15. fxg3 Bxf3 16. Rxf3 c5 17. Rd1",
+      "score": "+105",
+      "depth": 20,
+      "nodes": 420408
+    }
+  },
+  {
+    "id": "escape",
+    "version": "Stockfish 18",
+    "fen": "4q1k1/pbp2pp1/1p1p1n1p/3P1N2/2P5/3BP1P1/P1Q3P1/6K1 b - - 0 22",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bc8",
+      "pv": "22...Bc8 23. Qc3 h5 24. Bb1 Bxf5 25. Bxf5 Kf8 26. Kf2 Qa4 27. Qb3",
+      "score": "+367",
+      "depth": 20,
+      "nodes": 420155
+    },
+    "played": {
+      "san": "Bc8",
+      "pv": "22...Bc8 23. Qc3 Kf8 24. Bc2 Bxf5 25. Bxf5 Qa4 26. e4 Qe8 27. Kh2",
+      "score": "+380",
+      "depth": 19,
+      "nodes": 420543
+    }
+  },
+  {
+    "id": "uncover",
+    "version": "Stockfish 18",
+    "fen": "r2q1rk1/p1p2pp1/1p1p1n1p/2nPp3/2P1P1bN/2PB4/P1Q2PPP/R1B1R1K1 b - - 3 13",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Nxd3",
+      "pv": "13...Nxd3 14. Qxd3 Nxe4 15. Qxe4 Qxh4 16. c5 f5 17. Qc4 f4 18. cxd6",
+      "score": "+260",
+      "depth": 20,
+      "nodes": 420125
+    },
+    "played": {
+      "san": "Nfxe4",
+      "pv": "13...Nfxe4 14. g3 f5 15. Be2 Bh3 16. f3 Ng5 17. Be3 Qf6 18. Bf1",
+      "score": "+244",
+      "depth": 18,
+      "nodes": 420416
+    }
+  },
+  {
+    "id": "pair",
+    "version": "Stockfish 18",
+    "fen": "r4rk1/p1p2pp1/1p1p3p/2nPp2q/2P3b1/2P3P1/P1Q2PBP/R1B1R1K1 b - - 2 16",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bf5",
+      "pv": "16...Bf5 17. Qd1 Qxd1 18. Rxd1 Bd3 19. Bf1 Bxf1 20. Kxf1 Na4 21. Re1",
+      "score": "+304",
+      "depth": 20,
+      "nodes": 420159
+    },
+    "played": {
+      "san": "Bf3",
+      "pv": "16...Bf3 17. Bxf3 Qxf3 18. Be3 Nb7 19. Rab1 f5 20. Qe2 Qxe2 21. Rxe2",
+      "score": "+294",
+      "depth": 21,
+      "nodes": 420382
+    }
+  },
+  {
+    "id": "fork",
+    "version": "Stockfish 18",
+    "fen": "r4rk1/p1p3p1/1p1p3p/2BPp3/2P2p2/2P3P1/P3RPKP/R7 b - - 0 21",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "f3+",
+      "pv": "21...f3+ 22. Kh3 fxe2 23. Be3 Rfc8 24. Re1 c6 25. dxc6 Rxc6 26. c5",
+      "score": "+440",
+      "depth": 19,
+      "nodes": 420571
+    },
+    "played": {
+      "san": "f3+",
+      "pv": "21...f3+ 22. Kh3 fxe2 23. Be3 c6 24. dxc6 Rac8 25. c5 bxc5 26. Re1",
+      "score": "+451",
+      "depth": 19,
+      "nodes": 420012
+    }
+  },
+  {
+    "id": "invade",
+    "version": "Stockfish 18",
+    "fen": "1r4k1/p1p3p1/1r1p3p/2pPp3/2P5/2P3P1/P2R1PKP/8 b - - 7 27",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Rb1",
+      "pv": "27...Rb1 28. Re2 a5 29. Re3 R1b2 30. a3 a4 31. Rf3 Ra2 32. h4",
+      "score": "+608",
+      "depth": 20,
+      "nodes": 420515
+    },
+    "played": {
+      "san": "Rb2",
+      "pv": "27...Rb2 28. Rd1 Rxa2 29. Rf1 a5 30. Kh3 Rf8 31. f3 e4 32. f4",
+      "score": "+668",
+      "depth": 20,
+      "nodes": 420064
+    }
+  },
+  {
+    "id": "counterpin",
+    "version": "Stockfish 18",
+    "fen": "rnbqk2r/pppp1ppp/4pn2/6B1/1bPP4/2N5/PP2PPPP/R2QKBNR b KQkq - 3 4",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "c5",
+      "pv": "4...c5",
+      "score": "+21",
+      "depth": 20,
+      "nodes": 420271
+    },
+    "played": {
+      "san": "h6",
+      "pv": "4...h6 5. Bh4 c5 6. e3 Qa5 7. Ne2 Ne4 8. Qd3 cxd4 9. exd4",
+      "score": "+3",
+      "depth": 20,
+      "nodes": 420003
+    }
+  },
+  {
+    "id": "check",
+    "version": "Stockfish 18",
+    "fen": "rnb1k2r/ppp2pp1/3ppq1p/8/1bPPP3/P1N5/1P3PPP/R2QKBNR b KQkq - 0 7",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bxc3+",
+      "pv": "7...Bxc3+ 8. bxc3 e5 9. Qf3 Qg6 10. Qe3 O-O 11. Nf3 Nc6 12. Bd3",
+      "score": "+88",
+      "depth": 18,
+      "nodes": 420287
+    },
+    "played": {
+      "san": "Bxc3+",
+      "pv": "7...Bxc3+ 8. bxc3 e5 9. Qf3 Qg6 10. Qe3 O-O 11. Nf3 Nc6 12. Bd3",
+      "score": "+94",
+      "depth": 20,
+      "nodes": 420332
+    }
+  },
+  {
+    "id": "retreat",
+    "version": "Stockfish 18",
+    "fen": "r4rk1/ppp2pp1/2np1q1p/3Pp3/2P1P1b1/P1P2N2/2B2PPP/R2QK2R b KQ - 0 12",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Na5",
+      "pv": "12...Na5",
+      "score": "+174",
+      "depth": 20,
+      "nodes": 420093
+    },
+    "played": {
+      "san": "Nb8",
+      "pv": "12...Nb8 13. Rb1 b6 14. c5 bxc5 15. h3 Bc8 16. O-O Nd7 17. Ba4",
+      "score": "+113",
+      "depth": 21,
+      "nodes": 420211
+    }
+  },
+  {
+    "id": "arrival",
+    "version": "Stockfish 18",
+    "fen": "r4rk1/pppn1pp1/3p1q1p/3Pp3/2P1P3/P1PQ1P2/2B2P1P/R3K1R1 b Q - 2 15",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "g6",
+      "pv": "15...g6 16. Qe3 Qh4 17. Rg2 Kg7 18. Kd2 Nf6 19. c5 Nh5 20. Rh1",
+      "score": "+203",
+      "depth": 19,
+      "nodes": 420244
+    },
+    "played": {
+      "san": "Nc5",
+      "pv": "15...Nc5",
+      "score": "+154",
+      "depth": 18,
+      "nodes": 420188
+    }
+  },
+  {
+    "id": "h-file",
+    "version": "Stockfish 18",
+    "fen": "6r1/ppp2p1k/3p1qrp/2nPp1p1/2P1P2P/P1P2PR1/2B1QP2/2K3R1 b - - 0 21",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "gxh4",
+      "pv": "21...gxh4 22. Rg4 R8g7 23. Qe3 h5 24. Rxg6 fxg6 25. Kd2 Rf7 26. Ke2",
+      "score": "+357",
+      "depth": 19,
+      "nodes": 420259
+    },
+    "played": {
+      "san": "gxh4",
+      "pv": "21...gxh4 22. Rg4 Rxg4 23. fxg4 h5 24. f3 hxg4 25. fxg4 Qg5+ 26. Kb2",
+      "score": "+358",
+      "depth": 19,
+      "nodes": 420192
+    }
+  },
+  {
+    "id": "trade",
+    "version": "Stockfish 18",
+    "fen": "8/ppp4k/3p1qpp/2nPp3/2P1P2p/P1P1QP2/2B2P2/2K5 b - - 1 24",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "h3",
+      "pv": "24...h3 25. f4 Qxf4 26. Bd1 Nxe4 27. Qxf4 exf4 28. Bf3 Ng5 29. Bh1",
+      "score": "+578",
+      "depth": 18,
+      "nodes": 420200
+    },
+    "played": {
+      "san": "Qf4",
+      "pv": "24...Qf4 25. Qxf4 exf4 26. Bd3 Nxd3+ 27. Kd2 h3 28. Kxd3 h2 29. Ke2",
+      "score": "+670",
+      "depth": 20,
+      "nodes": 420060
+    }
+  },
+  {
+    "id": "recapture",
+    "version": "Stockfish 18",
+    "fen": "r2q1rk1/pbpn1pp1/1p1ppn1p/8/1bPP3B/2NBPN2/PPQ2PPP/R4RK1 b - - 3 10",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bxc3",
+      "pv": "10...Bxc3 11. Qxc3",
+      "score": "-24",
+      "depth": 18,
+      "nodes": 420462
+    },
+    "played": {
+      "san": "Bxc3",
+      "pv": "10...Bxc3 11. Qxc3 g5 12. Bg3 Nh5 13. d5 Nc5 14. Nd4 exd5 15. cxd5",
+      "score": "-27",
+      "depth": 22,
+      "nodes": 420435
+    }
+  },
+  {
+    "id": "risk",
+    "version": "Stockfish 18",
+    "fen": "r2q1rk1/pbpn1pp1/1p1p1n1p/4pB2/2PP3B/2P1PN2/P1Q2PPP/R4RK1 b - - 1 12",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Qe8",
+      "pv": "12...Qe8 13. Nd2",
+      "score": "-24",
+      "depth": 17,
+      "nodes": 420157
+    },
+    "played": {
+      "san": "g5",
+      "pv": "12...g5",
+      "score": "-100",
+      "depth": 19,
+      "nodes": 420212
+    }
+  },
+  {
+    "id": "danger",
+    "version": "Stockfish 18",
+    "fen": "7r/p1R1Qpk1/1p3q2/4p1p1/2P1b3/2P1P1B1/P4PP1/6K1 b - - 4 27",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Qxe7",
+      "pv": "27...Qxe7 28. Rxe7",
+      "score": "-124",
+      "depth": 19,
+      "nodes": 420265
+    },
+    "played": {
+      "san": "Qf5",
+      "pv": "27...Qf5 28. Bxe5+ Kg6 29. Bxh8 a5 30. Qf8 Bxg2 31. Qg7+ Kh5 32. Qxf7+",
+      "score": "-628",
+      "depth": 18,
+      "nodes": 420325
+    }
+  },
+  {
+    "id": "classical",
+    "version": "Stockfish 18",
+    "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PPQ1PPPP/R1B1KBNR b KQkq - 3 4",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "d5",
+      "pv": "4...d5 5. a3",
+      "score": "-27",
+      "depth": 18,
+      "nodes": 420437
+    },
+    "played": {
+      "san": "d5",
+      "pv": "4...d5",
+      "score": "-18",
+      "depth": 19,
+      "nodes": 420271
+    }
+  },
+  {
+    "id": "break",
+    "version": "Stockfish 18",
+    "fen": "r1bq1rk1/ppp2ppp/2n1pn2/2Pp4/1b1P4/2NBP3/PPQ2PPP/R1B1K1NR b KQ - 2 7",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "e5",
+      "pv": "7...e5 8. Ne2 e4 9. Bb5 Ne7 10. a3 Bxc3+ 11. Nxc3 Nf5 12. Bd2",
+      "score": "+74",
+      "depth": 19,
+      "nodes": 420429
+    },
+    "played": {
+      "san": "e5",
+      "pv": "7...e5 8. Ne2 e4 9. Bb5 a6 10. Ba4 Bxc3+ 11. Qxc3 Ne7 12. Bd2",
+      "score": "+76",
+      "depth": 21,
+      "nodes": 420000
+    }
+  },
+  {
+    "id": "fork-queen",
+    "version": "Stockfish 18",
+    "fen": "r2qr1k1/pp3pp1/2p4p/2bp1b2/4nP2/P1N2B2/1P4PP/R1BQ1R1K b - - 1 18",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Nf2+",
+      "pv": "18...Nf2+ 19. Rxf2 Bxf2 20. Bd2 d4 21. Ne2 Qe7 22. Qb3 Qd7 23. Ng3",
+      "score": "+510",
+      "depth": 16,
+      "nodes": 420373
+    },
+    "played": {
+      "san": "Nf2+",
+      "pv": "18...Nf2+ 19. Rxf2 Bxf2 20. Bd2 d4 21. Ne2 Qh4 22. a4 a5 23. Qb3",
+      "score": "+505",
+      "depth": 14,
+      "nodes": 420435
+    }
+  },
+  {
+    "id": "choice",
+    "version": "Stockfish 18",
+    "fen": "r2q1rk1/pbpn1pp1/1p1ppn1p/8/1bPP3B/2N1PN2/PPQ1BPPP/R4RK1 b - - 3 10",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bxc3",
+      "pv": "10...Bxc3 11. Qxc3 g5 12. Bg3 Ne4 13. Qc2 Qe7 14. Nd2 Nxg3 15. fxg3",
+      "score": "-19",
+      "depth": 18,
+      "nodes": 420268
+    },
+    "played": {
+      "san": "Bxc3",
+      "pv": "10...Bxc3",
+      "score": "-23",
+      "depth": 20,
+      "nodes": 420261
+    }
+  },
+  {
+    "id": "reroute",
+    "version": "Stockfish 18",
+    "fen": "r2qr1k1/pbpn1pp1/1p1p1n1p/3Pp3/2P4B/2P1P3/P1QNBPPP/R4RK1 b - - 0 13",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "c6",
+      "pv": "13...c6 14. e4 Qc7 15. a4 Ba6 16. a5 Reb8 17. axb6 axb6 18. Rfe1",
+      "score": "+16",
+      "depth": 18,
+      "nodes": 420180
+    },
+    "played": {
+      "san": "Nf8",
+      "pv": "13...Nf8 14. Bd3",
+      "score": "-48",
+      "depth": 17,
+      "nodes": 420270
+    }
+  },
+  {
+    "id": "recycle",
+    "version": "Stockfish 18",
+    "fen": "r2qr3/pbp2pk1/1p1p1nnp/3Pp1p1/2P1P3/2PB2BP/P1QN1PP1/R4RK1 b - - 0 17",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Bc8",
+      "pv": "17...Bc8 18. a4 a5 19. c5 bxc5 20. Bb5 Rf8 21. Rfb1 g4 22. h4",
+      "score": "+108",
+      "depth": 20,
+      "nodes": 420503
+    },
+    "played": {
+      "san": "Bc8",
+      "pv": "17...Bc8 18. a4 a5 19. c5 bxc5 20. f3 Nh5 21. Be1 Nhf4 22. Bb5",
+      "score": "+122",
+      "depth": 19,
+      "nodes": 420221
+    }
+  },
+  {
+    "id": "double",
+    "version": "Stockfish 18",
+    "fen": "r7/p1pb1pkr/1p1p2n1/3Pp1p1/2P1Pq2/2P2P1P/P1QN1KB1/6RR b - - 10 28",
+    "nodes_per_search": 420000,
+    "free": {
+      "san": "Rah8",
+      "pv": "28...Rah8 29. Nf1 Bxh3 30. Qd1 Bd7 31. Rxh7+ Rxh7 32. Ng3 Rh2 33. Nf1",
+      "score": "+347",
+      "depth": 21,
+      "nodes": 420392
+    },
+    "played": {
+      "san": "Rah8",
+      "pv": "28...Rah8 29. Nf1 Bxh3 30. Qd1 Bd7 31. Rxh7+ Rxh7 32. Ng3 Rh2 33. Nf1",
+      "score": "+355",
+      "depth": 20,
+      "nodes": 420325
+    }
+  }
+]

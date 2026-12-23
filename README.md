@@ -16,6 +16,7 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
 - [Building Chess Habits — What Changed in V2?](guides/building-habits-v2-comparison.md)
 - [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
+- [The Nimzo-Indian, as Aman Hambleton Plays It — Building Habits Level 4](guides/nimzo-indian.md)
 - [The Ruy López, as Aman Hambleton Plays It — Building Habits Level 4](guides/ruy-lopez.md)
 - [Building Chess Habits V1, as Aman Hambleton Teaches It](guides/building-habits-v1.md)
 - [The Stonewall Attack, as Aman Hambleton Plays It](guides/stonewall-attack.md)
@@ -59,6 +60,8 @@ These companion guides follow 30 games from the [MVP Chess playlist](https://www
 - Building Habits V1 and V2 — [ten side-by-side lessons (PDF)](guides/building-habits-v2-comparison.pdf) · [20 replayable positions (PGN)](pgn/building-habits-v2-comparison.pgn)
 - [Building Habits V2 — all 527 games](pgn/building-habits-v2-games.pgn)
 - [Building Habits V2 complete source index](sources/building-habits-v2.md)
+- Nimzo-Indian — [one-page cheat sheet](guides/nimzo-indian-cheat-sheet.pdf) · [30 annotated positions](pgn/nimzo-indian-repertoire.pgn) · [6 complete games](pgn/nimzo-indian-games.pgn)
+- [Nimzo-Indian — 33 practice chapters for Lichess](pgn/nimzo-indian-lichess.pgn) · [game and video index](sources/nimzo-indian.md) · [Stockfish checks](sources/nimzo-indian-validation.md)
 - Ruy López — [one-page cheat sheet](guides/ruy-lopez-cheat-sheet.pdf) · [30 annotated positions](pgn/ruy-lopez-repertoire.pgn) · [26 complete games](pgn/ruy-lopez-games.pgn)
 - [Ruy López — game and video index](sources/ruy-lopez.md) · [Stockfish checks](sources/ruy-lopez-validation.md)
 - [Ruy López — 34 interactive lessons on Lichess](https://lichess.org/study/g42PJebG) · [Editable study PGN](pgn/ruy-lopez-lichess.pgn)
@@ -82,6 +85,8 @@ These companion guides follow 30 games from the [MVP Chess playlist](https://www
 - [Annotated King's Indian Attack repertoire PGN](pgn/kings-indian-attack-repertoire.pgn)
 - [King's Indian Attack speedrun source index](sources/kings-indian-attack-speedrun.md)
 - [Review notes for the contributed Taimanov draft](REVIEW.md)
+
+The Nimzo-Indian guide follows all six games in which Aman played the opening as Black in Building Habits V1. Its 30 diagrams include two games that reached the same position after 8...b6. Try both continuations and three review exercises in the practice PGN.
 
 The Ruy López guide follows Aman’s seven games with White from the original Building Habits series. Two of its 30 boards let you play against Aman. The game index includes all 19 games where he faced the opening as Black.
 
@@ -111,6 +116,8 @@ python3 scripts/build_kings_indian_defense.py
 python3 scripts/build_kings_indian_defense.py --check
 python3 scripts/render_stonewall_french_speedrun_diagrams.py
 python3 scripts/render_building_habits_v1_diagrams.py
+python3 scripts/build_nimzo_indian.py
+python3 scripts/build_nimzo_indian.py --check
 python3 scripts/build_ruy_lopez.py
 python3 scripts/build_ruy_lopez.py --check
 python3 scripts/render_building_habits_v2_diagrams.py
@@ -119,6 +126,8 @@ python3 scripts/build_fischer.py --check
 ```
 
 The Fischer guides use the full game PGNs, position notes and recorded Stockfish searches in this repository. To rebuild their optional print sheets, install `scripts/requirements-fischer.txt` with pip and run `python3 scripts/fischer_sheets.py`. The print layout uses Georgia Bold where available and Times Bold elsewhere.
+
+To rebuild the Nimzo-Indian sheet with the same print dependencies, run `python3 scripts/build_nimzo_indian.py --pdf`.
 
 The Habits comparison uses the same print dependencies. Run `python3 scripts/build_habits_comparison.py` to rebuild the guide, PDF, diagrams and PGN. Add `--check` to verify the files and opening counts against all 921 games.
 
