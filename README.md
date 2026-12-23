@@ -1,5 +1,29 @@
 # Chessbrah Speedrun Opening Guides
 
+[Full game collections](#full-game-collections) · [Speedrun results](guides/speedrun-results.md)
+
+## Guides
+
+- [The Taimanov, as Aman Hambleton Plays It — V2](guides/taimanov-v2.md)
+- [The Taimanov, as Aman Hambleton Plays It — What Changed in V2?](guides/taimanov-v2-comparison.md)
+- [The London System, as Aman Hambleton Plays It](guides/london-system.md)
+- [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
+- [Building Chess Habits — What Changed in V2?](guides/building-habits-v2-comparison.md)
+- [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
+- [The Nimzo-Indian, as Aman Hambleton Plays It — Building Habits Level 4](guides/nimzo-indian.md)
+- [The Ruy López, as Aman Hambleton Plays It — Building Habits Level 4](guides/ruy-lopez.md)
+- [Building Chess Habits V1, as Aman Hambleton Teaches It](guides/building-habits-v1.md)
+- [The Stonewall Attack, as Aman Hambleton Plays It](guides/stonewall-attack.md)
+- [The Stonewall Defense, as Aman Hambleton Plays It](guides/stonewall-defense.md)
+- [The French Defense, as Aman Hambleton Plays It](guides/french-speedrun.md)
+- [The Stonewall Playbook](guides/stonewall.md)
+- [The French Defense Playbook](guides/french-defense.md)
+- [The Taimanov, as Aman Hambleton Plays It](guides/taimanov-sicilian.md)
+- [The Queen's Gambit, as Aman Hambleton Plays It](guides/queens-gambit.md)
+- [The Orangutan, as Aman Hambleton Plays It](guides/orangutan.md)
+- [The King's Indian Defense, as Aman Hambleton Plays It](guides/kings-indian-defense.md)
+- [The King's Indian Attack, as Aman Hambleton Plays It](guides/kings-indian-attack.md)
+
 ## Full game collections
 
 **[Download all 17 PGNs in one ZIP](pgn/chessbrah-speedruns.zip?raw=1)** · [Compare results](guides/speedrun-results.md) · [Replay individual games](sources/speedrun-results.csv)
