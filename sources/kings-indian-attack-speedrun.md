@@ -1,5 +1,7 @@
 # King's Indian Attack Speedrun Source Index
 
+[Download all 88 games](../pgn/kings-indian-attack-games.pgn?raw=1) · [All speedruns](../README.md#full-game-collections)
+
 Primary source: [Aman's King's Indian Speedrun](https://www.youtube.com/playlist?list=PLUjxDD7HNNTinraGDsjTkIh_NMnaIOr4K), 12 episodes covering roughly the 800–2000 rating climb.
 
 The playlist includes the King's Indian Attack with White and King's Indian Defence with Black. This guide covers only the White repertoire requested here. The supplied PGN contains 88 legal White games: 51 have exact video timestamps, and 37 are explicitly unshown or associated with the surrounding run. English auto-generated captions were checked against the PGN because chess notation can be misheard.

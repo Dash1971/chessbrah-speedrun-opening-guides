@@ -1,6 +1,6 @@
 # Aman Hambleton’s first Taimanov speedrun — game index
 
-[Download the 84 games](../pgn/taimanov-v1-games.pgn) · [12 model lines](../pgn/taimanov-sicilian-repertoire.pgn) · [Opening guide](../guides/taimanov-sicilian.md) · [Teaching moments](taimanov-speedrun.md)
+[Download all 84 games](../pgn/taimanov-v1-games.pgn?raw=1) · [12 model lines](../pgn/taimanov-sicilian-repertoire.pgn) · [Opening guide](../guides/taimanov-sicilian.md) · [Teaching moments](taimanov-speedrun.md)
 
 Play through the complete games on Lichess in [episodes 1–10](https://lichess.org/study/mbr2nuGO) and [episodes 11–20](https://lichess.org/study/PCWtXgeJ). The clock times in the PGN come from Chess.com. The video links come from [Chessbrah’s original 20 episodes](https://www.youtube.com/playlist?list=PLUjxDD7HNNTjZAD99gBAKVm_ZipXTtNYn).
 
@@ -14,11 +14,11 @@ The download includes 255 written notes, 73 side lines and 10 move symbols from 
 
 Each game opens with one YouTube link near the start of play or the first position visible in the edit. The times are approximate. The move comments preserve the En Croissant notes with one correction. In game 81, Black recaptured on c6 with the b-pawn.
 
-The [vonamiat account](https://www.chess.com/member/vonamiat) played both colours and used other openings. The [monthly archives](https://api.chess.com/pub/player/vonamiat/games/archives) for May through September 2023 contain 180 games with Black. In 105 of those Aman played 1…c5, including against some first moves other than e4. The [source PGN](taimanov-v1-original-games.pgn) preserves the Chess.com scores of those 105 games.
+The [original Chess.com scores](taimanov-v1-original-games.pgn) cover the same 84 games as the download. Each game matches one of the 20 episodes.
 
 To identify games, we replayed the scores, compared the squares occupied by each colour with video thumbnails sampled every ten seconds and checked the matches in sequence. We used later positions to distinguish games with the same opening. One short game against RoidMonster14 in episode 5 ended after 5…c4. The final position and both clocks identify it. Positions alone can’t tell us when Aman first explained an idea.
 
-The [21 additional games](../pgn/taimanov-v1-additional-games.pgn) have no confirmed video match. They are separate from the 84 below. The two PGNs together cover every game with 1…c5 in the archive exactly once. Run `python scripts/check_taimanov_v1.py` after installing the repository requirements to check the moves, clocks, coverage and timestamp ranges offline. That check does not repeat the visual matching.
+Run `python scripts/check_taimanov_v1.py` after installing the repository requirements to check the moves, clocks, coverage and timestamp ranges offline. That check does not repeat the visual matching.
 
 ## Games in video order
 

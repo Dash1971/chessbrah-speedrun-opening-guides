@@ -10,6 +10,8 @@ import xml.etree.ElementTree as ET
 import chess
 import chess.pgn
 
+from enrich_london_video_links import annotate
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -74,9 +76,10 @@ def main():
             assert game.headers[name] == value, (info["game"], name)
         assert list(game.mainline_moves()) == list(original.mainline_moves())
         for node, source_node in zip(game.mainline(), original.mainline()):
-            assert node.comment == source_node.comment
+            assert source_node.comment in node.comment
+            assert node.clock() == source_node.clock()
             assert node.starting_comment == source_node.starting_comment
-            assert node.nags == source_node.nags
+            assert node.nags >= source_node.nags
         assert video["game"] == info["game"]
         assert video["chesscom_url"] == info["url"]
         assert game.headers["YouTubeURL"] == video["url"]
@@ -101,6 +104,11 @@ def main():
             sans.append(board.san(move))
             board.push(move)
         assert hashlib.sha256(" ".join(sans).encode()).hexdigest() == info["moves_sha256"]
+    annotate(originals)
+    for game, expected in zip(corpus, originals):
+        expected.comment = game.comment  # The opening video link was checked above.
+        exporter = chess.pgn.StringExporter
+        assert game.accept(exporter(headers=False)) == expected.accept(exporter(headers=False))
     guide = (ROOT / "guides/london-system.md").read_text()
     piece_placements = 0
     for item, excerpt in zip(manifest, excerpts):
@@ -448,7 +456,7 @@ def main():
                         assert 0 <= int(query["t"][0].rstrip("s")) < duration, link
                         video_times += 1
                 continue
-            rel, _, anchor = link.partition("#")
+            rel, anchor = urlparse(link).path, urlparse(link).fragment
             target = (path.parent / unquote(rel)).resolve() if rel else path
             assert target.exists(), (path, link)
             if anchor and target.suffix == ".md":

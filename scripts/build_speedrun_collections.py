@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Check the full games against the results report and package one PGN per run."""
+
+import argparse
+from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+
+import chess.pgn
+
+from build_speedrun_results import read_data
+
+ROOT = Path(__file__).resolve().parents[1]
+PGN = ROOT / "pgn"
+ARCHIVE = PGN / "chessbrah-speedruns.zip"
+
+# Explicit selection keeps exercises and thematic subsets out of the download.
+COLLECTIONS = {
+    "Building Habits V1": "building-habits-v1",
+    "Building Habits V2": "building-habits-v2",
+    "English": "english-opening",
+    "Eric’s 1.e4": "eric-e4",
+    "Eric’s Caro-Kann": "eric-caro-kann",
+    "French Defense": "french-defense",
+    "King’s Indian Attack": "kings-indian-attack",
+    "King’s Indian Defense": "kings-indian-defense",
+    "London System": "london-system",
+    "Philidor as Black": "philidor-black",
+    "Philidor as White": "philidor-white",
+    "Polish / Orangutan": "polish-opening",
+    "Queen’s Gambit": "queens-gambit",
+    "Stonewall as Black": "stonewall-defense",
+    "Stonewall as White": "stonewall-attack",
+    "Taimanov V1": "taimanov-v1",
+    "Taimanov V2": "taimanov-v2",
+}
+
+
+def check_game(game, row):
+    where = row["collection"], row["game"]
+    assert game and not game.errors, where
+    h = game.headers
+    side = row["side"]
+    other = "Black" if side == "White" else "White"
+    opponent = row["opponent"]
+    # The Chess.com archive has the newer username for the third filmed game.
+    if where == ("Taimanov V1", "3") and opponent == "BiShoP_BeBoP":
+        opponent = "PawnStopsCastle"
+    assert h[side].casefold() == row["runner"].casefold(), where
+    assert h[other].casefold() == opponent.casefold(), where
+    assert h["Date"].replace(".", "-") == row["date"], where
+    assert h[side + "Elo"] == row["rating"], where
+    expected = {"D": "1/2-1/2", "W": "1-0", "L": "0-1"}
+    if side == "Black":
+        expected["W"], expected["L"] = expected["L"], expected["W"]
+    assert h["Result"] == expected[row["outcome"]], where
+    moves = tuple(game.mainline_moves())
+    assert moves and game.board() == chess.Board(), where
+    return h["Date"], h["White"].casefold(), h["Black"].casefold(), moves
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Verify without writing")
+    args = parser.parse_args()
+    runs, _ = read_data()
+    assert runs.keys() == COLLECTIONS.keys()
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    files, seen = [], set()
+    for name, slug in COLLECTIONS.items():
+        path = PGN / f"{slug}-games.pgn"
+        files.append(path)
+        assert (
+            f"| {name} | {len(runs[name])} | [Download PGN](pgn/{path.name}?raw=1)"
+            in readme
+        ), name
+        with path.open(encoding="utf-8-sig") as stream:
+            for row in runs[name]:
+                key = check_game(chess.pgn.read_game(stream), row)
+                assert key not in seen, (name, row["game"])
+                seen.add(key)
+            assert chess.pgn.read_game(stream) is None, name
+    assert len(seen) == 2765
+    if not args.check:
+        with ZipFile(ARCHIVE, "w") as archive:
+            for path in files:
+                archive.writestr(
+                    ZipInfo(path.name), path.read_bytes(), ZIP_DEFLATED, compresslevel=9
+                )
+    with ZipFile(ARCHIVE) as archive:
+        assert archive.namelist() == [path.name for path in files]
+        for path in files:
+            assert archive.read(path.name) == path.read_bytes(), path
+    print(f"Verified {len(seen):,} games in {len(files)} PGNs and {ARCHIVE.name}.")
+
+
+if __name__ == "__main__":
+    main()

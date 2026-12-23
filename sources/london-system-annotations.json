@@ -1,0 +1,2742 @@
+{
+  "https://www.chess.com/game/live/50356815043": {
+    "8": {
+      "comment": "Aman says that we don't need to fear this move as there is no way they can get our bishop by force in this position."
+    },
+    "9 h7h6 g5h4 g6g5 d1h5 g5h4 h5h4": {
+      "comment": "drops a pawn."
+    },
+    "7 d7d6 h2h3": {
+      "comment": "often played in reponse to d6 to prevent the oppoonet from being able to take our bishop."
+    },
+    "7 d7d6 h2h3 f6h5 f4h2": {
+      "comment": "giving our bishop an escape square."
+    },
+    "6 g1f3 f6h5 f4g5 h7h6 g5h4 g6g5 h4g3 h5g3": {
+      "comment": "if our knight is on f3 it's a different story."
+    },
+    "6 h2h3": {
+      "comment": "we don't really need to play h3 here unless our oppoent is castled or especially if the have played d6. (d6 takes away the e5 square from our bishop)"
+    }
+  },
+  "https://www.chess.com/game/live/50357446737": {
+    "5": {
+      "comment": "against the symmetrical London Aman likes to play this. Qd3 to attack the b7 pawn is a follow up idea.",
+      "arrows": [
+        "Rb7",
+        "Gd1b3",
+        "Gb3b7"
+      ]
+    },
+    "7": {
+      "comment": "aiming to play e4 and take the full center",
+      "arrows": [
+        "Ge4",
+        "Ge2e4"
+      ]
+    },
+    "9": {
+      "comment": "winning tempi"
+    },
+    "12": {
+      "nags": [
+        4
+      ]
+    },
+    "13": {
+      "nags": [
+        1
+      ]
+    },
+    "21": {
+      "comment": "Analysis after the game. 11...Kxd8 12. O-O-O+ Aman had this premoved."
+    },
+    "13 c7c6 a4b4 e7e5": {
+      "comment": "this was better for black."
+    },
+    "7 g8f6 e2e3 b8d7 f1c4": {
+      "comment": "we have this if our opponent prevents e4"
+    },
+    "4 e2e3 e7e6 c2c3 c7c6": {
+      "comment": "if we just auto pilot and end up here we have no advantage"
+    }
+  },
+  "https://www.chess.com/game/live/50359745849": {
+    "20 a2a4": {
+      "comment": "Here Aman mentions a4 is also a great move especially if our opponent has played b5. These is a common idea in the London."
+    }
+  },
+  "https://www.chess.com/game/live/50359856813": {
+    "5": {
+      "comment": "almost always our 3rd move."
+    },
+    "7": {
+      "comment": "Nd2 also an option. Here we allow Bxf4."
+    },
+    "10": {
+      "comment": "doesn't make much sense here as a) we can play Bxd6, leaving the knight on the edge of the board looking silly, and b) we can just play Be5"
+    },
+    "13": {
+      "comment": "compare our knighs. Also discovering an attack with the queen."
+    },
+    "23": {
+      "comment": "pushing Harry. Nf3 with Ng5 ideas also strong here."
+    },
+    "11 f7f6 e5d6 c7d6 g2g4": {
+      "comment": "wins the knight"
+    }
+  },
+  "https://www.chess.com/game/live/50360462541": {
+    "4": {
+      "comment": "an inaccuracy. Prevents the opponent playing c5 or c6 to support their d pawn. This will become important later this game."
+    },
+    "7": {
+      "comment": "When we see the bishop come out like this, it is often our cue to play c4"
+    },
+    "10": {
+      "comment": "Now Nb4 is threatened."
+    },
+    "11": {
+      "comment": "Preventing Nb4"
+    },
+    "15": {
+      "comment": "according to Aman, a common idea when the opponent's knight is on c6."
+    },
+    "17": {
+      "comment": "removing a defender of the d pawn"
+    },
+    "21": {
+      "comment": "cashing in on that central pressure."
+    },
+    "23": {
+      "comment": "Getting away from the discovered attacks."
+    },
+    "25": {
+      "comment": "Offering a trade, since we are up a pawn."
+    },
+    "28": {
+      "comment": "walks into a fork",
+      "nags": [
+        4
+      ]
+    },
+    "29": {
+      "nags": [
+        1
+      ]
+    },
+    "34": {
+      "nags": [
+        4
+      ]
+    },
+    "37": {
+      "comment": "looking for trades"
+    },
+    "38 d1b3 g8h8 b3b7": {
+      "comment": "this was here, but why chase pawns at this point?"
+    },
+    "14 f4d6 d8d6": {
+      "comment": "This would also be fine. Trade, develop and castle.",
+      "arrows": [
+        "Ga1c1",
+        "Gf1e2"
+      ]
+    },
+    "10 g1f3 c6b4 d1a4 c7c6": {
+      "comment": "And black is better."
+    },
+    "7 c6b4 d1a4": {
+      "comment": "Nb4 looking for Nc2 not a threat here because we always have this check."
+    }
+  },
+  "https://www.chess.com/game/live/50361554577": {
+    "5": {
+      "comment": "expecting the opponent to play g6"
+    },
+    "7": {
+      "comment": "seems to be somewhat of a useful waiting move, giving the bishop an escape square (d6 takes e5 away from it) and allowing the opponent to play e5."
+    },
+    "11": {
+      "comment": "planning simple development and castles.",
+      "arrows": [
+        "Gg1f3",
+        "Gf1e2"
+      ]
+    },
+    "12": {
+      "comment": "woh! serious move. Almost looks like a mouseslip!",
+      "nags": [
+        6
+      ]
+    },
+    "13": {
+      "comment": "let's play a move we need to play anyway, keep it solid, and see more of our opponent's surprising idea unfold."
+    },
+    "17": {
+      "comment": "heading to g3. Want to hit that bishop and control the light squares.",
+      "arrows": [
+        "Rf5",
+        "Ge2g3",
+        "Gg3f5"
+      ]
+    },
+    "19": {
+      "comment": "headed for the e3 square.",
+      "arrows": [
+        "Ga3c2",
+        "Gc2e3"
+      ]
+    },
+    "25": {
+      "comment": "giving us the bishop pair"
+    },
+    "27": {
+      "comment": "Again the a4 move"
+    },
+    "8 d4e5 d6e5 f4h2": {}
+  },
+  "https://www.chess.com/game/live/50363951779": {
+    "7": {
+      "comment": "escape square for the bishop. often played early if our opponent has played d6"
+    },
+    "11": {
+      "comment": "if there's no tension in the middle, play c4, not c3. We take space, and our knight is better coming to c3 than being on d2."
+    },
+    "15": {
+      "comment": "One of the reasons we play Be2 here and not Bd3 is that Bd3 would risk e5 with tempo on the bishop and then e4 and a fork of knight and bishop in many lines. It's another reason we want to get our DSB tucked away in many lines, to avoid our opponent being able to push the e pawn with tempo. Aman explains that if the opponent plays d5 then Bd3 is more playable. Also, with the pawn on d6 the white squared long diagonal is open, often with a bishop on it, so having our LSB able to add support to the knight is good."
+    },
+    "17": {
+      "comment": "tucking our bishop out of harms way. In the post game analysis Aman explains that we're not forced to do this by the threat of e5. But we are doing it because a) we want our bishop here anyway b) when e5 finally comes we want maximum flexibility in how we can respond to it. Sure, we may play dxe5. But we also want to retain the option to be able to play, for example, d5."
+    },
+    "18": {
+      "comment": "drops a pawn",
+      "nags": [
+        2
+      ]
+    },
+    "26 e5c7 e7b4": {
+      "comment": "\"free\" pawn was there but do we really want to deal with this?"
+    },
+    "20 f3e5 c6g2": {
+      "comment": "Nxe5 drops this pawn"
+    },
+    "15 b8d7 d4d5": {
+      "comment": "would have trapped the piece"
+    }
+  },
+  "https://www.chess.com/game/live/50365144541": {
+    "4": {
+      "comment": "Symmetrical London. Think c4."
+    },
+    "5": {
+      "comment": "very quickly develop the queenside pieces, with Qd3 ideas.",
+      "nags": [
+        1
+      ]
+    },
+    "9": {
+      "comment": "Not wasting time with e3. The London is not about being a robot. Let's make threats!"
+    },
+    "10": {
+      "comment": "We want to see this"
+    },
+    "11": {
+      "comment": "Nb5 a little premature. Playing this to open up our LSB. If we can get it to b5 with a check that will be strong.",
+      "arrows": [
+        "Rd5",
+        "Rb5",
+        "Gc4d5",
+        "Gf1b5"
+      ]
+    },
+    "22": {
+      "comment": "with ideas to target this weakness",
+      "arrows": [
+        "Rd5",
+        "Gg1e2",
+        "Ge2f4",
+        "Gf4d5",
+        "Gc3d5",
+        "Gb3d5"
+      ]
+    },
+    "23": {
+      "comment": "not sure why he immediatly abandons that plan. Engine likes this too."
+    },
+    "25": {
+      "comment": "Declining the free pawn again"
+    },
+    "36": {
+      "comment": "push em baby",
+      "arrows": [
+        "Gd4",
+        "Ge3",
+        "Ge3e8",
+        "Gd4d8"
+      ]
+    },
+    "34 e1d1 h7h5 d5b6 d7c7 b6c8 h8c8": {
+      "comment": "This was maybe on but it's kind of hope chess"
+    },
+    "24 b3b6": {
+      "comment": "This was here. Yasser would have taken it."
+    },
+    "20 c6d5 f6d5 b3d5": {
+      "comment": "Aman considered this but didn't think it was worth to trade the bishop for the knight even to win a pawn."
+    },
+    "17 c6b5 b8g3": {
+      "comment": "Aman was planning to bring the bishop straight back in this line",
+      "arrows": [
+        "Rb5",
+        "Gc3b5",
+        "Gb5c7"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50366947239": {
+    "11": {
+      "comment": "Putting the bishop on d3 when the opponent has played d5"
+    },
+    "19": {
+      "comment": "Opponent has wasted time with c4 and the knight moves--it's time for e4. Let's blow open this position."
+    },
+    "27": {
+      "comment": "Aman says he often plays the bishop here with the knight on h5"
+    },
+    "34": {
+      "comment": "A lot of pressure on that weak pawn.",
+      "arrows": [
+        "Re6",
+        "Gh5g4",
+        "Gg4e6",
+        "Ge1e6",
+        "Gd1e2",
+        "Ge2e6"
+      ]
+    },
+    "27 c6e5 e1e5": {
+      "comment": "on Nxe5 we had this fork."
+    },
+    "19 d5e4 d2e4 f7f5 e4d6": {
+      "comment": "Would have been a nice way to win."
+    },
+    "5 f8d6 g1f3 d6f4 e3f4": {
+      "comment": "On Be6 Aman was planning to lave the f4 bishop to be taken."
+    }
+  },
+  "https://www.chess.com/game/live/50367004941": {
+    "5": {
+      "comment": "important and thematic move",
+      "nags": [
+        1
+      ]
+    },
+    "7": {
+      "comment": "Preparing e4"
+    },
+    "12": {
+      "comment": "threatens our e pawn.",
+      "arrows": [
+        "Re4",
+        "Rg6e4",
+        "Rb4e1"
+      ]
+    },
+    "13": {
+      "comment": "defending the e pawn"
+    },
+    "23": {
+      "comment": "Can't defend the knight"
+    },
+    "26": {
+      "comment": "cracking under the pressure.",
+      "nags": [
+        4
+      ]
+    },
+    "12 d1a4 b8c6": {
+      "comment": "doesn't win the bishop"
+    }
+  },
+  "https://www.chess.com/game/live/50367534285": {
+    "4": {
+      "comment": "\"He's a g6er\""
+    },
+    "5": {
+      "comment": "he autopilots, we autopilot"
+    },
+    "7": {
+      "comment": "just two systematic guys setting themselves up."
+    },
+    "9": {
+      "comment": "we have time to play it."
+    },
+    "13": {
+      "comment": "we know e5 is coming at some point. We are getting way out of the way in advance."
+    },
+    "15": {
+      "comment": "Be2 against d6"
+    },
+    "19": {
+      "comment": "\"this is the way you should always take back\" In this particular position, with the knight on a6, cxd4 might be ok, but almost always we should be taking exd4, so let's be consistent."
+    },
+    "21": {
+      "comment": "Rook always belongs on e1"
+    },
+    "23": {
+      "comment": "with a pawn push ideas",
+      "arrows": [
+        "Ga2a4",
+        "Ga4a5",
+        "Gd2c4"
+      ]
+    },
+    "24": {
+      "comment": "seems premature",
+      "nags": [
+        2
+      ]
+    },
+    "27": {
+      "comment": "take with the knight which comes with another threat.",
+      "arrows": [
+        "Rf7",
+        "Ge5f7"
+      ]
+    },
+    "31": {
+      "comment": "Aman confirmed he had this escape square before taking the pawn",
+      "arrows": [
+        "Re8",
+        "Rd7",
+        "Gd6e8",
+        "Ge2b5",
+        "Ge2g4",
+        "Gg4d7",
+        "Gb5d7"
+      ]
+    },
+    "14 f1a6": {
+      "comment": "We're not tempted by this. His knight sucks on a6"
+    }
+  },
+  "https://www.chess.com/game/live/50804401939": {
+    "6": {
+      "comment": "We're not all that concerned about g5 as we have Bg3. Our opponet appears to be wasting time.",
+      "arrows": [
+        "Gg3",
+        "Rg7g5",
+        "Gf4g3"
+      ]
+    },
+    "7": {
+      "comment": "If our opponent is going to waste time on the side of the board we want to strike at the center with an aggressive c3",
+      "arrows": [
+        "Gb1c3",
+        "Gg1f3"
+      ]
+    },
+    "14": {
+      "comment": "Our opponent ends up with an IQP",
+      "arrows": [
+        "Rd5"
+      ]
+    },
+    "17": {
+      "comment": "Seems anywhere is ok for the bishop according to the engine. Aman doesn't explain why e2 here."
+    },
+    "28": {
+      "arrows": [
+        "Rb2",
+        "Rf6b2"
+      ]
+    },
+    "31": {
+      "comment": "with plans to pressure the weak c pawn",
+      "arrows": [
+        "Rc6",
+        "Gd1e2",
+        "Gf1c1",
+        "Gc1c6"
+      ]
+    },
+    "39": {
+      "comment": "habits",
+      "nags": [
+        3
+      ]
+    },
+    "41": {
+      "comment": "freeing up the queen and bishop from defensive duties."
+    },
+    "43": {
+      "comment": "taking advantage of the pin",
+      "arrows": [
+        "Rc8",
+        "Gc2c8"
+      ]
+    },
+    "46": {
+      "nags": [
+        4
+      ]
+    },
+    "28 f4d6 f6d6 d5f7 g8f7 d1d6": {
+      "comment": "if we were playing hope chess"
+    },
+    "28 f4d6 f8d8": {
+      "comment": "problem is he doesn't have to take",
+      "arrows": [
+        "Rd6",
+        "Rf6d6",
+        "Rd8d6"
+      ]
+    },
+    "19 d5d4 c3a4": {
+      "comment": "d4 can always be met with Na4 and you save your bishop and drop a pawn or are forced to excange bishop for knight."
+    }
+  },
+  "https://www.chess.com/game/live/50805520883": {
+    "4": {
+      "comment": "blocking the LSB"
+    },
+    "8": {
+      "comment": "\"Doesn't look right\""
+    },
+    "9": {
+      "comment": "Sticking to the basics"
+    },
+    "11": {
+      "comment": "forced to take cxd4 as we don't want to leave our bishop hanging."
+    },
+    "15": {
+      "comment": "notice the queen is running out of safe squares.",
+      "arrows": [
+        "Re5",
+        "Rf5",
+        "Rg5",
+        "Rg6",
+        "Gd3g6",
+        "Gf4e5",
+        "Gf4g5"
+      ]
+    },
+    "27": {
+      "comment": "forking mate and the knight",
+      "arrows": [
+        "Rd8",
+        "Ra5",
+        "Gd5d8",
+        "Gd5a5"
+      ]
+    },
+    "28": {
+      "nags": [
+        1
+      ]
+    },
+    "20 d3f5 e6f5 f3d5": {
+      "comment": "This was an option"
+    },
+    "14 f1b5": {
+      "comment": "this was also playable"
+    },
+    "10 e3d4 f6f4": {
+      "comment": "exd4 here drops the bishop"
+    },
+    "10 f4e5 f6d8 e3d4": {
+      "comment": "might have been an idea"
+    },
+    "8 f4b8 a8b8 d1a4 c8d7 a4a7": {
+      "comment": "This was playable"
+    }
+  },
+  "https://www.chess.com/game/live/50805601451": {
+    "5": {
+      "comment": "pretty much always our 3rd move unless our opponent plays Bf5"
+    },
+    "7": {
+      "comment": "There's no c6 or c5. When we see the knight on c6 it is usually a cue to play c4. If people go for c5 themselves we would play c3."
+    },
+    "11": {
+      "comment": "after playing c4 we pretty much always put our knight on c3 and not d2."
+    },
+    "15": {
+      "comment": "Very common in the London."
+    },
+    "16": {
+      "comment": "Seems our opponent want e5",
+      "arrows": [
+        "Re5",
+        "Re6e5"
+      ]
+    },
+    "17": {
+      "comment": "Developing and stopping e5",
+      "arrows": [
+        "Ge5",
+        "Gf3e5",
+        "Gd4e5"
+      ]
+    },
+    "18": {
+      "comment": "Opponent looking to long castle?"
+    },
+    "20": {
+      "comment": "Rook lined up with the king...."
+    },
+    "21": {
+      "comment": "taking b4 away from our opponent",
+      "arrows": [
+        "Rb4",
+        "Rc6b4",
+        "Re7b4"
+      ]
+    },
+    "22": {
+      "comment": "we love to see this move"
+    },
+    "24": {
+      "comment": "A great move to see. We are sacing the bishop."
+    },
+    "28": {
+      "comment": "saved his knight, but it's mate in 1...."
+    },
+    "12 g1f3 d6f4 e3f4": {
+      "comment": "Here we don't want to allow Bxf4 because we end up with an IQP. This is playable, but it's not really what we are going for in this speed run.",
+      "arrows": [
+        "Rd4"
+      ]
+    },
+    "3 c8f5": {},
+    "3 g8f6": {},
+    "3 e7e6": {},
+    "3 c7c5 e2e3 b8c6 c2c3": {},
+    "3 c7c5 e2e3 d8b6 b1c3 c5d4 e3d4 g8f6 c3b5 b8a6 c2c3 c8d7 a2a4 e7e6 g1f3 f6h5 a4a5 b6d8 b5d6 f8d6 f4d6 d7c6 d6a3 h5f6 f3e5 d8c7 f1d3 f6d7 e5c6 c7c6 e1g1 a6c7": {}
+  },
+  "https://www.chess.com/game/live/50806202867": {
+    "7": {
+      "comment": "we have to punish Nc6",
+      "nags": [
+        1
+      ]
+    },
+    "19": {
+      "comment": "Bg3 was also playable but here we can take use the pin."
+    },
+    "22": {
+      "comment": "happy to see this."
+    },
+    "29": {
+      "comment": "with Bd3 and Rd1 ideas.",
+      "arrows": [
+        "Gd1",
+        "Gd3",
+        "Gc4d3",
+        "Gf1d1"
+      ]
+    },
+    "31": {
+      "comment": "Opponent has probably expanded too much on the king side. Looking to punish that with some active play."
+    },
+    "32": {
+      "arrows": [
+        "Ga2a3",
+        "Gc4a2",
+        "Gd2b3",
+        "Gb3c5"
+      ]
+    },
+    "33": {
+      "comment": "a3, Nb3 headed to c5 were also ideas"
+    },
+    "37": {
+      "comment": "headed to c5",
+      "arrows": [
+        "Gc5",
+        "Ge4c5"
+      ]
+    },
+    "41": {
+      "comment": "preventing the king from running back. Ne4+ ideas.",
+      "arrows": [
+        "Rg7",
+        "Ge4",
+        "Rf6",
+        "Gd2e4"
+      ]
+    },
+    "49": {
+      "comment": "removing the defender of the d4 pawn",
+      "nags": [
+        3
+      ]
+    },
+    "24 f2g3": {
+      "comment": "This is also an option. Maybe it's good for white. But Aman thinks it's too fancy and suggests sticking ot taking towards the center here."
+    },
+    "17 b4c3 b2c3 f6d5": {
+      "comment": "This would be a little annoying."
+    },
+    "13 c6b4 e1g1": {
+      "comment": "On Nb4 now we would just castle"
+    },
+    "7 c6b4 d1a4 b4c6": {
+      "comment": "on Nb4, Qa4+"
+    }
+  },
+  "https://www.chess.com/game/live/50807388857": {
+    "5": {
+      "comment": "high t",
+      "nags": [
+        1
+      ]
+    },
+    "7": {
+      "comment": "supporting e4"
+    },
+    "9": {
+      "comment": "staying principled."
+    },
+    "11": {
+      "comment": "big energy"
+    },
+    "15": {
+      "comment": "Playing high t stuff. During the live stream Aman was playing for 20 subs if he could win within 20 moves which might explain the approach here."
+    },
+    "19": {
+      "comment": "Gets out of the pin and connects the rooks"
+    },
+    "21": {
+      "comment": "trying to open things up"
+    },
+    "26": {
+      "comment": "our opponent is not playing ball"
+    },
+    "29": {
+      "comment": "Our LSB is very strong. Kd2 ideas to discover an attack on the h pawn.",
+      "arrows": [
+        "Gd3",
+        "Rh5",
+        "Gd3h7",
+        "Ge2d2",
+        "Gd1h5"
+      ]
+    },
+    "33": {
+      "arrows": [
+        "Rg6",
+        "Gb1g6"
+      ]
+    },
+    "34": {
+      "nags": [
+        4
+      ]
+    },
+    "43": {
+      "comment": "Not quite 20 moves but still impressive."
+    },
+    "33 g6e7 d3h7 g8h8 g5g6 b7b6 h1h5 a7a5 h7g8 h8g8 h5h8 g8h8 b1h1 h8g8 h1h7": {
+      "comment": "Aman was planning something like this if the opponent had moved the knight."
+    },
+    "32 h1h5 g6f4 g3f4 e8h5 e2e1": {
+      "comment": "We can't take the pawn."
+    },
+    "8 d1b3 d8b6 c4c5 b6b3 a2b3": {
+      "comment": "Aman wanted to play this.",
+      "arrows": [
+        "Ra7",
+        "Rc6",
+        "Rb8",
+        "Gb3b4",
+        "Gb4b5",
+        "Ga1a7",
+        "Gf4b8"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50808580727": {
+    "3": {
+      "comment": "we're not trying to force the London"
+    },
+    "4": {
+      "nags": [
+        6
+      ]
+    },
+    "7": {
+      "nags": [
+        6
+      ]
+    },
+    "12": {
+      "nags": [
+        2
+      ]
+    },
+    "24": {
+      "comment": "a bit annoying."
+    },
+    "30": {
+      "comment": "our opponent continues to be annoying. Nf5 an idea but Aman wants to \"connect it with something\".",
+      "arrows": [
+        "Rf5",
+        "Gh4f5"
+      ]
+    },
+    "35": {
+      "comment": "pin it to win it."
+    },
+    "36": {
+      "nags": [
+        6
+      ]
+    },
+    "45": {
+      "nags": [
+        5
+      ]
+    },
+    "35 d6f6 a1e1 e5f7 d5d6 e8e4 d6d7 f6e6 h4f3 e6d5 e1e4": {},
+    "35 d6d5 a1d1": {
+      "comment": "Aman planned this on Qxd5"
+    },
+    "24 d5b7 d6d1 f1d1 a8a7 b7e4": {
+      "comment": "taking pawns trades queens. Once again Aman seems to have some bet with the chat on winning quickly so he doesn't want to do that."
+    },
+    "23 b8c6 d5f7 f8f7 d1d6": {
+      "comment": "hoping for this"
+    },
+    "15 d8c7 d1d6 c7c4 e5f6": {
+      "comment": "Now it works."
+    },
+    "12 e4e5 d8c7 e5d6 c7c4": {
+      "comment": "opponent had this so it's not really a fork. Aman didn't explain why he didn't play it though other than that \"it was a little bit tricky\"."
+    },
+    "11 d6b4 d1d3 b4c3 b2c3 e6d5 e4d5 d7d6 d3e3 d8e7": {},
+    "6 e4e5 f6g8 g1f3 d7d6 f1c4 d6e5 f3e5 g7g6 b1c3 f8g7": {},
+    "3 g8f6": {},
+    "1 d7d6": {}
+  },
+  "https://www.chess.com/game/live/50810940367": {
+    "6": {
+      "comment": "Is our opponet trying to trap our bishop?",
+      "arrows": [
+        "Rg7g5",
+        "Gf4g3",
+        "Rh5h4"
+      ]
+    },
+    "7": {
+      "comment": "A good, normal move"
+    },
+    "9": {
+      "comment": "If people are going to waste time, we will hit them with c4, Nc3"
+    },
+    "10": {
+      "comment": "Now this is a threat.",
+      "arrows": [
+        "Rg7g5"
+      ]
+    },
+    "11": {
+      "comment": "preparing an escape square",
+      "arrows": [
+        "Gh2",
+        "Gf4h2"
+      ]
+    },
+    "15": {
+      "comment": "stopping d5 and cramping the opponent's position."
+    },
+    "17": {
+      "comment": "simple development"
+    },
+    "19": {
+      "comment": "expecting ...Bb7"
+    },
+    "20": {
+      "comment": "a surprising move. Our opponent has zero claims on the center.",
+      "arrows": [
+        "Gf3e5",
+        "Rd7d6",
+        "Gd1e2",
+        "Ge1b1",
+        "Gh2e5"
+      ]
+    },
+    "22": {
+      "comment": "gets met with d6. initially ruled out by Aman for this reason but now played with a plan. We do have checks but the king escapes.",
+      "arrows": [
+        "Re8",
+        "Rf8",
+        "Gd1a4",
+        "Ge5d7",
+        "Re8f8",
+        "Rf8g7"
+      ]
+    },
+    "23": {
+      "comment": "Going back and asking our opponent what he's going to do here. Keep an eye on the open diagonal to the king.",
+      "arrows": [
+        "Ga4e8"
+      ]
+    },
+    "31": {
+      "comment": "Likely Aman saw this sequence. Hence provoking d6 to open up the diagonal to the king."
+    },
+    "38 c3d5": {
+      "comment": "This was actually stronger according to the engine."
+    },
+    "16 d1d4": {
+      "comment": "was also an idea"
+    },
+    "10 a2a3 g7g5 f4e5 f7f6": {
+      "comment": "trapping the bishop"
+    },
+    "4 e2e4": {
+      "comment": "Aman was tempted to play e4 in response to the time-wasting h6"
+    }
+  },
+  "https://www.chess.com/game/live/50812746695": {
+    "5": {
+      "comment": "in the post game Aman said this was maybe an inaccuracy."
+    },
+    "6": {
+      "comment": "Seems like a particularly anti London move, although rare according to Aman.",
+      "arrows": [
+        "Rb2",
+        "Rb6b2"
+      ]
+    },
+    "7": {
+      "comment": "We deal with it by simply sliding the queen across."
+    },
+    "8": {
+      "comment": "Again, targeting the weak features of the London."
+    },
+    "9": {
+      "comment": "Forced. A win for our opponent. Black is slightly better here according to the engine. Our opponent premoves the rook recapture. This isn't his first rodeo."
+    },
+    "17": {
+      "comment": "There's no central tension and our opponent is not well coordinated. We take advantage by playing the more ambitious c4."
+    },
+    "27": {
+      "comment": "what's the idea?"
+    },
+    "31": {
+      "comment": "Here Aman commented that \"we can't really stop e5 so we're just going to have to deal with it\".",
+      "arrows": [
+        "Re5",
+        "Re7e5"
+      ]
+    },
+    "38": {
+      "comment": "weakening the e5 square",
+      "arrows": [
+        "Ge5",
+        "Gf3e5"
+      ]
+    },
+    "41": {
+      "comment": "targeting the weak pawn",
+      "arrows": [
+        "Rc6",
+        "Ga6c6",
+        "Ge5c6"
+      ]
+    },
+    "52": {
+      "arrows": [
+        "Gc5"
+      ]
+    },
+    "53": {
+      "comment": "And just like that we are two pawns up."
+    },
+    "55": {
+      "comment": "push em baby",
+      "arrows": [
+        "Gc5c6",
+        "Gc6c7",
+        "Gc7c8"
+      ]
+    },
+    "76": {
+      "comment": "the power of passed pawns."
+    },
+    "31 e7e5 f3e5": {},
+    "31 f8e8": {
+      "comment": "Maybe he meant if our opponent insists on it, like this."
+    },
+    "31 f8e8 e2d3 e7e5 f3e5 e8e5 d4e5 c7e5": {
+      "comment": "Engine thinks this is much better for white."
+    },
+    "31 f8e8 e2d3 f6d7 f1b1 e7e5": {
+      "comment": "black needs to prepare before playing it."
+    },
+    "28 c1a3": {
+      "comment": "Aman said he should have played this before bxc6"
+    },
+    "21 d6c5 c3a4": {
+      "comment": "On takes, Nf4 was the idea."
+    },
+    "8 f4g5 b6a5 b1d2 a5g5": {
+      "comment": "Trying to save the bishop walks into this."
+    },
+    "4 g1f3": {
+      "comment": "maybe Nf3 was more flexible as we can retreat our bishop to d2, for example. The problem is that our opponent can draw our queen away from defense of the h5 square and force a trade for our bishop.",
+      "arrows": [
+        "Rd8b6",
+        "Rb6b2",
+        "Gd1c1",
+        "Rf6h5"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50813356935": {
+    "5": {
+      "comment": "sticking to our set up for this speedrun"
+    },
+    "7": {
+      "comment": "In reponse to h6, an early h3. Remember d6 takes away e5 for our bishop.",
+      "arrows": [
+        "Rd6",
+        "Gf4",
+        "Rd6e5",
+        "Gf4h2",
+        "Rf6h5"
+      ]
+    },
+    "9": {
+      "comment": "Normal developing move."
+    },
+    "11": {
+      "comment": "No central tension and this kind of structure provokes c4 from Aman. It seems our opponent is playing a hippo so we need the space.",
+      "arrows": [
+        "Rb6",
+        "Rc7",
+        "Rd6"
+      ]
+    },
+    "16": {
+      "comment": "our opponent seems to want e5",
+      "arrows": [
+        "Re6",
+        "Re6e5"
+      ]
+    },
+    "17": {
+      "comment": "An annoying threat for our opponent to deal with.",
+      "arrows": [
+        "Gb5",
+        "Rc7",
+        "Ra8",
+        "Re8",
+        "Gb5c7",
+        "Gc7e8",
+        "Gc7a8"
+      ]
+    },
+    "25": {
+      "comment": "targeting the weak pawn.",
+      "arrows": [
+        "Ga4",
+        "Ra7",
+        "Ga4a7"
+      ]
+    },
+    "27": {
+      "comment": "stopping Bg7 indirectly.",
+      "arrows": [
+        "Ga3",
+        "Rd6",
+        "Ga3d6",
+        "Rf8g7",
+        "Gh2d6"
+      ]
+    },
+    "32": {
+      "comment": "tricky.",
+      "arrows": [
+        "Rf8",
+        "Rf8a3"
+      ]
+    },
+    "44": {
+      "comment": "We have ideas to mate Bd6# but we need support from queen or pawn.",
+      "arrows": [
+        "Ga5c7",
+        "Gh2d6",
+        "Gc4c5"
+      ]
+    },
+    "48": {
+      "comment": "He's dead lost, but a nice move from our opponent.",
+      "nags": [
+        1
+      ]
+    },
+    "55": {
+      "comment": "In the end, our opponent's king is betrayed by his own queen and pawn.",
+      "arrows": [
+        "Re8",
+        "Re6"
+      ]
+    },
+    "4 b1c3": {
+      "comment": "Aman mentioned there are some lines like this.",
+      "arrows": [
+        "Ge2",
+        "Ge2e4"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50813944043": {
+    "7": {
+      "comment": "c5 isn't coming (with the knight on c6). So it's time to play c4.",
+      "nags": [
+        1
+      ]
+    },
+    "29": {
+      "comment": "Here Aman allows Nc2+ it takes our opponent two moves and takes their knight offsides. Meanwhile he develops his g1 knight into the game."
+    },
+    "34": {
+      "comment": "our opponent defending well."
+    },
+    "61": {
+      "comment": "Seems Aman is missing the backwards knight move. Under time pressure and also a raid of 3000 in the chat seemed to overload him a bit.",
+      "nags": [
+        4
+      ]
+    },
+    "65": {
+      "comment": "And again",
+      "nags": [
+        4
+      ]
+    },
+    "61 a1b3 a2b3 d6c5 d4c5": {
+      "comment": "white is losing here!"
+    },
+    "53 f6d5 c5d6": {
+      "comment": "Aman seemed to be expecting Nxd5"
+    },
+    "27 a6b5 c3b5 d6e6 b5c7 e6d6 c7b5 d6e6 g1f3 d8a5 b5c3 c8d7 f3g5 e6d6 h6f6 f8f6 g7f6 d6c7 g5f7": {},
+    "12 d5c6": {
+      "comment": "Aman was tempted to take the knight but didn't want to give his opponent the bishop pair."
+    },
+    "12 d5c6 g3d6 c6b7 c8b7": {},
+    "6 g1f3": {},
+    "5 c8f5": {},
+    "5 g8f6 g1f3": {},
+    "3 c8f5 c2c4": {}
+  },
+  "https://www.chess.com/game/live/50876998567": {
+    "7": {
+      "comment": "in the post game analysis Aman talks about the importance of queen side development against this set up from our opponent. Qb6 is coming and will pressure the b2 pawn. If we are playing Nf3 here we are losing time and exposing our self to queenside pressure which we will struggle to deal with. so c3 and Nd2 are priority here over moves on the kingside.",
+      "arrows": [
+        "Rb6",
+        "Rb2",
+        "Rd8b6",
+        "Rb6b2"
+      ]
+    },
+    "9": {
+      "comment": "Here Aman points out that the knight i snot on f6 and that our opponent \"might get carried\" away and play c4. However the engine likes c4 so not sure what Aman was seeing. In the post game analysis Aman explains that we, in general, always want to meet Qb6 with Qb3, hence why playing c3 was so important.",
+      "arrows": [
+        "Gf6",
+        "Rc5",
+        "Rc5c4"
+      ]
+    },
+    "10": {
+      "comment": "now this is a threat according to Aman",
+      "arrows": [
+        "Rc5",
+        "Rc5c4"
+      ]
+    },
+    "11": {
+      "comment": "Here Aman says when the opponet attacks early with the queen on the queenside like this we want to prioritize queenside development hence Nd2"
+    },
+    "12": {
+      "comment": "threatening c4 and indirectly our b pawn",
+      "arrows": [
+        "Rc2",
+        "Rb2",
+        "Rc5c4",
+        "Rf5c2",
+        "Rb6b2"
+      ]
+    },
+    "13": {
+      "comment": "so we take to stop c4"
+    },
+    "16": {
+      "comment": "this is pretty forced. Discovering an attack on the pawn wit tempo. If our opponent doesn't play this we would play b4 and keep our c5 pawn.",
+      "arrows": [
+        "Rc5",
+        "Rf8c5",
+        "Re5f4"
+      ]
+    },
+    "21": {
+      "comment": "threatening b5",
+      "arrows": [
+        "Rc6",
+        "Gb4b5"
+      ]
+    },
+    "22": {
+      "nags": [
+        2
+      ]
+    },
+    "23": {
+      "arrows": [
+        "Re5",
+        "Rc6",
+        "Gf3e5",
+        "Gg3e5",
+        "Ga1a6",
+        "Gb5c6"
+      ]
+    },
+    "33": {
+      "comment": "Now our opponent can't castle without losing the knight.",
+      "arrows": [
+        "Rd7",
+        "Ga7d7"
+      ]
+    },
+    "34": {
+      "comment": "Good move.",
+      "arrows": [
+        "Ra8",
+        "Rb6a8"
+      ]
+    },
+    "39": {
+      "comment": "pin it to win it. Here both the rook AND the knight are stuck. (the rook stuck on the 6th rank at least)."
+    },
+    "21 f6d7": {
+      "comment": "This was better"
+    },
+    "21 f6d7 f3d4": {
+      "comment": "But Nd4 is a strong move here.",
+      "nags": [
+        1
+      ]
+    },
+    "21 f6d7 f3d4 e5d4 g3d6 d4e3 f2e3 d7e5 b4b5 e8c8 d6c5": {},
+    "21 f6d7 f3d4 c6d4 e3d4": {},
+    "19 e5e4": {
+      "comment": "not an option. Gives us the d4 square and blocks the b5 bishop.",
+      "arrows": [
+        "Gd4",
+        "Rf5",
+        "Rf5e4"
+      ]
+    },
+    "14 d2b3": {
+      "comment": "This was also possible but Aman said he much preferred taking with the pawn."
+    },
+    "13 b6c5 b3b7": {
+      "comment": "important to note that Rb8 is not available in these lines.",
+      "arrows": [
+        "Ra8",
+        "Rb8",
+        "Gb7a8",
+        "Gf4b8",
+        "Gf1b5",
+        "Gd2b3"
+      ]
+    },
+    "11 c5c4 b3c2 c8f5 c2f5 b6b2 f5b1": {
+      "comment": "no this doesn't work because the rook isn't trapped."
+    },
+    "10 h2h3 c5c4 b3c2 f6e4": {
+      "comment": "maybe this is the issue?"
+    },
+    "9 c5c4 b3c2": {
+      "comment": "if c4 happens we play Qc2"
+    },
+    "9 c5c4 b3c2 c8f5": {
+      "comment": "This is not actually playable because the knight is not on f6"
+    },
+    "9 c5c4 b3c2 c8f5 c2f5 b6b2 f5d5 b2a1 d5b5": {
+      "comment": "we have massive pressure threatening Bxc4 Qxb7 and we defend the knight. We don't care about Qxa2 here.",
+      "arrows": [
+        "Gb1",
+        "Rb7",
+        "Rc6",
+        "Ra8",
+        "Rc4",
+        "Gb5b1",
+        "Gb5b7",
+        "Gb7a8",
+        "Gb7c6",
+        "Gf1c4"
+      ]
+    },
+    "6 g1f3": {
+      "comment": "Interestingly the engine's top move, but Aman advises strongly against it."
+    },
+    "6 g1f3 g8f6 c2c3 d8b6 d1b3 c5c4 b3c2 c8f5 c2f5 b6b2": {
+      "comment": "now it doesn't work becuase the f6 knight guards the d5 pawn. We need to play on the queen side.",
+      "arrows": [
+        "Ra1",
+        "Rf6",
+        "Rd5",
+        "Rb2a1"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50878220497": {
+    "7": {
+      "comment": "covering the e5 square",
+      "arrows": [
+        "Ge5",
+        "Gf3e5",
+        "Gd4e5",
+        "Gf4e5"
+      ]
+    },
+    "8": {
+      "comment": "too early. we have three defenders of the square vs two attackers.",
+      "arrows": [
+        "Gf4e5",
+        "Gd4e5",
+        "Gf3e5",
+        "Rd6e5",
+        "Rg7e5"
+      ]
+    },
+    "13": {
+      "comment": "taking with the knight, as Aman often does, in this case, he says, due to wanting to discourage trades, due to the opponent's king safety issues. The move pieces that remain on the board, the weaker the king is. We have Nc3 and O-O-O ideas.",
+      "arrows": [
+        "Rd8",
+        "Gb1c3",
+        "Ge1b1"
+      ]
+    },
+    "27 c8c7 b5c7 e8d8": {},
+    "18 f1b5 g7e5 f4e5 h8e8 b5d7 e6d7 c3b5 e7f5 e5f4 f5d6 b5c7 d8c7 d1d6 c7c8 h1d1 d7e6": {
+      "comment": "This line also good."
+    },
+    "7 g8f6 h2h3": {
+      "comment": "on Nf6, h3 to prepare an escape square for the bishop.",
+      "arrows": [
+        "Re5",
+        "Rd6e5",
+        "Rf6h5",
+        "Rh5f4",
+        "Gf1e2",
+        "Gc2c3",
+        "Gc3c4"
+      ]
+    },
+    "7 g8f6 b1d2 f6h5 f4g5 h7h6 g5h4 g6g5 h4g3 h5g3 h2g3": {
+      "comment": "we lose our bishop if we don't get h3 in, when the knight is on f3, preventing the queen from covering the h5 square."
+    }
+  },
+  "https://www.chess.com/game/live/50879394977": {
+    "2": {
+      "comment": "And so, finally, we have the Englund Gambit. An unbeatable opening."
+    },
+    "5": {
+      "comment": "Aman prefers this approach, giving back the pawn for quicker development, and avoiding all the \"unbeatable\" compications."
+    },
+    "13": {
+      "arrows": [
+        "Rb4",
+        "Rg7",
+        "Gd4b4",
+        "Gd4g7"
+      ]
+    },
+    "25": {
+      "arrows": [
+        "Rf4",
+        "Rg6f4"
+      ]
+    },
+    "27": {
+      "comment": "traps the bishop"
+    },
+    "31": {
+      "comment": "stopping Nf2",
+      "arrows": [
+        "Rf2",
+        "Ge1f2"
+      ]
+    },
+    "45": {
+      "arrows": [
+        "Rg8",
+        "Gg1g8"
+      ]
+    },
+    "25 a5d2 d1d2 g6f4 h2h3 g4e5 e4f6 g8f8 f6e8 e5f3 d2f2 f8e8 f2f3": {},
+    "4 g1f3 d8e7 c1f4 e7b4 f4d2 b4b2 b1c3 f8b4 a1b1 b2a3 c3d5 b4d2 d1d2 a3a2 b1d1 d7d6 d5c7 e8d8 d2d6 c8d7 d6d7": {
+      "comment": "A typical kind of winning line with white."
+    },
+    "2 c1f4": {
+      "comment": "First rule of playing the London--we do NOT premove Bf4"
+    }
+  },
+  "https://www.chess.com/game/live/50880602409": {
+    "9": {
+      "comment": "starting with the queenside development."
+    },
+    "13": {
+      "comment": "allowing Bxf4. One of the benefits of an exf4 recapture is that we open up the e file towards the king. In later games Aman will play Bg3 though. If black's knight were on c6 it adds pressure to d4, making it more desirable to retain the e3-pawn as a defender. Therefore in those positions he plays Bg3. If he's played c4 he's move likely to take Bxd6 or play Bg3 or play Bg5 pinning the knight, to avoid exf4 leaving his d pawn weak.",
+      "arrows": [
+        "Rb8c6",
+        "Rc6d4",
+        "Gf4g3"
+      ]
+    },
+    "33": {
+      "comment": "Forces the king out. Nc5+ follow up ideas.",
+      "arrows": [
+        "Rd7",
+        "Ge4c5",
+        "Gc5d7"
+      ]
+    },
+    "37": {
+      "comment": "Trying to open things up. We want open lines to attack the king. Nf4 not really a threat as we've got Qg5",
+      "arrows": [
+        "Rc7",
+        "Rg6f4",
+        "Gh5g5",
+        "Gg5e7",
+        "Ge7c7"
+      ]
+    },
+    "44": {
+      "comment": "Playing for the flag maybe."
+    },
+    "32 e5g6 f7g6": {
+      "comment": "No obvious follow up"
+    },
+    "20 e4d5 d6d5 c2e4 d5d6 e4a8": {
+      "comment": "Queen can't take back"
+    },
+    "20 e4d5 e6d5 d1e2 d6e7 e2e7 e8e7 e1g1 h8e8 f1e1 e7f8": {
+      "comment": "Black is not so bad here."
+    },
+    "18 f3e5 e8g8 f2f4 b8c6 e1g1": {
+      "comment": "This was also playable. Looks familiar...."
+    },
+    "16 e1g1 c8b7": {
+      "comment": "If we castled here black could have taken control of the e4 square.",
+      "arrows": [
+        "Rb7e4"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50881257961": {
+    "9": {
+      "comment": "Playing an early h3. 1) Our opponent still has the flexibility to play d6 to take away e5 from our bishop 2) we have played Nf3 blocking the queen's defense of h5 and c) our opponent has wasted time with several pawn moves."
+    },
+    "26": {
+      "comment": "hangs the pawn",
+      "nags": [
+        2
+      ],
+      "arrows": [
+        "Re5",
+        "Gd4e5",
+        "Gh2e5",
+        "Ge1e5",
+        "Gf3e5"
+      ]
+    },
+    "27": {
+      "comment": "pawn takes forces the knight to move and also potentially sets up trapping the knight with g4 if the knight plays the natural Nh5."
+    },
+    "33": {
+      "comment": "the knight is trapped"
+    },
+    "10 c2c4": {
+      "comment": "we'd be more likely to play c4 with a pawn on d5. In this case we'd just be trading our c pawn for a b pawn which does not seem like a good trade for us."
+    },
+    "10 c2c4 b5c4 f1c4": {}
+  },
+  "https://www.chess.com/game/live/50886017747": {
+    "7": {
+      "comment": "**Because Black has played …d5 and …g6 together.** Aman specifically recommends switching to a Jobava-style London against this setup. The main idea is **Nb5**, putting pressure on c7.",
+      "arrows": [
+        "Rc7",
+        "Ra8",
+        "Re8",
+        "Gc3b5",
+        "Gb5c7"
+      ]
+    },
+    "9": {
+      "comment": "At the same time, we discourage our opponent from castling by pushing harry.",
+      "arrows": [
+        "Rg7",
+        "Rh6",
+        "Rc7",
+        "Gh4h5",
+        "Gh5h6",
+        "Gh6g7",
+        "Gf4h6",
+        "Gf4c7",
+        "Gc3b5"
+      ]
+    },
+    "27": {
+      "arrows": [
+        "Rh4",
+        "Gh1h4"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50887155437": {
+    "5": {
+      "comment": "No time for e3. Hit 'em with c4 right away.",
+      "nags": [
+        1
+      ]
+    },
+    "10": {
+      "nags": [
+        6
+      ]
+    },
+    "11": {
+      "comment": "common idea in the London. Queenside play.",
+      "arrows": [
+        "Rb7",
+        "Gf1",
+        "Gg1",
+        "Gh1",
+        "Gb3b7"
+      ]
+    },
+    "13": {
+      "comment": "not sure why Aman plays this but I guess if in doubt, take towards the center."
+    },
+    "15": {
+      "comment": "bit of a threat.",
+      "arrows": [
+        "Rc7",
+        "Ra8",
+        "Re8",
+        "Gb5c7"
+      ]
+    },
+    "16": {
+      "nags": [
+        1
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50887759125": {
+    "41": {
+      "comment": "with ideas to pin the g7 pawn and win the knight.",
+      "arrows": [
+        "Rg7",
+        "Rh6",
+        "Gc1b2",
+        "Gb2g7"
+      ]
+    },
+    "42": {
+      "comment": "annoying move.",
+      "nags": [
+        1
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50980202245": {
+    "6": {
+      "comment": "With the bishop on this diagonal we can't just play the regular London set up or we'll end up with a bad LSB compared to our opponent.",
+      "arrows": [
+        "Rf5"
+      ]
+    },
+    "7": {
+      "comment": "when we see Bf5 and Nc6 played without c5 the move c4 should be screaming out to us.",
+      "nags": [
+        1
+      ],
+      "arrows": [
+        "Rc6",
+        "Rf5",
+        "Gc2c4"
+      ]
+    },
+    "12": {
+      "comment": "Aman looked at Qb3 but didn't like Na5 in response.",
+      "arrows": [
+        "Rb7",
+        "Gd1b3",
+        "Gb3b7"
+      ]
+    },
+    "13": {
+      "comment": "Keeping it simple."
+    },
+    "14": {
+      "comment": "Bg5 also an option here with the intention to take and damage our opponent's pawn structure.",
+      "arrows": [
+        "Rd8",
+        "Gf4g5",
+        "Gg5d8"
+      ]
+    },
+    "15": {
+      "comment": "Choosing to offer a trade on our terms--we want the open h file.",
+      "arrows": [
+        "Gh2g3",
+        "Gh1h7"
+      ]
+    },
+    "17": {
+      "arrows": [
+        "Rh7",
+        "Gh1h7"
+      ]
+    },
+    "20": {
+      "nags": [
+        4
+      ]
+    },
+    "26": {
+      "nags": [
+        4
+      ]
+    },
+    "6 c2c3 g8f6 b1d2 e7e6 g1f3 f8d6 f4d6 d8d6": {
+      "comment": "black's LSB is better than ours. We are worse here, or certainly not better.",
+      "arrows": [
+        "Rf5",
+        "Gf1",
+        "Rd3",
+        "Rf5d3"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50980776803": {
+    "9": {
+      "comment": "Prioritize the queenside when the opponent has played c5"
+    },
+    "10": {
+      "comment": "Preventing our natural kingside development.",
+      "arrows": [
+        "Rd3",
+        "Rf5d3"
+      ]
+    },
+    "11": {
+      "comment": "switching to the queenside."
+    },
+    "12": {
+      "comment": "An inaccuracy according to Aman. Qc8 was needed.",
+      "nags": [
+        6
+      ]
+    },
+    "13": {
+      "comment": "walks into this. Kind of forces a queen trade on white's terms."
+    },
+    "14": {
+      "comment": "A transposition but ends up being the same line as played against evil\\_emil earlier in the series. https://youtu.be/rwsumP3aq_I?si=yXshVWWht9Ypcnms"
+    },
+    "15": {
+      "comment": "Opening our a file. Our next move is b4 to keep the pawn. e5 is needed from our opponent.",
+      "arrows": [
+        "Ra7",
+        "Rf4",
+        "Ga1a7",
+        "Re7e5",
+        "Gb3b4"
+      ]
+    },
+    "19": {
+      "comment": "we have b5 ideas looking to remove the defender and win the pawn.",
+      "arrows": [
+        "Re5",
+        "Rc6",
+        "Gg3e5",
+        "Gb4b5",
+        "Gb5c6"
+      ]
+    },
+    "20": {
+      "comment": "This move walks into all kinds of trouble.",
+      "nags": [
+        4
+      ],
+      "arrows": [
+        "Ra8",
+        "Re8",
+        "Rc6",
+        "Ga1a8",
+        "Gf1b5",
+        "Gb5e8",
+        "Gf1a6",
+        "Ga6b7",
+        "Gb7a8",
+        "Gb7c6",
+        "Gb4b5"
+      ]
+    },
+    "25": {
+      "comment": "Threatening all sorts.",
+      "arrows": [
+        "Re8",
+        "Ga6a7",
+        "Gb6b7",
+        "Gf1b5",
+        "Gb5e8"
+      ]
+    },
+    "28": {
+      "comment": "We can try to pin the knight with Bb5 but Bd6 covers the promotion square in that case.",
+      "arrows": [
+        "Re8",
+        "Rb8",
+        "Gf1b5",
+        "Gb5e8",
+        "Rf8d6",
+        "Rd6b8"
+      ]
+    },
+    "29": {
+      "comment": "Knight can't take or we'll promote. Wins a pawn and also covers the promotion square and prevents Bd6 so our opponet can't add defense of the bishop to the square.",
+      "arrows": [
+        "Rd6",
+        "Rb8",
+        "Ge5d6",
+        "Rf8d6",
+        "Ge5b8"
+      ]
+    },
+    "37": {
+      "comment": "We control d4 so it could be a destination for the knight. We control b8 so don't need to worry about Rab8 or Rhb8 attacking our bishop.",
+      "arrows": [
+        "Rb8",
+        "Rd4",
+        "Rd2",
+        "Gg3b8",
+        "Gc3d4",
+        "Ge3d4",
+        "Gg1f3",
+        "Gf3d4"
+      ]
+    },
+    "43": {
+      "comment": "Trade rooks, but winning a pawn, and the knight is now out of the way. It won't likely escape.",
+      "arrows": [
+        "Rg3",
+        "Rh1",
+        "Rh1g3",
+        "Gf2g3",
+        "Gh2g3"
+      ]
+    },
+    "44": {
+      "comment": "blockading our passer.",
+      "arrows": [
+        "Ga6a8"
+      ]
+    },
+    "55": {
+      "comment": "we have ideas. Be2 to prepare Nc4 and a fork or simply Re1 to trade the rooks off.",
+      "arrows": [
+        "Rc4",
+        "Re3",
+        "Rd6",
+        "Gd2c4",
+        "Gc4d6",
+        "Gc4e3",
+        "Gc4e2",
+        "Ga1e1",
+        "Ge1e3"
+      ]
+    },
+    "36 a6a7 h8b8 a7b8q a8b8": {
+      "comment": "This was possible."
+    },
+    "36 a6a7 h8b8 a7b8q a8a1 e1e2": {
+      "comment": "leaving us a queen."
+    }
+  },
+  "https://www.chess.com/game/live/50981434911": {
+    "7": {
+      "comment": "Against the Dutch Aman likes to play an early h3. Notice the opponent has not played d5 so there is the possibility of d6 to take e5 away from our bishop. Also, the queen side fianchetto is coming so we may want to play an early Nf3, which blocks the queen's defense of the h5 square. It seems it is a preference rather than a tactical necessity.",
+      "arrows": [
+        "Rg2",
+        "Rc8b7",
+        "Rb7g2",
+        "Gg1f3"
+      ]
+    },
+    "11": {
+      "comment": "Aman is holding back pushing the c pawn. He is anticipating he will need c4 to have control of the center which our opponent is not directly contesting. So he does not want to play c3 but it not yet ready to commit to c4. He doesn't want to do it when Bb4+ is possible.",
+      "arrows": [
+        "Re1",
+        "Rf8b4",
+        "Rb4e1"
+      ]
+    },
+    "12": {
+      "comment": "No we are happy to play c4"
+    },
+    "20": {
+      "comment": "That move improves our bishop.",
+      "nags": [
+        6
+      ],
+      "arrows": [
+        "Gf4b8"
+      ]
+    },
+    "21": {
+      "comment": "targeting the weakness.",
+      "arrows": [
+        "Re6",
+        "Gg4e6"
+      ]
+    },
+    "31": {
+      "comment": "Hits the rook and prevents castling.",
+      "arrows": [
+        "Rh8",
+        "Re7",
+        "Ge5h8",
+        "Ge5e7"
+      ]
+    },
+    "73": {
+      "comment": "flex"
+    },
+    "6 b1d2 c8b7 g1f3 f6h5 f4g5 h7h6 g5h4 g7g5 f3e5 g5h4 d1h5": {
+      "comment": "There are tactical ideas so it's actually still not easy for our opponent to win the bishop pair."
+    },
+    "6 b1d2 c8b7 g1f3 e7e6 f1e2 f8d6 e1g1 e8g8 f1e1 b8c6 c2c4": {
+      "comment": "SF does not seem to think h3 was necessary in this line."
+    }
+  },
+  "https://www.chess.com/game/live/50984367793": {
+    "4": {
+      "comment": "wonestaller?"
+    },
+    "8": {
+      "comment": "Now it all becomes clear. We have a wonestall enjoyer...."
+    },
+    "11": {
+      "comment": "Aman not really explaining these moves."
+    },
+    "13": {
+      "comment": "We want Bxf4 to happen so that we can recapture, play exf4, Ne5 and have full control of e5 while we play f3 to boot the opponent's knight from e4",
+      "arrows": [
+        "Gd6f4",
+        "Ge3f4"
+      ]
+    },
+    "14": {
+      "comment": "An early knight jump. The opponent is not yet castled."
+    },
+    "15": {
+      "comment": "...Nd7 would allow Nxc6 and ....g5 would allow Bh5+",
+      "arrows": [
+        "Re8",
+        "Rc6",
+        "Gb8d7",
+        "Ge5c6",
+        "Gg7g5",
+        "Ge2h5",
+        "Gh5e8"
+      ]
+    },
+    "17": {
+      "comment": "with f3 ideas.",
+      "arrows": [
+        "Re4",
+        "Gf2f3",
+        "Gf5e4"
+      ]
+    },
+    "24": {
+      "comment": "We've opened the position. The reason is that we are a little ahead of our opponent here. We are castled and they are not."
+    },
+    "27": {
+      "comment": "targeting the weakness. We have not allowed the beautiful stonewall pawn chain."
+    },
+    "28": {
+      "comment": "Aman thinks this was a good move by black. White about +2 here according to the engine.",
+      "nags": [
+        1
+      ]
+    },
+    "29": {
+      "comment": "Cashing in. Re5 ideas as a follow up.",
+      "arrows": [
+        "Ge4e5"
+      ]
+    },
+    "33": {
+      "comment": "preventing Rf5. c3 Qb3 and Rf1 all follow up ideas.",
+      "arrows": [
+        "Rf5",
+        "Gg4f5",
+        "Gc2c3",
+        "Gd1b3",
+        "Ga1f1"
+      ]
+    },
+    "35": {
+      "comment": "if the rooks double we can grab the h pawn.",
+      "arrows": [
+        "Rh7",
+        "Gd3h7"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50985610025": {
+    "7": {
+      "comment": "Note our opponent has played d6 taking away e5 from our bishop. Hence we play an early h3 to prepare an escape square.",
+      "arrows": [
+        "Gh3",
+        "Re5"
+      ]
+    },
+    "9": {
+      "comment": "Kingside first. Our opponent not playing c4."
+    },
+    "12": {
+      "comment": "opponent likely playing for one of c5 or e5",
+      "arrows": [
+        "Rc7c5",
+        "Re7e5"
+      ]
+    },
+    "16": {
+      "comment": "after a5 c5 would be strange so Aman thinks e5 is likely."
+    },
+    "18": {
+      "comment": "Knight headed to b5, Be2 planned.",
+      "arrows": [
+        "Ga3b5",
+        "Gf1b5",
+        "Gf1e2"
+      ]
+    },
+    "19": {
+      "comment": "Not d3 because we are expecting e5 to land."
+    },
+    "20": {
+      "comment": "\"hey it's your own funeral bud\". Playing a5 and c5 means that the opponet has no control over the b5 square which beckons for our knight.",
+      "arrows": [
+        "Rb5"
+      ]
+    },
+    "28": {
+      "comment": "creating a battery mate threat.",
+      "arrows": [
+        "Rb7",
+        "Rc6",
+        "Rg2",
+        "Rb7g2"
+      ]
+    },
+    "29": {
+      "comment": "watching over g2, freeing our knight from defensive duties.",
+      "arrows": [
+        "Gg2",
+        "Gf1g2",
+        "Rb7g2"
+      ]
+    },
+    "30": {
+      "comment": "\"Looks wrong\"",
+      "nags": [
+        2
+      ]
+    },
+    "32": {
+      "comment": "3 attackers and two defenders. Technically a free pawn.",
+      "arrows": [
+        "Gh2e5",
+        "Ge1e5",
+        "Gf3e5",
+        "Re8e5",
+        "Rd7e5"
+      ]
+    },
+    "33": {
+      "comment": "Hambo forgoes grabbing the pawn for now. Going after the dangerous b7 bishop.",
+      "arrows": [
+        "Rb7",
+        "Gd6b7"
+      ]
+    },
+    "35": {
+      "comment": "Taking out that dangerous bishop."
+    },
+    "36": {
+      "comment": "Aman is concerned about Re8 as a response to Nxe5. Maybe that pawn's not so free after all...",
+      "arrows": [
+        "Re5",
+        "Gf3e5",
+        "Ra8e8"
+      ]
+    },
+    "37": {
+      "comment": "Activating our bishop with tempo."
+    },
+    "38": {
+      "comment": "Hambo was planning Bb5 here which is decent.",
+      "arrows": [
+        "Gc4b5"
+      ]
+    },
+    "39": {
+      "comment": "But he has spotted the possibility of smothered mate.",
+      "arrows": [
+        "Rh8",
+        "Rg8f7",
+        "Gd1b3",
+        "Rg8h8",
+        "Gb3g8",
+        "Ra8g8",
+        "Gf3g5",
+        "Gg5f7"
+      ]
+    },
+    "42": {
+      "comment": "boooo"
+    },
+    "51": {
+      "comment": "Aman has back rank anxiety. Freeing up the h2 escape square. After playing he noticed he probably should have played Bxe5.",
+      "arrows": [
+        "Gh2",
+        "Re5",
+        "Gg3e5",
+        "Ge1e5"
+      ]
+    },
+    "41 f7g8 d1b3 g8h8 g5f7 h8g8 f7h6 g8h8 b3g8 f6g8 h6f7": {
+      "comment": "could have gone something like this."
+    }
+  },
+  "https://www.chess.com/game/live/50986784559": {
+    "7": {
+      "nags": [
+        1
+      ]
+    },
+    "15": {
+      "arrows": [
+        "Gh1",
+        "Rh7",
+        "Gh1h7"
+      ]
+    },
+    "19": {
+      "comment": "Going into the end game."
+    },
+    "29": {
+      "comment": "we want our opponent to take here. Allows Rd8+.",
+      "arrows": [
+        "Re5",
+        "Rd8",
+        "Rd7e5",
+        "Gd1d8"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50987347609": {
+    "7": {
+      "comment": "when opponent has not played c5 or Nf6 we favor playing this knight first. We want to maintain felxibility with the b1 knight which might still go to c3 or d2."
+    },
+    "15": {
+      "comment": "similar to the stonewall",
+      "arrows": [
+        "Rb4",
+        "Rc6b4",
+        "Gc3b4"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/50987436027": {
+    "8": {
+      "comment": "pinning the c3 pawn. We do have it defended for now though.",
+      "arrows": [
+        "Rc3",
+        "Rd4",
+        "Ra5e1",
+        "Rc5d4",
+        "Rc6d4",
+        "Ge3d4",
+        "Gd1d4"
+      ]
+    },
+    "9": {
+      "comment": "Headed to c4",
+      "arrows": [
+        "Ra5",
+        "Gd2c4",
+        "Gc4a5"
+      ]
+    },
+    "19": {
+      "comment": "winning the bishop pair and preventing our opponent from castling."
+    },
+    "21": {
+      "comment": "saving the bishop. Bd3 planned next.",
+      "arrows": [
+        "Gf1d3"
+      ]
+    },
+    "27": {
+      "comment": "Pushing Harry. One way to set up the Greek Gift.",
+      "arrows": [
+        "Rh7",
+        "Gc2h7",
+        "Gf3g5",
+        "Gd1h5",
+        "Gh5h7"
+      ]
+    },
+    "28": {
+      "comment": "Our bishop sucks on a3",
+      "arrows": [
+        "Ra3"
+      ]
+    },
+    "43": {
+      "comment": "Premoved mate in 4. Learn this mating pattern."
+    }
+  },
+  "https://www.chess.com/game/live/51043797301": {
+    "7": {
+      "comment": "We usually play this more aggressive move when the knight is on c6.",
+      "nags": [
+        1
+      ]
+    },
+    "8": {
+      "comment": "We usually have 3 options--take, retreat, or move to g5. (if there is a knight to pin on f6) When we play c4 wen never want to double our f pawns which will also weaken the d pawn. Pawn on c3 we can consider taking the doubled f pawns which would strengthen our center.",
+      "arrows": [
+        "Gd6",
+        "Gg5",
+        "Gg3",
+        "Gf4g3",
+        "Gf4g5",
+        "Gf4d6"
+      ]
+    },
+    "23": {
+      "comment": "planning b4",
+      "arrows": [
+        "Gb4",
+        "Gb2b4"
+      ]
+    },
+    "26 d4d5": {},
+    "6 c2c3 f8d6 g1f3 d6f4 e3f4": {
+      "comment": "This would potentially be a very good outpost.",
+      "arrows": [
+        "Gd4e5",
+        "Gf4e5",
+        "Gf3e5"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/51045627839": {
+    "7": {
+      "comment": "Aman doesn't really explain the early h3 here. He reaches this position 5 times in this speedrun and plays h3 3 times. It is likely the opponent will play d6 taking away e5 from our bishop. Also there will be e4 threats so it's likely we'll want to tuck the bishop away early.",
+      "arrows": [
+        "Re5",
+        "Gh2",
+        "Re7e5",
+        "Rd7d6",
+        "Gf4h2"
+      ]
+    },
+    "11": {
+      "comment": "Here Aman explains that with the fianchettod kingside bishop we pretty much never want to play c4. We always want to play c3 and keep the d pawn solid.",
+      "arrows": [
+        "Rg7d4",
+        "Rc5d4",
+        "Gc3d4",
+        "Ge3d4",
+        "Gf3d4",
+        "Gd1d4",
+        "Rb8c6",
+        "Rc6d4"
+      ]
+    },
+    "15": {
+      "comment": "e4 e5 not a worry just yet.",
+      "arrows": [
+        "Rd3",
+        "Rf3",
+        "Ge4",
+        "Re7e5",
+        "Re5e4",
+        "Gb1d2",
+        "Gd2e4",
+        "Rf6e4",
+        "Rd5e4"
+      ]
+    },
+    "21": {
+      "comment": "Here Aman explains that in the middle game he prefers to play on the king side and in the middle of the board. Hence him not playing Qb3 here. Although it is not a bad move per se.",
+      "arrows": [
+        "Rb2",
+        "Rb6b2",
+        "Gb1b2"
+      ]
+    },
+    "38": {
+      "comment": "A good move, discovering the queen's defense.",
+      "arrows": [
+        "Rg6",
+        "Rb6g6"
+      ]
+    },
+    "39": {
+      "nags": [
+        3
+      ]
+    },
+    "39 h6g5 h5h7 g8f8 h7h8": {
+      "comment": "Can't be taken."
+    },
+    "31 a5c6 e5g6 f7g6 e2e6 g8h8": {
+      "comment": "Good tactic to know."
+    },
+    "28 e2e3 a5c4 d2c4 d5c4 d3c2 f6d5": {
+      "comment": "Annoying.",
+      "arrows": [
+        "Rf4",
+        "Re3",
+        "Rd5e3",
+        "Rd5f4"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/51047362263": {
+    "7": {
+      "comment": "Here Aman played c4 in earlier games in the speedrun. (literally the same video, a little earlier: https://youtu.be/-guvn4tkgmU?si=LKhGjCQmETIjj73W&t=33 He doesn't explain why he changes it up this time. Perhaps distracted by chat."
+    },
+    "17": {
+      "comment": "looking for a quick KO. Sending it."
+    },
+    "18": {
+      "comment": "Threatening Nxb2",
+      "arrows": [
+        "Rb2",
+        "Rc4b2"
+      ]
+    },
+    "21": {
+      "comment": "we arrive. the bishop has nowhere to go."
+    },
+    "26": {
+      "comment": "winning a piece."
+    },
+    "29": {
+      "comment": "Aman doesn't explain much this game. I suppose we long castle as the pawns are messed up on the kingside."
+    },
+    "39": {
+      "comment": "\"I'm not in the business of taking pawns. I'm in the business of pushing em... baby(!) Look at that pawn chain.",
+      "arrows": [
+        "Ge5",
+        "Gd4",
+        "Gc3",
+        "Gb2"
+      ]
+    },
+    "43": {
+      "comment": "Up a piece offering a trade."
+    },
+    "54": {
+      "comment": "good defensive move"
+    },
+    "57": {
+      "comment": "headed to f4, winning a pawn and adding pressure to the bishop"
+    },
+    "60": {
+      "comment": "pawn grabbing a2. Will it be able to escape alive??"
+    },
+    "65": {
+      "comment": "setting up Qc7+ Ka8 Qxb7# ideas"
+    },
+    "66": {
+      "comment": "gets the bishop out, but at what cost?"
+    },
+    "3 b8c6 e2e3 g8f6 g1f3": {},
+    "3 b8c6 e2e3 c8f5": {},
+    "3 b8c6 e2e3 e7e6": {},
+    "3 c8f5": {}
+  },
+  "https://www.chess.com/game/live/51047998805": {
+    "7": {
+      "comment": "Aman goes c4 in this position in earlier and later videos. He doesn't explain"
+    },
+    "9": {
+      "comment": "ok, it transposed."
+    },
+    "25 a8b8 b7d5 b8b2 e1c1": {
+      "comment": "Aman wanted this line. Castling and attacking the rook."
+    }
+  },
+  "https://www.chess.com/game/live/51048035907": {
+    "7": {
+      "comment": "Getting h3 in early against the KID"
+    },
+    "11": {
+      "comment": "Making our pawn chain rock solid.",
+      "arrows": [
+        "Gb2",
+        "Gc3",
+        "Gd4",
+        "Rg7d4"
+      ]
+    },
+    "13": {
+      "comment": "Tucking our bishop away early, away from any e5 shenannigans."
+    },
+    "19": {
+      "comment": "Usually this trade benefits white. Opens up the e file."
+    },
+    "20": {
+      "comment": "It looks like we can't really stop e5, but there is a tactic in the position. An Intermezzo removing the defender.",
+      "arrows": [
+        "Gf3e5",
+        "Gd4e5",
+        "Gh2e5",
+        "Rd6e5",
+        "Rd7e5",
+        "Re8e5"
+      ]
+    },
+    "25": {
+      "nags": [
+        1
+      ]
+    },
+    "27": {
+      "comment": "And we're a clean pawn up."
+    },
+    "37": {
+      "comment": "trapping the rook."
+    }
+  },
+  "https://www.chess.com/game/live/51049181173": {
+    "6": {
+      "comment": "too early, bud."
+    },
+    "15": {
+      "comment": "Aman doesn't explain why Nc3 here. Mentions he's \"just looking for trades\" and deson't want to do anything \"too fancy\"."
+    }
+  },
+  "https://www.chess.com/game/live/51050404763": {
+    "5": {
+      "nags": [
+        1
+      ]
+    },
+    "9": {
+      "nags": [
+        1
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/51053476565": {
+    "17": {
+      "comment": "I think Aman plays this Qe2 move to keep felxibility with regards to castling and also with h4 ideas and greek gift ideas.",
+      "arrows": [
+        "Rh7",
+        "Gh2h4",
+        "Gf3g5",
+        "Gd3h7",
+        "Gg5h7",
+        "Ge2h5",
+        "Gh5h7"
+      ]
+    },
+    "19": {
+      "comment": "The idea of h4 in these lines is that it will support a knight on g5 and when we recapture it will open up the h file for our rook and queen to combine for checkmate."
+    },
+    "25": {
+      "comment": "turns out to be a knight sac",
+      "nags": [
+        3
+      ]
+    },
+    "27": {
+      "comment": "And a bishop sac....",
+      "nags": [
+        3
+      ]
+    },
+    "31": {
+      "comment": "Stopping the greek gift but...."
+    },
+    "35": {
+      "comment": "taking away the escape square.",
+      "arrows": [
+        "Rf7",
+        "Gg6f7"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/51053976605": {
+    "7": {
+      "comment": "Symmetrical London often prompts c4",
+      "nags": [
+        1
+      ],
+      "arrows": [
+        "Rf5"
+      ]
+    },
+    "11": {
+      "arrows": [
+        "Rb7",
+        "Gb3b7"
+      ]
+    },
+    "17": {
+      "comment": "The opponent can't really stop b5 in these lines. The a6 pawn is pinned.",
+      "arrows": [
+        "Rb5",
+        "Gb4b5"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/51055221461": {
+    "11": {
+      "comment": "Qc8 is needed here.",
+      "arrows": [
+        "Gd8c8"
+      ]
+    },
+    "12": {
+      "comment": "Not a good move.",
+      "nags": [
+        2
+      ]
+    },
+    "23": {
+      "comment": "Aman senses here he is ahead in development so is trying to open up a file."
+    },
+    "26": {
+      "comment": "Opening up the b file.",
+      "arrows": [
+        "Gb1b8"
+      ]
+    },
+    "27": {
+      "arrows": [
+        "Rb8",
+        "Rb7",
+        "Rb5",
+        "Gb1b8"
+      ]
+    },
+    "29": {
+      "comment": "Rare case to recapture with the c pawn. Trying to open up files on the queen side."
+    }
+  },
+  "https://www.chess.com/game/live/51155387223": {
+    "7": {
+      "nags": [
+        1
+      ]
+    },
+    "25": {
+      "comment": "Not giving our opponent time to castle."
+    }
+  },
+  "https://www.chess.com/game/live/51157212185": {
+    "6": {
+      "comment": "Aman rates this move. Says that [John Bartholomew](https://en.wikipedia.org/wiki/John_Bartholomew_(chess_player)) played it against him in a tournament which ended in a draw."
+    },
+    "9": {
+      "comment": "Nc3 Qb3 ideas.",
+      "arrows": [
+        "Gb1c3",
+        "Gd1b3"
+      ]
+    },
+    "13": {
+      "comment": "Getting out of the pin"
+    },
+    "17": {
+      "comment": "Usually the next good move after getting out of the pin is to move the knight."
+    }
+  },
+  "https://www.chess.com/game/live/51157789599": {
+    "7": {
+      "comment": "Playing the early h3 against the KID"
+    },
+    "14": {
+      "comment": "It looks like the opponent is preparing e5.",
+      "arrows": [
+        "Re5",
+        "Rd7e5",
+        "Re8e5",
+        "Re7e5"
+      ]
+    },
+    "15": {
+      "comment": "Previously Aman advised c3 vs the fianchettod king side bishop set up so not sure why c4 here. He mentions something about anticipating e5 and wanting to play c4 against that. Since we don't have Ne5 and f4 like ideas here, we need to generate play somewhere, and c4 with Nc3 is more aggressive and gives us play on the queenside. In the post game analysis he regrets this decision in this case because the opponent ended up playing c5. O-O would have been the more flexible move, allowing us to wait to see where the opponent commited."
+    },
+    "33": {
+      "comment": "Threatening c5",
+      "arrows": [
+        "Rc7",
+        "Gc4c5",
+        "Gh2c7"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/51158404931": {
+    "18": {
+      "comment": "Looks like a strong move but actually might just be wasting time."
+    },
+    "19": {
+      "comment": "With Nf3 ideas.",
+      "arrows": [
+        "Rh4",
+        "Gd2f3",
+        "Gf3h4"
+      ]
+    },
+    "31": {
+      "comment": "Looking to secure this e5 square. We are playing on the dark squares this game.",
+      "arrows": [
+        "Ge5"
+      ]
+    },
+    "39": {
+      "comment": "After a lot of calculation Aman goes into this line. We should have Nf7 fork and the g7 knight hanging at the end of it."
+    },
+    "11 f7f6 e5d6 d8d6 g2g4": {
+      "comment": "winning the knight",
+      "nags": [
+        1
+      ],
+      "arrows": [
+        "Rg3",
+        "Rf4",
+        "Rf6",
+        "Rg7",
+        "Rh5f6",
+        "Rh5g7",
+        "Rh5f4",
+        "Rh5g3",
+        "Gh2g3",
+        "Ge3f4"
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/51158996073": {
+    "7": {
+      "nags": [
+        1
+      ]
+    },
+    "11": {
+      "arrows": [
+        "Rb7",
+        "Gb3b7"
+      ]
+    },
+    "12": {
+      "nags": [
+        1
+      ]
+    },
+    "42": {
+      "comment": "Good move by our opponent avoiding Qb7??"
+    },
+    "45": {
+      "comment": "After a bunch of calculation Aman goes for this. Should be winning the exchange."
+    },
+    "41 c8b7 c1c7": {
+      "comment": "Aman was hoping for this."
+    },
+    "14 c4d5 c6d5 c3d5 f6d5 b3d5 e6d5 c1c8 f5c8": {
+      "comment": "Aman looked at this line but the opponent has Bxc8 at the end of it."
+    }
+  },
+  "https://www.chess.com/game/live/51996105431": {
+    "6": {
+      "comment": "Against d5, g6 Grundfeld like set ups we go for the Jobava London"
+    },
+    "7": {
+      "arrows": [
+        "Rc7",
+        "Gc3b5",
+        "Gb5c7",
+        "Gf4c7"
+      ]
+    },
+    "9": {
+      "comment": "Looking for h5",
+      "arrows": [
+        "Gh4h5"
+      ]
+    },
+    "10": {
+      "comment": "stopping our fun for now. But this become a target in the future.",
+      "arrows": [
+        "Rh5",
+        "Gg2g4"
+      ]
+    },
+    "11": {
+      "arrows": [
+        "Re5",
+        "Gf3e5"
+      ]
+    },
+    "12": {
+      "nags": [
+        2
+      ]
+    },
+    "13": {
+      "comment": "we pounce. We can do it now because the opponent doesn't have Na6",
+      "nags": [
+        1
+      ],
+      "arrows": [
+        "Rc7",
+        "Gb5c7",
+        "Gf4c7"
+      ]
+    },
+    "26": {
+      "comment": "Qf3 and long castle is an idea.",
+      "arrows": [
+        "Gd1f3",
+        "Ge1c1"
+      ]
+    },
+    "31": {
+      "comment": "There's no desperado of any use so better to have our opponent waste time taking the knight and continuing with our development. Keeping flexibility to castle either side here."
+    },
+    "33": {
+      "comment": "Qe2, Rae1, c4 ideas.",
+      "arrows": [
+        "Gd2f2",
+        "Ga1e1",
+        "Ge3e4"
+      ]
+    },
+    "45": {
+      "comment": "with the threat of d5, disloging the bishop as defender and winning the f7 pawn",
+      "arrows": [
+        "Gd4d5"
+      ]
+    },
+    "49 e6f5": {
+      "comment": "Bf5 would have been a better move. Aman was planning to push the pawns to promotion in that case."
+    },
+    "11 c7c5 c3b5 b8a6": {
+      "comment": "Aman said he would have played"
+    }
+  },
+  "https://www.chess.com/game/live/51998959937": {
+    "8": {
+      "comment": "This is why we start with Nd2",
+      "nags": [
+        4
+      ]
+    }
+  },
+  "https://www.chess.com/game/live/52076442787": {
+    "9": {
+      "comment": "There's no pressure on the d pawn. No knight on c6. So we are ok with Bxf3, exf3."
+    },
+    "13 b8c6 f4g3": {
+      "comment": "If our opponent had played Nc6 Aman would have played Bg3."
+    }
+  },
+  "https://www.chess.com/game/live/54499831195": {
+    "15": {
+      "comment": "\"The main, main line of the London\" according to Aman.",
+      "arrows": [
+        "Gb2",
+        "Gc3",
+        "Gd4",
+        "Ge3",
+        "Gf2"
+      ]
+    },
+    "19": {
+      "comment": "This looks familiar."
+    },
+    "21": {
+      "comment": "Taking control of b4",
+      "arrows": [
+        "Gb4",
+        "Ga3b4",
+        "Gc3b4"
+      ]
+    },
+    "25": {
+      "comment": "Annoy the knight. Maybe play g4.",
+      "arrows": [
+        "Gh4f6",
+        "Gg2g4"
+      ]
+    },
+    "26": {
+      "comment": "Greek gift like ideas but it is very slow.",
+      "arrows": [
+        "Gd3h7",
+        "Rg8h7",
+        "Gd1h5",
+        "Gf1f3",
+        "Gf3h3"
+      ]
+    },
+    "29": {
+      "comment": "preventing f5. We must open up the king side and keep the king isolated."
+    },
+    "35 f7f5 h5g6 d7e8 g6h6 g8f7 h6h7 e8d7 g7f8 f7f8 f1f3 f8e8 h7g6 e8d8 f3h3 d8c7 h3h7 c7b6 d2f3 c8f8 h2h4": {
+      "comment": "The opponent had to run at all costs."
+    },
+    "34 f1f3 e7f6 f3h3 f6h4 h3h4 f7f6": {
+      "nags": [
+        1
+      ]
+    },
+    "34 f1f3 e7f6 f3h3 f6h4 h3h4 f7f6 h5h7 g8f7": {
+      "comment": "saves the game. The key moving the f pawn and making an escape path for hte king."
+    },
+    "29 g7f6 d3h7 g8h7 d1h5 h7g7 h5g4 g7h7 f1f3 d6f4 f3h3 f4h6 g4h5 e6e5 h5h6 h7g8 h6h8": {
+      "comment": "Can't take the bishop"
+    },
+    "26 d1h5 f7f5": {
+      "comment": "On Qh5 our opponet plays f5 and then what?"
+    },
+    "26 d1h5 g7g6 e5g6 f7g6 d3g6 d7f6 h4f6 f8f6 g6d3 c7g7": {
+      "comment": "doesn't really work as it allows the knight to come back our opponent's rook and queen get active as defenders."
+    },
+    "26 d3h7 g8h7 d1h5 h7g8 e5d7 c7d7 h4f6 f8d8 h5g5 d6f8 f1f3 c6e7 f3h3 e6e5 f6e7 d7e7 g5h5 f7f5 d2f3 e7e8 h5f5 g7g6 f5g5 e5f4 e3f4 c5d4 a1e1 e8f7 f3e5 f7g7 e5g6 d8d6 f4f5": {
+      "comment": "The engine liked the bishop sac and Qh5+ but it's a complicated line."
+    }
+  }
+}

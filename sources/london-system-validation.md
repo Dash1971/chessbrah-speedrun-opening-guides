@@ -18,7 +18,7 @@ The review found and corrected several explanations:
 - The queen-chase line is presented as a **repetition resource, not a forced draw**. Black can deviate.
 - The Greek-gift discussion includes both forward king escapes and the actual mating finish after ...Kh8. The rook-sacrifice discussion makes clear that the game's Bd3 still leaves White better at the tested limit.
 
-The recorded game data is unchanged. The original API-text export is now preserved in [london-system-original-games.pgn](london-system-original-games.pgn), while the published game PGN adds video metadata. The original source SHA-256 remains `ca61dda5bf1d4059439db5eb93423742379720985a8d0856d636c6d733f82184`. All generated study chapters and affected SVG captions were regenerated from the corrected manifest.
+The recorded game data is unchanged. The original API-text export is now preserved in [london-system-original-games.pgn](london-system-original-games.pgn), while the published game PGN adds video links and study notes. The original source SHA-256 remains `ca61dda5bf1d4059439db5eb93423742379720985a8d0856d636c6d733f82184`. All generated study chapters and affected SVG captions were regenerated from the corrected manifest.
 
 ## Latest engine method
 

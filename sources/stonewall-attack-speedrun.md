@@ -45,5 +45,5 @@ Primary source: [Aman's Stonewall Speedrun playlist](https://www.youtube.com/pla
 
 ## Supplemental material
 
-- [Annotated White games](../pgn/stonewall-attack-annotated-games.pgn): 116 supplied games, all played by Aman as White.
+- [Download all 116 games](../pgn/stonewall-attack-games.pgn?raw=1)
 - [Original Stonewall cheatsheet](../guides/stonewall.md): retained unchanged for comparison.

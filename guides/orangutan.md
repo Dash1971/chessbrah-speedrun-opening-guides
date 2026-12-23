@@ -1,5 +1,7 @@
 # The Orangutan, as Aman Hambleton Plays It
 
+[Download all 183 games](../pgn/polish-opening-games.pgn?raw=1) · [All speedruns](../README.md#full-game-collections)
+
 **A practical `1.b4` repertoire distilled from Chessbrah's 400–2600 speedrun**
 
 The Orangutan—also called the Polish Opening—starts with a flank pawn, but Aman's version is really about the centre. White plays `b4`, develops the bishop to b2, pressures e5, and tries to exchange a wing pawn for one of Black's central pawns. If Black does not accept that bargain, the b-pawn gains space with `b5` and interferes with normal queenside development.

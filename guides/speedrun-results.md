@@ -2,7 +2,7 @@
 
 Aman Hambleton and Eric Hansen won **2,382 of 2,765 games (86.1%)** across 17 collections. In the 15 opening collections they won **95.8%**. In Building Habits, where Aman deliberately limited his move choices to teach a set of rules, he won **66.8%**.
 
-[Interactive report](speedrun-results.html) · [All games and replay links](../sources/speedrun-results.csv) · [Fair-play counts](../sources/speedrun-fair-play.json)
+[Download full game collections](../README.md#full-game-collections) · [Interactive report](speedrun-results.html) · [All games and replay links](../sources/speedrun-results.csv) · [Fair-play counts](../sources/speedrun-fair-play.json)
 
 On GitHub, download the HTML file and open it in a browser. Sort by win rate, game count, losses, peak rating or fair-play closures. Select a collection to trace the rating history and find a game. The charts work offline. Replay links open Lichess or Chess.com.
 
