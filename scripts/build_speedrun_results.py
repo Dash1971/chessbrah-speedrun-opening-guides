@@ -146,12 +146,14 @@ def king():
     )
 
 
-def scoreboard(runs, audit):
+def scoreboard(runs, audit, *, summary_only=False):
     all_games = [g for games in runs.values() for g in games]
     s = Figure(
-        1412,
-        "Chessbrah speedrun results",
-        "Wins, losses, draws, rating ranges and win rates. The full table follows in the report.",
+        233 if summary_only else 1412,
+        "Chessbrah Visual Report",
+        "Overall wins, losses, draws and win rate across all collections."
+        if summary_only
+        else "Wins, losses, draws, rating ranges and win rates. The full table follows in the report.",
     )
     t, b = s.text, s.box
     b(0, 0, 1160, 233, DARK)
@@ -160,7 +162,7 @@ def scoreboard(runs, audit):
             if (row + col) % 2 == 0:
                 b(865 + col * 59, row * 59, 59, min(59, 233 - row * 59), "#1b4143")
     s.add('<g transform="translate(928 24)">' + king() + "</g>")
-    t(42, 40, "CHESSBRAH    /    SPEEDRUN RESULTS", 16, "#9ee2ca", True, tracking=2)
+    t(42, 40, "CHESSBRAH    /    VISUAL REPORT", 16, "#9ee2ca", True, tracking=2)
     t(790, 40, "2021 – 2026", 16, "#9ee2ca", True, "end", tracking=2)
     t(
         40,
@@ -180,6 +182,8 @@ def scoreboard(runs, audit):
     ]:
         t(x, 177, f"{num:,}" if isinstance(num, int) else num, 42, color, True)
         t(x, 206, label, 15, PAPER, True, tracking=2)
+    if summary_only:
+        return s.render()
     for x, label in [
         (42, "COLLECTION"),
         (332, "CLOCK"),
@@ -380,6 +384,7 @@ def main():
     outputs = {
         guide: report,
         ASSETS / "results.svg": scoreboard(runs, audit),
+        ASSETS / "summary.svg": scoreboard(runs, audit, summary_only=True),
         ASSETS / "polish.svg": polish(runs[POLISH]),
         ROOT / "guides/speedrun-results.html": template.replace(
             "__KING__", king()
