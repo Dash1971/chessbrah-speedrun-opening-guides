@@ -403,3 +403,5 @@ Count what came off. White traded a rook and two pawns for two minor pieces. The
 Then [play the interactive study](https://lichess.org/study/g42PJebG). The green arrows fade out as you go. In the last three chapters you have to find the moves yourself. To practise in your own study, import the [editable PGN](../pgn/ruy-lopez-lichess.pgn) with White at the bottom and choose **Interactive lesson**.
 
 [Games and video links](../sources/ruy-lopez.md) · [Stockfish checks](../sources/ruy-lopez-validation.md) · [Original Building Habits guide](building-habits-v1.md)
+
+For Aman’s Black repertoire against the queen’s pawn in the same series, see [the Nimzo-Indian guide](nimzo-indian.md).
