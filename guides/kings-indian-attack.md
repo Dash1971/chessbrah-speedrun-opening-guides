@@ -1,5 +1,7 @@
 # The King's Indian Attack, as Aman Hambleton Plays It
 
+[Download all 88 games](../pgn/kings-indian-attack-games.pgn?raw=1) · [All speedruns](../README.md#full-game-collections)
+
 **A practical White repertoire distilled from Chessbrah's 800–2000 speedrun**
 
 Playing Black? See [Aman’s King’s Indian Defense](kings-indian-defense.md) from the same speedrun.

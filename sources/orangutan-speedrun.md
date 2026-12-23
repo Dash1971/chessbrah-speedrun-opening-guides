@@ -1,5 +1,7 @@
 # Orangutan Speedrun Source Index
 
+[Download all 183 games](../pgn/polish-opening-games.pgn?raw=1) · [All speedruns](../README.md#full-game-collections)
+
 Primary source: [Aman's Orangutan / `1.b4` Speedrun](https://www.youtube.com/playlist?list=PLUjxDD7HNNTgZKIFKmMYmmsEYPBkuC_Wh), 22 episodes covering the 400–500 through 2500–2600 rating bands.
 
 The videos remain authoritative. The supplied PGN contains 183 legal games; 153 link back to an episode, many with exact timestamps. The remaining games were matched by episode order, rating band, and move sequence. English auto-generated captions were checked against the PGN because notation can be misheard.

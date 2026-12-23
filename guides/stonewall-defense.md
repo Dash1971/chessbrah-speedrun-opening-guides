@@ -184,7 +184,7 @@ Both sides fight for e4/e5. Prevent `Ne5`, improve the c8-bishop, and look for t
 
 ## Study files
 
-- [Full annotated Black game collection](../pgn/stonewall-defense-annotated-games.pgn)
+- [Download all 101 games](../pgn/stonewall-defense-games.pgn?raw=1)
 - [Timestamped source index](../sources/stonewall-defense-speedrun.md)
 - [Original Stonewall cheatsheet](stonewall.md), preserved unchanged
 

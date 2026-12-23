@@ -25,5 +25,5 @@ The Defense material runs through the same [19-video playlist](stonewall-attack-
 
 ## Supplemental material
 
-- [Annotated Black games](../pgn/stonewall-defense-annotated-games.pgn): 101 supplied games, all played by Aman as Black.
+- [Download all 101 games](../pgn/stonewall-defense-games.pgn?raw=1)
 - [Original Stonewall cheatsheet](../guides/stonewall.md): retained unchanged for comparison.

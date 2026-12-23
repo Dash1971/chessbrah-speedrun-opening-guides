@@ -83,5 +83,5 @@ The guide was checked against the English auto-generated captions for all eight 
 
 ## Supplemental material
 
-- [Annotated French games](../pgn/french-defense-annotated-games.pgn): 61 supplied games, all played by Aman as Black.
+- [Download all 61 games](../pgn/french-defense-games.pgn?raw=1)
 - [Original French cheatsheet](../guides/french-defense.md): retained unchanged for comparison.

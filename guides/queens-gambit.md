@@ -1,5 +1,7 @@
 # The Queen's Gambit, as Aman Hambleton Plays It
 
+[Download all 159 games](../pgn/queens-gambit-games.pgn?raw=1) · [All speedruns](../README.md#full-game-collections)
+
 **A practical White repertoire distilled from Chessbrah's 400–2600 speedrun**
 
 This is a guide to decisions, not a promise that every game reaches one memorised position. Aman begins with `1.d4` and `2.c4`, takes space when Black permits it, and then lets the pawn structure decide the plan. Across 22 episodes and 159 games, the recurring lesson is simple: **win the centre first; use it to make your pieces easy to play.**

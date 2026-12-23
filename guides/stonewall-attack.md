@@ -227,7 +227,7 @@ Before every move, ask:
 
 ## Study files
 
-- [Full annotated White game collection](../pgn/stonewall-attack-annotated-games.pgn)
+- [Download all 116 games](../pgn/stonewall-attack-games.pgn?raw=1)
 - [Timestamped source index](../sources/stonewall-attack-speedrun.md)
 - [Original Stonewall cheatsheet](stonewall.md), preserved unchanged
 

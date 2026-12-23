@@ -1,5 +1,7 @@
 # Queen's Gambit Speedrun Source Index
 
+[Download all 159 games](../pgn/queens-gambit-games.pgn?raw=1) · [All speedruns](../README.md#full-game-collections)
+
 Primary source: [Aman's Queen's Gambit Speedrun](https://www.youtube.com/playlist?list=PLUjxDD7HNNTgUtmFtlWp2W3Lu9RKRziZv), 22 episodes covering the 400–500 through 2500–2600 rating bands.
 
 The videos remain authoritative. The attached 159-game PGN was cross-referenced with English auto-generated captions. Timestamps below identify representative teaching moments; auto-captions can mishear chess notation, so positions were checked against the PGN.

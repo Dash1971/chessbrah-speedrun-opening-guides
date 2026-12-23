@@ -288,7 +288,7 @@ Aman's rule is positional: bishop trades are good or bad because of the pawn str
 
 ## Study files
 
-- [Full annotated French game collection](../pgn/french-defense-annotated-games.pgn)
+- [Download all 61 games](../pgn/french-defense-games.pgn?raw=1)
 - [Timestamped source index](../sources/french-defense-speedrun.md)
 - [Original French cheatsheet](french-defense.md), preserved unchanged
 

@@ -1,34 +1,66 @@
 # Chessbrah Speedrun Opening Guides
 
-Practical chess-opening guides distilled from Chessbrah speedruns, supported by annotated PGNs, diagrams, source links, and game-study references.
+## Full game collections
 
-The aim is not to replace the videos. It is to preserve the teaching framework: recurring structures, decisions, plans, exceptions, and practical move-order rules that players can carry into their own games.
+**[Download all 17 PGNs in one ZIP](pgn/chessbrah-speedruns.zip?raw=1)** · [Compare results](guides/speedrun-results.md) · [Replay individual games](sources/speedrun-results.csv)
+
+Each PGN includes every game in the run, in the same order as the results report. Games include annotations and video links where available.
+
+| Speedrun | Games | Full collection | Opening guide |
+| :--- | ---: | :--- | :--- |
+| Building Habits V1 | 394 | [Download PGN](pgn/building-habits-v1-games.pgn?raw=1) | [Guide](guides/building-habits-v1.md) |
+| Building Habits V2 | 527 | [Download PGN](pgn/building-habits-v2-games.pgn?raw=1) | [Guide](guides/building-habits-v2.md) |
+| English | 111 | [Download PGN](pgn/english-opening-games.pgn?raw=1) | — |
+| Eric’s 1.e4 | 172 | [Download PGN](pgn/eric-e4-games.pgn?raw=1) | — |
+| Eric’s Caro-Kann | 148 | [Download PGN](pgn/eric-caro-kann-games.pgn?raw=1) | [Guide](guides/eric-caro-kann.md) |
+| French Defense | 61 | [Download PGN](pgn/french-defense-games.pgn?raw=1) | [Guide](guides/french-speedrun.md) |
+| King’s Indian Attack | 88 | [Download PGN](pgn/kings-indian-attack-games.pgn?raw=1) | [Guide](guides/kings-indian-attack.md) |
+| King’s Indian Defense | 86 | [Download PGN](pgn/kings-indian-defense-games.pgn?raw=1) | [Guide](guides/kings-indian-defense.md) |
+| London System | 130 | [Download PGN](pgn/london-system-games.pgn?raw=1) | [Guide](guides/london-system.md) |
+| Philidor as Black | 146 | [Download PGN](pgn/philidor-black-games.pgn?raw=1) | — |
+| Philidor as White | 146 | [Download PGN](pgn/philidor-white-games.pgn?raw=1) | — |
+| Polish / Orangutan | 183 | [Download PGN](pgn/polish-opening-games.pgn?raw=1) | [Guide](guides/orangutan.md) |
+| Queen’s Gambit | 159 | [Download PGN](pgn/queens-gambit-games.pgn?raw=1) | [Guide](guides/queens-gambit.md) |
+| Stonewall as Black | 101 | [Download PGN](pgn/stonewall-defense-games.pgn?raw=1) | [Guide](guides/stonewall-defense.md) |
+| Stonewall as White | 116 | [Download PGN](pgn/stonewall-attack-games.pgn?raw=1) | [Guide](guides/stonewall-attack.md) |
+| Taimanov V1 | 84 | [Download PGN](pgn/taimanov-v1-games.pgn?raw=1) | [Guide](guides/taimanov-sicilian.md) |
+| Taimanov V2 | 113 | [Download PGN](pgn/taimanov-v2-games.pgn?raw=1) | [Guide](guides/taimanov-v2.md) |
+| **Total** | **2,765** | | |
 
 ## Speedrun results
 
-[Explore 2,765 games across 17 collections](guides/speedrun-results.md) · Compare win rates, rating ranges and fair-play closures, or replay the 408-move draw that ended Aman's 132-game winning streak in the Polish Opening.
+[Compare the 17 runs](guides/speedrun-results.md) by win rate, rating range and fair-play closures. Replay the 408-move draw that ended Aman’s 132-game winning streak in the Polish Opening.
 
-## Guides
+## Guides and lessons
 
-- [The Taimanov, as Aman Hambleton Plays It — V2](guides/taimanov-v2.md)
-- [The Taimanov, as Aman Hambleton Plays It — What Changed in V2?](guides/taimanov-v2-comparison.md)
-- [The London System, as Aman Hambleton Plays It](guides/london-system.md)
-- [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
-- [Building Chess Habits — What Changed in V2?](guides/building-habits-v2-comparison.md)
-- [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
-- [The Nimzo-Indian, as Aman Hambleton Plays It — Building Habits Level 4](guides/nimzo-indian.md)
-- [The Ruy López, as Aman Hambleton Plays It — Building Habits Level 4](guides/ruy-lopez.md)
-- [Building Chess Habits V1, as Aman Hambleton Teaches It](guides/building-habits-v1.md)
-- [The Stonewall Attack, as Aman Hambleton Plays It](guides/stonewall-attack.md)
-- [The Stonewall Defense, as Aman Hambleton Plays It](guides/stonewall-defense.md)
-- [The French Defense, as Aman Hambleton Plays It](guides/french-speedrun.md)
-- [The Stonewall Playbook](guides/stonewall.md)
-- [The French Defense Playbook](guides/french-defense.md)
-- [The Taimanov, as Aman Hambleton Plays It](guides/taimanov-sicilian.md)
-- [The Queen's Gambit, as Aman Hambleton Plays It](guides/queens-gambit.md)
-- [The Orangutan, as Aman Hambleton Plays It](guides/orangutan.md)
-- [The King's Indian Defense, as Aman Hambleton Plays It](guides/kings-indian-defense.md)
-- [The King's Indian Attack, as Aman Hambleton Plays It](guides/kings-indian-attack.md)
+- **Building Habits** · [V1 vs V2](guides/building-habits-v2-comparison.md) · [Ten lessons in PDF](guides/building-habits-v2-comparison.pdf) · [20 practice positions](pgn/building-habits-v2-comparison.pgn)
+- **Taimanov** · [V1 vs V2](guides/taimanov-v2-comparison.md) · [Printable comparison](guides/taimanov-v2-comparison.pdf) · [V2 cheat sheet](guides/taimanov-v2-cheat-sheet.pdf)
+- **Playbooks** · [Stonewall](guides/stonewall.md) · [French Defense](guides/french-defense.md)
+
+### Building Habits V1 opening lessons
+
+These games are already in the 394-game Building Habits V1 collection.
+
+| Guide | Interactive study | Practice | Selected games |
+| --- | --- | --- | --- |
+| [Nimzo-Indian](guides/nimzo-indian.md) | [33 lessons](https://lichess.org/study/Ht5TZQ4C) · [Editable PGN](pgn/nimzo-indian-lichess.pgn) | [Cheat sheet](guides/nimzo-indian-cheat-sheet.pdf) · [30 positions](pgn/nimzo-indian-repertoire.pgn) | [6 games](pgn/nimzo-indian-games.pgn) · [Videos](sources/nimzo-indian.md) · [Checks](sources/nimzo-indian-validation.md) |
+| [Ruy López](guides/ruy-lopez.md) | [34 lessons](https://lichess.org/study/g42PJebG) · [Editable PGN](pgn/ruy-lopez-lichess.pgn) | [Cheat sheet](guides/ruy-lopez-cheat-sheet.pdf) · [30 positions](pgn/ruy-lopez-repertoire.pgn) | [26 games](pgn/ruy-lopez-games.pgn) · [Videos](sources/ruy-lopez.md) · [Checks](sources/ruy-lopez-validation.md) |
+
+### Opening practice and sources
+
+| Speedrun | Practice | Sources |
+| --- | --- | --- |
+| Building Habits | [Level comparison](guides/building-habits-v2-comparison.md) | [V1 index](sources/building-habits-v1.md) · [V2 index](sources/building-habits-v2.md) |
+| Eric’s Caro-Kann | [22 positions](pgn/eric-caro-kann-repertoire.pgn) | [Index](sources/eric-caro-kann.md) · [Checks](sources/eric-caro-kann-validation.md) |
+| French Defense | [Playbook](guides/french-defense.md) | [Index](sources/french-defense-speedrun.md) |
+| King’s Indian Attack | [Repertoire](pgn/kings-indian-attack-repertoire.pgn) | [Index](sources/kings-indian-attack-speedrun.md) |
+| King’s Indian Defense | [48 lessons](https://lichess.org/study/BL5xxc3A) · [Editable PGN](pgn/kings-indian-defense-lichess.pgn) · [29 positions](pgn/kings-indian-defense-repertoire.pgn) · [Cheat sheet](guides/kings-indian-defense-cheat-sheet.pdf) | [Index](sources/kings-indian-defense.md) · [Checks](sources/kings-indian-defense-validation.md) |
+| London System | [22 positions](pgn/london-system-repertoire.pgn) | [Index](sources/london-system.md) · [Video links](sources/london-system-video-links.json) · [Checks](sources/london-system-validation.md) |
+| Polish / Orangutan | [Repertoire](pgn/orangutan-repertoire.pgn) | [Index](sources/orangutan-speedrun.md) |
+| Queen’s Gambit | [Repertoire](pgn/queens-gambit-repertoire.pgn) | [Index](sources/queens-gambit-speedrun.md) |
+| Stonewall | [Playbook](guides/stonewall.md) | [Black index](sources/stonewall-defense-speedrun.md) · [White index](sources/stonewall-attack-speedrun.md) |
+| Taimanov V1 | [12 model lines](pgn/taimanov-sicilian-repertoire.pgn) | [Index](sources/taimanov-v1.md) · [Teaching moments](sources/taimanov-speedrun.md) · [Draft review](REVIEW.md) |
+| Taimanov V2 | [26 positions](pgn/taimanov-v2-repertoire.pgn) | [Index](sources/taimanov-v2.md) · [Checks](sources/taimanov-v2-validation.md) |
 
 ## Openings as Bobby Fischer played them
 
@@ -40,51 +72,7 @@ These companion guides follow 30 games from the [MVP Chess playlist](https://www
 | [Najdorf Sicilian](guides/fischer-najdorf.md) | Two recaptures on f6, then five games from White’s side | [Cheat sheet](guides/fischer-najdorf-cheat-sheet.pdf) · [29 positions](pgn/fischer-najdorf-repertoire.pgn) | [11 games](pgn/fischer-najdorf-games.pgn) · [Videos](sources/fischer-najdorf.md) |
 | [King’s Indian Defense](guides/fischer-kings-indian-defense.md) | The knight routes after d5 and the moment to open the g7-bishop’s diagonal | [Cheat sheet](guides/fischer-kings-indian-defense-cheat-sheet.pdf) · [30 positions](pgn/fischer-kings-indian-defense-repertoire.pgn) | [8 games](pgn/fischer-kings-indian-defense-games.pgn) · [Videos](sources/fischer-kings-indian-defense.md) |
 
-## Study material
-
-- Taimanov V1 — [84 complete games from 20 episodes](pgn/taimanov-v1-games.pgn) · [game index, video links and 21 additional games](sources/taimanov-v1.md)
-- Taimanov V2 — [one-page cheat sheet](guides/taimanov-v2-cheat-sheet.pdf) · [side-by-side comparison](guides/taimanov-v2-comparison.pdf)
-- [Taimanov V2 — all 113 games from 21 episodes, with YouTube timestamps and move notes](pgn/taimanov-v2-games.pgn)
-- [Taimanov V2 — 26 annotated study chapters](pgn/taimanov-v2-repertoire.pgn)
-- [Taimanov V2 — game and video index](sources/taimanov-v2.md) · [Original Chess.com scores](sources/taimanov-v2-original-games.pgn) · [Stockfish checks](sources/taimanov-v2-validation.md)
-- [Aman’s London — all 130 recovered five-minute games](pgn/london-system-games.pgn)
-- [Aman’s London — 22 annotated study chapters](pgn/london-system-repertoire.pgn)
-- [Aman’s London — unchanged Chess.com source export](sources/london-system-original-games.pgn)
-- [Aman’s London — embedded video-link coverage and precision](sources/london-system-video-links.json)
-- [Aman’s London sources, account provenance and game index](sources/london-system.md)
-- [Aman’s London Stockfish findings and reproducible checks](sources/london-system-validation.md)
-- [Eric’s Caro-Kann — all 148 supplied games](pgn/eric-caro-kann-games.pgn)
-- [Eric’s Caro-Kann — 22 annotated study chapters](pgn/eric-caro-kann-repertoire.pgn)
-- [Eric’s Caro-Kann source and game index](sources/eric-caro-kann.md)
-- [Eric’s Caro-Kann Stockfish findings and reproducible checks](sources/eric-caro-kann-validation.md)
-- Building Habits V1 and V2 — [ten side-by-side lessons (PDF)](guides/building-habits-v2-comparison.pdf) · [20 replayable positions (PGN)](pgn/building-habits-v2-comparison.pgn)
-- [Building Habits V2 — all 527 games](pgn/building-habits-v2-games.pgn)
-- [Building Habits V2 complete source index](sources/building-habits-v2.md)
-- Nimzo-Indian — [one-page cheat sheet](guides/nimzo-indian-cheat-sheet.pdf) · [30 annotated positions](pgn/nimzo-indian-repertoire.pgn) · [6 complete games](pgn/nimzo-indian-games.pgn)
-- [Nimzo-Indian — 33 interactive lessons on Lichess](https://lichess.org/study/Ht5TZQ4C) · [Editable study PGN](pgn/nimzo-indian-lichess.pgn) · [game and video index](sources/nimzo-indian.md) · [Stockfish checks](sources/nimzo-indian-validation.md)
-- Ruy López — [one-page cheat sheet](guides/ruy-lopez-cheat-sheet.pdf) · [30 annotated positions](pgn/ruy-lopez-repertoire.pgn) · [26 complete games](pgn/ruy-lopez-games.pgn)
-- [Ruy López — game and video index](sources/ruy-lopez.md) · [Stockfish checks](sources/ruy-lopez-validation.md)
-- [Ruy López — 34 interactive lessons on Lichess](https://lichess.org/study/g42PJebG) · [Editable study PGN](pgn/ruy-lopez-lichess.pgn)
-- [Building Habits V1 — all 394 games](pgn/building-habits-v1-games.pgn)
-- [Building Habits V1 complete source index](sources/building-habits-v1.md)
-- [Annotated Stonewall Attack games](pgn/stonewall-attack-annotated-games.pgn)
-- [Stonewall Attack speedrun source index](sources/stonewall-attack-speedrun.md)
-- [Annotated Stonewall Defense games](pgn/stonewall-defense-annotated-games.pgn)
-- [Stonewall Defense speedrun source index](sources/stonewall-defense-speedrun.md)
-- [Annotated French Defense games](pgn/french-defense-annotated-games.pgn)
-- [French Defense speedrun source index](sources/french-defense-speedrun.md)
-- [Annotated Taimanov repertoire PGN](pgn/taimanov-sicilian-repertoire.pgn)
-- [Taimanov speedrun source index](sources/taimanov-speedrun.md)
-- [Annotated Queen's Gambit repertoire PGN](pgn/queens-gambit-repertoire.pgn)
-- [Queen's Gambit speedrun source index](sources/queens-gambit-speedrun.md)
-- [Annotated Orangutan repertoire PGN](pgn/orangutan-repertoire.pgn)
-- [Orangutan speedrun source index](sources/orangutan-speedrun.md)
-- King's Indian Defense — [one-page cheat sheet](guides/kings-indian-defense-cheat-sheet.pdf) · [29 annotated positions](pgn/kings-indian-defense-repertoire.pgn) · [86 complete games](pgn/kings-indian-defense-games.pgn)
-- [King's Indian Defense — game and video index](sources/kings-indian-defense.md) · [Original Chess.com scores](sources/kings-indian-defense-original-games.pgn) · [Stockfish checks](sources/kings-indian-defense-validation.md)
-- [King's Indian Defense — 48 interactive lessons on Lichess](https://lichess.org/study/BL5xxc3A) · [Editable study PGN](pgn/kings-indian-defense-lichess.pgn)
-- [Annotated King's Indian Attack repertoire PGN](pgn/kings-indian-attack-repertoire.pgn)
-- [King's Indian Attack speedrun source index](sources/kings-indian-attack-speedrun.md)
-- [Review notes for the contributed Taimanov draft](REVIEW.md)
+## Diagrams and verification
 
 The Nimzo-Indian guide follows all six games in which Aman played the opening as Black in Building Habits V1. Its 30 diagrams include two games that reached the same position after 8...b6. Try both continuations and three review exercises in the practice PGN.
 
@@ -98,7 +86,9 @@ Aman’s London guide includes 22 study diagrams and five topics illustrated wit
 
 Eric’s Caro-Kann guide adds 22 Black-oriented, game-derived diagrams, with Stockfish-checked tactical corrections and explicit distinctions between played moves and editorial analysis. Building Habits V2 adds 15 instructional boards across its four levels; V1 adds 14. The transcript-led Stonewall Attack, Stonewall Defense, and French guides add 41 diagrams: 13 White-oriented Stonewall Attack boards, 13 Black-oriented Stonewall Defense boards, and 15 Black-oriented French boards. The Taimanov guide includes 13 annotated boards; the Queen's Gambit adds 15; the Orangutan and King's Indian Attack add 16 each. The SVGs are built from validated FENs or legal SAN sequences by the reproducible rendering scripts.
 
-To regenerate them:
+Run `python3 scripts/build_speedrun_collections.py` to rebuild the ZIP after editing a game. Add `--check` to verify the downloads against the report without writing files.
+
+The following commands rebuild and check the guide assets.
 
 ```sh
 python3 -m pip install -r scripts/requirements.txt
@@ -123,6 +113,7 @@ python3 scripts/build_ruy_lopez.py --check
 python3 scripts/render_building_habits_v2_diagrams.py
 python3 scripts/build_fischer.py
 python3 scripts/build_fischer.py --check
+python3 scripts/build_speedrun_collections.py --check
 ```
 
 The Fischer guides use the full game PGNs, position notes and recorded Stockfish searches in this repository. To rebuild their optional print sheets, install `scripts/requirements-fischer.txt` with pip and run `python3 scripts/fischer_sheets.py`. The print layout uses Georgia Bold where available and Times Bold elsewhere.
