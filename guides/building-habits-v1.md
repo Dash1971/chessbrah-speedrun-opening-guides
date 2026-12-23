@@ -21,7 +21,7 @@ The goal is to play "high percentage moves" often enough that development, king 
 9. [The first exceptions](#9-the-first-exceptions)
 10. [Passed pawns and basic mates](#10-passed-pawns-and-basic-mates)
 11. [Level 3: leave autopilot](#11-level-3-leave-autopilot)
-12. [Choose the best available square](#12-choose-the-best-available-square)
+12. [Choose the best available square](#12-choose-the-best-available-square) · [Which file will open?](#which-file-will-open)
 13. [Build a small opening notebook](#13-build-a-small-opening-notebook)
 14. [Level 4: remove the hard prohibitions](#14-level-4-remove-the-hard-prohibitions)
 15. [Weak squares, colour complexes, and outposts](#15-weak-squares-colour-complexes-and-outposts)
@@ -258,7 +258,86 @@ For a rook, ask:
 - Is there a semi-open file with a target?
 - Can the rook stand behind a passed pawn?
 - Can it oppose the enemy queen or rook?
-- Will a central file open after a pawn break?
+- Which files will the pawns leave after the next break and recapture?
+
+### Which file will open?
+
+**Picture the recapture before you move a rook.** If a pawn takes diagonally, it leaves one file and lands on another. Follow the pawn that takes back, too. You may end up wanting a rook behind a pawn that stays put.
+
+Try to name **two squares**, one for each rook. If a rook already has a good file, leave it there. An open file has no pawns of either colour. A file is half-open for you if your opponent still has a pawn on it and you don’t. Pieces can still block either kind of file.
+
+#### The Ruy López · White wants d4
+
+[Game 308](https://lichess.org/study/rIuP5exC/xIZL9sKX#29) · [Part 27 at 2:27:32](https://youtu.be/x82SIL6XCHI?t=8852s) · [Play chapter 46](https://lichess.org/study/6wHZjuWz/9qvk3MCl)
+
+**Black to move after 15.Ng3.** The queen on c7 looks down a crowded file. If White plays `d4`, which two black pawns could take there? Which files would they leave?
+
+| Before the break | After 19.Qxd4 |
+|:--|:--|
+| <a href="https://lichess.org/study/6wHZjuWz/9qvk3MCl"><img src="assets/building-habits-v1/rook-308.svg" alt="Black to play. The c5- and e5-pawns can capture on d4." width="365"/></a> | <a href="https://lichess.org/study/6wHZjuWz/9qvk3MCl"><img src="assets/building-habits-v1/rook-308-after.svg" alt="Black’s queen on c7 can now take the bishop on c2. White still has a pawn on e4." width="365"/></a> |
+
+Aman played **`15...Rfe8`**. He expects the c- and e-files to become useful. His queen is already on c7, so he starts with the e-file and leaves the a-rook free.
+
+1. `16.d4 cxd4 17.cxd4` takes both c-pawns off the c-file. The knight on c6 still blocks the queen.
+2. `17...exd4 18.Nxd4` takes Black’s pawn off e5. White still has a pawn on e4, so the e-file is **half-open for Black**. The bishops on e7 and e6 still stand in the rook’s way.
+3. `18...Nxd4 19.Qxd4` clears c6. Look down from c7 again. **`19...Qxc2`** wins the bishop.
+
+The queen was the first piece to benefit. When you see a file about to open, check what you already have on it.
+
+#### The pawn left behind
+
+[Game 188](https://lichess.org/study/zGJk2k1s/p27bFzPj#25) · [Part 17 at 35:59](https://youtu.be/7u8KXf-KzEE?t=2159s) · [Play chapter 42](https://lichess.org/study/6wHZjuWz/lidYDYWO)
+
+**Black to move after 13.O-O.** You want to play `...d5`. It’s tempting to put a rook on d8 to help the push. Play out `...d5 exd5 ...exd5` in your head. Which pawn will White be able to attack down a half-open file?
+
+| Before the break | After 17.a4 |
+|:--|:--|
+| <a href="https://lichess.org/study/6wHZjuWz/lidYDYWO"><img src="assets/building-habits-v1/rook-188.svg" alt="Black has doubled e-pawns. The e6-pawn can recapture on d5." width="365"/></a> | <a href="https://lichess.org/study/6wHZjuWz/lidYDYWO"><img src="assets/building-habits-v1/rook-188-after.svg" alt="The e6-pawn has moved to d5. The rook on e8 now defends e5." width="365"/></a> |
+
+Aman kept the f-rook on its half-open file and played **`13...Rae8`**. After `14.b5 axb5 15.Nxb5 d5 16.exd5 exd5`, the pawn from e6 stands on d5. White has no e-pawn left to block an attack down the file. Black’s rook already defends **e5**. [Aman returns to the same decision in Part 26](https://youtu.be/G6niGwNcxX4?t=181s).
+
+#### Two ways to prepare for a trade
+
+| Who captures first? · White to move | Can you double first? · Black to move |
+|:--|:--|
+| <a href="https://lichess.org/study/6wHZjuWz/n7okhD6c"><img src="assets/building-habits-v1/rook-213.svg" alt="After 14...e6 White can take on e6 or wait for Black to take on d5." width="365"/></a> | <a href="https://lichess.org/study/6wHZjuWz/QPiCPruO"><img src="assets/building-habits-v1/rook-301.svg" alt="After 18.a3 Black can lift the a-rook before exchanging on b4." width="365"/></a> |
+| [Game 213](https://lichess.org/study/zGJk2k1s/i2LT9zns#28) · [Part 19 at 1:26:02](https://youtu.be/qK0Ds5vLAjE?t=5162s) · [Play chapter 43](https://lichess.org/study/6wHZjuWz/n7okhD6c) | [Game 301](https://lichess.org/study/rIuP5exC/Fs5JAGu6#35) · [Part 27 at 1:10:10](https://youtu.be/x82SIL6XCHI?t=4210s) · [Play chapter 45](https://lichess.org/study/6wHZjuWz/QPiCPruO) |
+
+**Game 213.** If White plays `dxe6`, the d-file becomes attractive. If Black plays `...exd5` and White replies `exd5`, White has a pawn on d5 again and the **e-file** opens. Aman kept the tension with **`15.Rfe1`**. Black chose a third option, `15...e5`, closing the centre. Aman switched to `16.a4` with his other rook already on the open c-file.
+
+**Game 301.** After `...axb4 axb4`, both a-pawns will have left the file. Aman got both rooks ready with **`18...Ra6 19.Qd2 Rea8`**. Only then came `20.Rac1 axb4 21.axb4 Ra2`. The rook on a2 attacks the bishop on c2. Its partner on a8 protects it.
+
+#### Same first rook, different second rook
+
+Black has already put a rook on c8 in both games. **Where should the f8-rook go?** Compare the black d-pawns before you look at the answers.
+
+| Game 338 · After 12.Rc1 | Game 340 · After 13.Qb1 |
+|:--|:--|
+| <a href="https://lichess.org/study/6wHZjuWz/CHdC7b0H"><img src="assets/building-habits-v1/rook-338-second.svg" alt="Black’s d-pawn is on d6. White can recapture on d4 with the e3-pawn." width="365"/></a> | <a href="https://lichess.org/study/6wHZjuWz/0IWcEt3a"><img src="assets/building-habits-v1/rook-340-second.svg" alt="Black’s d-pawn has reached d5 and is in contact with the white c4-pawn." width="365"/></a> |
+| [Game 338](https://lichess.org/study/rIuP5exC/Dl5asLey#21) · [Part 29 at 17:36](https://youtu.be/TISxvO2dr1c?t=1056s) · [Play chapter 47](https://lichess.org/study/6wHZjuWz/CHdC7b0H) | [Game 340](https://lichess.org/study/rIuP5exC/0keHpbgq#21) · [Part 29 at 37:35](https://youtu.be/TISxvO2dr1c?t=2255s) · [Play chapter 48](https://lichess.org/study/6wHZjuWz/0IWcEt3a) |
+
+**Game 338 · `12...Rfe8`.** Black’s d-pawn is still on d6. After a possible `...cxd4 exd4`, White’s e-pawn would leave the e-file. The rook would back up e6 and could also support `...e5`. White took on c5 instead. When the d-file opened later, Aman moved the rook across with `19...Red8`.
+
+**Game 340 · `13...Rfd8`.** Now d5 is in contact with c4. Both the c- and d-files could open. In the game `16.dxe5` took White’s d-pawn off the file, `17.cxd5 exd5` replaced Black’s d-pawn, and `19...dxe4` cleared the file. White traded rooks on d8 on the very next move.
+
+#### Two more tests
+
+| Game 267 · After 13.Qe1 | Game 365 · After 16.Ba4 |
+|:--|:--|
+| <a href="https://lichess.org/study/6wHZjuWz/b3TuETqH"><img src="assets/building-habits-v1/rook-267.svg" alt="Black to move. The b-file is half-open. The white queen is on e1." width="365"/></a> | <a href="https://lichess.org/study/6wHZjuWz/V2Kwsyn7"><img src="assets/building-habits-v1/rook-365.svg" alt="Black to move. White’s e4-pawn and Black’s d5-pawn can trade." width="365"/></a> |
+| Do you want the half-open b-file or the file facing White’s queen? | Do you double on e or move behind your queen? |
+| [Game 267](https://lichess.org/study/Z64tYEjz/pLjzpc7J#25) · [Part 24 at 18:10](https://youtu.be/wCtwz3qcvwQ?t=1090s) · [Play chapter 44](https://lichess.org/study/6wHZjuWz/b3TuETqH) | [Game 365](https://lichess.org/study/Hp5lBBED/7pTY1wST#31) · [Part 31 at 5:01](https://youtu.be/QJy3p0TOfQw?t=301s) · [Play chapter 49](https://lichess.org/study/6wHZjuWz/V2Kwsyn7) |
+
+<details>
+<summary>See how Aman chose</summary>
+
+**Game 267.** The pawn on b3 is well defended. Aman chose `13...Rfe8`, which also supports a possible `...e5`. After `14.e4 Bh7 15.f5 exf5 16.exf5` both e-pawns had left the file. The knight on e5 was pinned to the queen on e1. [See Aman point out the pin](https://youtu.be/wCtwz3qcvwQ?t=1145s).
+
+**Game 365.** Aman already had a rook on e8. He played `16...Rd8` because the central pawns could trade. Ten moves later `26.exd5 Qxd5` opened the d-file. After `27.c4 Qd3 28.Qxd3 Rxd3`, the rook reached the third rank.
+
+</details>
+
+[All eight video explanations and original games](../sources/building-habits-v1.md#rook-placement)
 
 ### Keep or resolve the tension?
 
@@ -408,7 +487,7 @@ Before every move:
 5. Can I castle safely?
 6. Is there a basic check, fork, pin, skewer, or discovered attack at my current level?
 7. What becomes open or weak if I trade?
-8. Which file, square, or pawn is the real target?
+8. After the likely pawn exchanges, which files will open and which pawn will need defending?
 9. Can I make a threat of my own instead of only reacting?
 10. In an endgame, should the king come forward, should the rook go behind a pawn, or is there a known position to recall?
 
@@ -421,6 +500,7 @@ When you have no plan:
 
 ## Study files
 
+- [Eight interactive rook lessons on Lichess](https://lichess.org/study/6wHZjuWz/lidYDYWO) · [Download the lesson PGN](../pgn/building-habits-v1-rook-files.pgn)
 - [All 394 Building Habits V1 games](../pgn/building-habits-v1-games.pgn)
 - [Complete playlist and timestamped source index](../sources/building-habits-v1.md)
 

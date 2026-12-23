@@ -116,6 +116,23 @@ The playlist places Part 22 before Part 21. The inventory below preserves that a
 - [Part 29, 3:18](https://www.youtube.com/watch?v=TISxvO2dr1c&t=198s) — occupy the outpost after removing the bishop that controlled it.
 - [Part 29, 52:40](https://www.youtube.com/watch?v=TISxvO2dr1c&t=3160s) — another explicit outpost lesson.
 
+### Rook placement
+
+[Back to the illustrated lesson](../guides/building-habits-v1.md#which-file-will-open) · [Eight positions in PGN](../pgn/building-habits-v1-rook-files.pgn)
+
+The video links start near Aman’s explanation. Each game link goes to the position before his rook move. The exercises follow the moves played. Alternative moves carry feedback for the learner.
+
+| Game | Aman explains | Play | Decision |
+| --- | --- | --- | --- |
+| [188](https://lichess.org/study/zGJk2k1s/p27bFzPj#25) | [Part 17 at 35:59](https://youtu.be/7u8KXf-KzEE?t=2159s) | [Ch. 42](https://lichess.org/study/6wHZjuWz/lidYDYWO) | Leave the f-rook in place and protect e5 after the d-pawn advances. |
+| [213](https://lichess.org/study/zGJk2k1s/i2LT9zns#28) | [Part 19 at 1:26:02](https://youtu.be/qK0Ds5vLAjE?t=5162s) | [Ch. 43](https://lichess.org/study/6wHZjuWz/n7okhD6c) | Compare dxe6 with ...exd5 exd5. Black instead closes the centre. |
+| [267](https://lichess.org/study/Z64tYEjz/pLjzpc7J#25) | [Part 24 at 18:10](https://youtu.be/wCtwz3qcvwQ?t=1090s) | [Ch. 44](https://lichess.org/study/6wHZjuWz/b3TuETqH) | The b3-pawn is well defended. After f5 and two captures the rook on e8 pins the knight to the queen. |
+| [301](https://lichess.org/study/rIuP5exC/Fs5JAGu6#35) | [Part 27 at 1:10:10](https://youtu.be/x82SIL6XCHI?t=4210s) | [Ch. 45](https://lichess.org/study/6wHZjuWz/QPiCPruO) | Double on the a-file before the a-pawns take on b4. |
+| [308](https://lichess.org/study/rIuP5exC/xIZL9sKX#29) | [Part 27 at 2:27:32](https://youtu.be/x82SIL6XCHI?t=8852s) | [Ch. 46](https://lichess.org/study/6wHZjuWz/9qvk3MCl) | Anticipate d4. The c-file opens for the queen and the e-file becomes half-open for Black. |
+| [338](https://lichess.org/study/rIuP5exC/Dl5asLey#21) | [Part 29 at 17:36](https://youtu.be/TISxvO2dr1c?t=1056s) | [Ch. 47](https://lichess.org/study/6wHZjuWz/CHdC7b0H) | Choose c8 and e8 with ...cxd4 and ...e5 in mind. |
+| [340](https://lichess.org/study/rIuP5exC/0keHpbgq#21) | [Part 29 at 37:35](https://youtu.be/TISxvO2dr1c?t=2255s) | [Ch. 48](https://lichess.org/study/6wHZjuWz/0IWcEt3a) | With the pawn on d5, prepare the c- and d-files. |
+| [365](https://lichess.org/study/Hp5lBBED/7pTY1wST#31) | [Part 31 at 5:01](https://youtu.be/QJy3p0TOfQw?t=301s) | [Ch. 49](https://lichess.org/study/6wHZjuWz/V2Kwsyn7) | Reconsider doubling on e when the e4- and d5-pawns can trade. |
+
 ## PGN provenance
 
 The published PGN contains the same 394 games, in the same order and with the same main lines and results, as the supplied V1 collection. Its enriched headers preserve the existing episode, timestamp, Lichess chapter, and attribution data:
