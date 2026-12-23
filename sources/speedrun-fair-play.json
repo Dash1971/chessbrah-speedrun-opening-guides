@@ -1,0 +1,99 @@
+{
+  "checked": "2026-12-23",
+  "accounts": 273,
+  "status_counts": {
+    "basic": 192,
+    "premium": 51,
+    "closed:abuse": 2,
+    "closed:fair_play_violations": 17,
+    "closed": 11
+  },
+  "losses": 20,
+  "collections": {
+    "Building Habits V2": {
+      "opponents": 134,
+      "accounts": 1,
+      "losses": 1
+    },
+    "Building Habits V1": {
+      "opponents": 86,
+      "accounts": 8,
+      "losses": 10
+    },
+    "Polish / Orangutan": {
+      "opponents": 3,
+      "accounts": 1,
+      "losses": 1
+    },
+    "Eric’s 1.e4": {
+      "opponents": 6,
+      "accounts": 0,
+      "losses": 0
+    },
+    "Queen’s Gambit": {
+      "opponents": 7,
+      "accounts": 0,
+      "losses": 0
+    },
+    "Eric’s Caro-Kann": {
+      "opponents": 7,
+      "accounts": 2,
+      "losses": 2
+    },
+    "Philidor as White": {
+      "opponents": 3,
+      "accounts": 1,
+      "losses": 1
+    },
+    "Philidor as Black": {
+      "opponents": 3,
+      "accounts": 0,
+      "losses": 0
+    },
+    "London System": {
+      "opponents": 8,
+      "accounts": 1,
+      "losses": 1
+    },
+    "Stonewall as White": {
+      "opponents": 1,
+      "accounts": 0,
+      "losses": 0
+    },
+    "Taimanov V2": {
+      "opponents": 2,
+      "accounts": 0,
+      "losses": 0
+    },
+    "English": {
+      "opponents": 6,
+      "accounts": 2,
+      "losses": 3
+    },
+    "Stonewall as Black": {
+      "opponents": 1,
+      "accounts": 0,
+      "losses": 0
+    },
+    "King’s Indian Attack": {
+      "opponents": 2,
+      "accounts": 0,
+      "losses": 0
+    },
+    "King’s Indian Defense": {
+      "opponents": 1,
+      "accounts": 0,
+      "losses": 0
+    },
+    "Taimanov V1": {
+      "opponents": 2,
+      "accounts": 0,
+      "losses": 0
+    },
+    "French Defense": {
+      "opponents": 1,
+      "accounts": 1,
+      "losses": 1
+    }
+  }
+}

@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Chessbrah speedrun results · 2021–2026</title>
+    <style>
+      :root {
+        --ink: #102e32;
+        --muted: #4a6260;
+        --paper: #fbf9f2;
+        --win: #117568;
+        --loss: #c54335;
+        --draw: #e3a537;
+        --rule: #d9dfd7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.5 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main,
+      .mast {
+        width: min(1160px, 92%);
+        margin: auto;
+      }
+      header {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .mast {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        padding: 34px 0 30px;
+      }
+      .emblem {
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 27%;
+        height: 100%;
+        display: grid;
+        place-items: center;
+        z-index: -1;
+        background: repeating-conic-gradient(#1a4042 0 25%, transparent 0 50%) 50% 50%/124px 124px;
+        mask-image: linear-gradient(to right, transparent, #000 18%);
+      }
+      .emblem svg {
+        height: 190px;
+        width: 170px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: Georgia, serif;
+        line-height: 1.1;
+        font-weight: normal;
+        letter-spacing: -0.035em;
+      }
+      h1 {
+        font-size: clamp(36px, 5.4vw, 72px);
+        margin: 11px 0 18px;
+      }
+      h2 {
+        font-size: clamp(30px, 3.5vw, 45px);
+      }
+      h3 {
+        font-size: 31px;
+      }
+      .eyebrow,
+      th,
+      .metrics small,
+      .subhead {
+        font-weight: 700;
+        font-size: 12px;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+      .eyebrow {
+        color: #90ddc9;
+      }
+      .metrics {
+        display: flex;
+        gap: clamp(25px, 6.5vw, 88px);
+      }
+      .metrics b {
+        display: block;
+        font-size: clamp(26px, 3.3vw, 44px);
+        letter-spacing: -0.04em;
+        line-height: 1.2;
+      }
+      .metrics small {
+        display: block;
+        margin-top: 3px;
+      }
+      .metrics span:nth-child(1) b {
+        color: #89e4c3;
+      }
+      .metrics span:nth-child(2) b {
+        color: #ff9c84;
+      }
+      .metrics span:nth-child(3) b {
+        color: #f9c86d;
+      }
+      nav,
+      .line,
+      .actions,
+      .controls {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      nav,
+      .line {
+        justify-content: space-between;
+      }
+      nav {
+        padding: 25px 0;
+        border-bottom: 1px solid var(--rule);
+        margin-bottom: 22px;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+        color: inherit;
+      }
+      select,
+      button,
+      .replay {
+        background: transparent;
+        border: 1px solid #b9c7c1;
+        border-radius: 5px;
+        padding: 9px 14px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      button[aria-pressed="true"],
+      .replay {
+        background: var(--ink);
+        color: white;
+        border-color: var(--ink);
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--win);
+        box-shadow: 0 0 0 1px var(--win);
+      }
+      :focus-visible {
+        outline: 3px solid #d17e16;
+        outline-offset: 3px;
+      }
+      a {
+        color: var(--win);
+        text-underline-offset: 3px;
+      }
+      .muted,
+      .subhead,
+      th {
+        color: var(--muted);
+      }
+      .muted {
+        font-size: 15px;
+      }
+      .legend {
+        display: flex;
+        gap: 16px;
+        font-size: 14px;
+        align-items: center;
+      }
+      .legend span:before {
+        content: "";
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        margin-right: 6px;
+        background: var(--win);
+      }
+      .legend .loss:before {
+        background: var(--loss);
+        border-radius: 50%;
+      }
+      .legend .draw:before {
+        background: var(--draw);
+        transform: rotate(45deg);
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        text-align: right;
+        margin: 16px 0 10px;
+      }
+      th,
+      td {
+        padding: 12px 8px;
+        white-space: nowrap;
+      }
+      th {
+        border-bottom: 2px solid var(--ink);
+        letter-spacing: 0.07em;
+      }
+      td {
+        border-bottom: 1px solid var(--rule);
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+        padding-left: 0;
+      }
+      th:last-child,
+      td:last-child {
+        padding-right: 0;
+      }
+      td button[data-run] {
+        padding: 4px 0;
+        border: 0;
+        text-align: left;
+        font-weight: 650;
+        font-size: 16px;
+      }
+      td button[data-run]:hover {
+        color: var(--win);
+        box-shadow: none;
+        text-decoration: underline;
+      }
+      td button[data-run]:before {
+        content: "+";
+        color: var(--win);
+        display: inline-block;
+        width: 22px;
+      }
+      td button[data-run][aria-expanded="true"]:before {
+        content: "−";
+      }
+      .tape {
+        width: 27%;
+        min-width: 135px;
+      }
+      .tape svg {
+        width: 100%;
+        height: 23px;
+        display: block;
+      }
+      .rate {
+        font-weight: 750;
+        color: var(--win);
+      }
+      tfoot {
+        font-weight: 700;
+        background: #e0ebe3;
+      }
+      tfoot td:first-child {
+        padding-left: 10px;
+      }
+      tfoot td:last-child {
+        padding-right: 5px;
+      }
+      #note {
+        margin: 16px 0 30px;
+        max-width: 96ch;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      #note b {
+        color: var(--ink);
+      }
+      .detail td {
+        padding: 0;
+        white-space: normal;
+      }
+      .panel {
+        padding: 22px clamp(10px, 3vw, 36px);
+        background: #eef1e8;
+        border-block: 1px solid #9ab5a7;
+      }
+      .plot {
+        display: block;
+        width: 100%;
+        margin: 12px 0 3px;
+      }
+      .panel .line {
+        margin: 9px 0;
+      }
+      .panel .actions {
+        padding-top: 14px;
+        margin-top: 14px;
+        border-top: 1px solid #c5d1c7;
+      }
+      .panel select {
+        max-width: 100%;
+      }
+      .panel input {
+        width: 100%;
+        accent-color: var(--win);
+        cursor: pointer;
+      }
+      .replay {
+        display: inline-block;
+        text-decoration: none;
+      }
+      .replay:hover {
+        background: var(--win);
+      }
+      #readout {
+        font-size: 17px;
+        font-weight: 650;
+      }
+      #links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      aside {
+        border-top: 3px solid var(--ink);
+        padding: 25px 0 32px;
+      }
+      aside p {
+        margin-top: 12px;
+        max-width: 82ch;
+      }
+      aside .subhead {
+        color: var(--win);
+        margin: 0 0 10px;
+      }
+      footer {
+        margin-bottom: 30px;
+        padding-top: 20px;
+        border-top: 1px solid var(--rule);
+        font-size: 14px;
+        color: var(--muted);
+      }
+      @media (max-width: 960px) {
+        .tape {
+          display: none;
+        }
+        .legend {
+          display: none;
+        }
+        .emblem {
+          width: 22%;
+        }
+        .metrics {
+          gap: 5vw;
+        }
+        .emblem svg {
+          width: 125px;
+        }
+        td,
+        th {
+          padding: 10px 5px;
+        }
+        td button[data-run] {
+          font-size: 15px;
+        }
+      }
+      @media (max-width: 740px) {
+        .wide {
+          display: none;
+        }
+        .emblem {
+          display: none;
+        }
+        .metrics {
+          justify-content: space-between;
+          gap: 0;
+        }
+        .mast {
+          padding: 23px 0;
+        }
+        .eyebrow,
+        .metrics small,
+        th,
+        .subhead {
+          font-size: 10px;
+        }
+        nav {
+          padding: 15px 0;
+          margin-bottom: 12px;
+        }
+        nav,
+        .controls {
+          gap: 6px;
+        }
+        select,
+        button,
+        .replay {
+          font-size: 13px;
+          padding: 8px;
+        }
+        td {
+          font-size: 14px;
+        }
+        td button[data-run] {
+          font-size: 14px;
+          white-space: normal;
+          line-height: 1.25;
+        }
+        td button[data-run]:before {
+          width: 14px;
+        }
+        th,
+        td {
+          padding: 10px 3px;
+        }
+        .panel .legend {
+          display: flex;
+        }
+        .detail .actions {
+          gap: 6px;
+        }
+        .metrics b {
+          font-size: 27px;
+        }
+      }
+      @media (max-width: 470px) {
+        .games {
+          display: none;
+        }
+        td,
+        th {
+          font-size: 13px;
+          padding: 10px 2px;
+        }
+        td button[data-run] {
+          font-size: 13px;
+        }
+        th {
+          font-size: 10px;
+        }
+        td:first-child {
+          max-width: 109px;
+        }
+        h1 {
+          font-size: 32px;
+        }
+        .metrics b {
+          font-size: 24px;
+        }
+        .panel {
+          padding: 12px;
+        }
+        .detail td {
+          max-width: none;
+        }
+        .panel h3 {
+          font-size: 24px;
+        }
+        .panel .muted {
+          font-size: 13px;
+        }
+        #readout {
+          font-size: 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="mast">
+        <div class="emblem" aria-hidden="true"><svg viewBox="0 0 160 180">__KING__</svg></div>
+        <p class="eyebrow">Chessbrah &nbsp; / &nbsp; Speedrun results &nbsp; &nbsp; 2021–2026</p>
+        <h1 id="headline">Speedrun results</h1>
+        <div class="metrics" id="metrics" aria-live="polite"></div>
+      </div>
+    </header>
+    <main>
+      <nav aria-label="Compare collections">
+        <div class="controls" id="scope">
+          <button data-group="all" aria-pressed="true">All runs</button
+          ><button data-group="opening" aria-pressed="false">Openings</button
+          ><button data-group="habits" aria-pressed="false">Building Habits</button>
+        </div>
+        <div class="controls">
+          <select id="clock" aria-label="Time control">
+            <option value="">Both clocks</option>
+            <option>3+0</option>
+            <option>5+0</option>
+          </select>
+          <select id="sort" aria-label="Sort collections">
+            <option value="rate">Win rate</option>
+            <option value="games">Most games</option>
+            <option value="losses">Most losses</option>
+            <option value="peak">Peak rating</option>
+            <option value="fp">Fair-play closures</option>
+          </select>
+        </div>
+      </nav>
+      <div class="line">
+        <p class="muted">Select a collection to explore its rating history and replay games.</p>
+        <div class="legend">
+          <span>Win</span><span class="loss">Loss</span><span class="draw">Draw</span>
+        </div>
+      </div>
+      <table aria-label="Results from the speedrunner’s perspective">
+        <thead>
+          <tr>
+            <th>Collection</th>
+            <th class="wide">Clock</th>
+            <th class="wide">Rating</th>
+            <th class="games">Games</th>
+            <th>W</th>
+            <th>L</th>
+            <th>D</th>
+            <th class="tape" style="text-align: left">First to last game</th>
+            <th>Win %</th>
+            <th><a href="#note">FP*</a></th>
+          </tr>
+        </thead>
+        <tbody id="runs"></tbody>
+        <tfoot id="totals"></tfoot>
+      </table>
+      <p id="note"></p>
+      <aside>
+        <p class="subhead">A game to replay &nbsp; / &nbsp; Polish Opening</p>
+        <h2>132 wins, then a 408-move draw</h2>
+        <p>
+          Aman Hambleton won the first 132 games in the Polish collection. Against IdanF231 he played for
+          another 108 moves after the end of the first Lichess chapter.
+          <a href="https://lichess.org/study/FdcO3nk3/gYRQexpt">Start game 133</a> or
+          <a href="https://lichess.org/study/FdcO3nk3/GdoSHrK5">jump to move 301</a>.
+        </p>
+      </aside>
+      <footer>
+        Chessbrah speedruns by Aman Hambleton and Eric Hansen. The figures cover the collected games,
+        including some played off camera. Win rate is wins divided by all games. The rating range shows the
+        speedrunner’s lowest and highest Chess.com ratings in the collection. Building Habits uses teaching
+        rules that restrict move choices.
+        <a href="https://support.chess.com/en/articles/8588324-what-happens-when-someone-is-caught-cheating"
+          >Chess.com’s fair-play policy</a
+        >
+        · <a href="https://www.chess.com/news/view/published-data-api">Public data API</a> ·
+        <a href="https://github.com/Dash1971/chessbrah-speedrun-opening-guides">Source repository</a>
+      </footer>
+      <noscript
+        >JavaScript is required for the interactive report. The GitHub guide includes the full
+        table.</noscript
+      >
+    </main>
+    <script>
+      // Game tuples contain the date, side, rating, opponent, result, Lichess chapter, clock and optional Chess.com loss record.
+      const [data, audit] = __SNAPSHOT__;
+      const el = (id) => document.getElementById(id),
+        num = (x) => x.toLocaleString("en-US"),
+        percent = (x) => (x * 100).toFixed(1) + "%";
+      const colors = { W: "#14796d", L: "#c54335", D: "#e3a537" };
+      const stats = Object.entries(data).map(([name, g], id) => {
+        const ratings = g.map((a) => a[2]),
+          counts = (type) => g.filter((a) => a[4] === type).length;
+        return {
+          name,
+          id,
+          g,
+          games: g.length,
+          wins: counts("W"),
+          losses: counts("L"),
+          draws: counts("D"),
+          rate: counts("W") / g.length,
+          clock: g[0][6],
+          low: Math.min(...ratings),
+          peak: Math.max(...ratings),
+          fp: audit.collections[name].accounts,
+          opponents: audit.collections[name].opponents,
+          linked: audit.collections[name].losses,
+          habits: name.startsWith("Building Habits"),
+        };
+      });
+      let scope = "all",
+        active = null;
+      function tape(r) {
+        const n = r.g.length;
+        return (
+          '<svg viewBox="0 0 ' +
+          n +
+          ' 20" preserveAspectRatio="none" aria-hidden="true">' +
+          '<rect y="2" width="' +
+          n +
+          '" height="16" fill="' +
+          colors.W +
+          '"/>' +
+          r.g
+            .map((a, i) =>
+              a[4] === "W"
+                ? ""
+                : '<rect x="' + i + '" y="2" width="1" height="16" fill="' + colors[a[4]] + '"/>',
+            )
+            .join("") +
+          "</svg>"
+        );
+      }
+      function cells(r, total = false) {
+        return (
+          '<td class="wide">' +
+          (total ? "" : r.clock) +
+          '</td><td class="wide">' +
+          (total ? "" : num(r.low) + "–" + num(r.peak)) +
+          '</td><td class="games">' +
+          num(r.games) +
+          "</td><td>" +
+          num(r.wins) +
+          "</td><td>" +
+          r.losses +
+          "</td><td>" +
+          r.draws +
+          '</td><td class="tape">' +
+          (total ? "" : tape(r)) +
+          '</td><td class="rate">' +
+          percent(r.rate) +
+          "</td><td>" +
+          r.fp +
+          "</td>"
+        );
+      }
+      function draw() {
+        active = null;
+        const sort = el("sort").value,
+          clock = el("clock").value;
+        const visible = stats
+          .filter(
+            (r) => (scope === "all" || r.habits === (scope === "habits")) && (!clock || clock === r.clock),
+          )
+          .sort((a, b) => b[sort] - a[sort] || b.games - a.games);
+        const t = {};
+        for (const k of ["games", "wins", "losses", "draws", "fp", "linked", "opponents"])
+          t[k] = visible.reduce((s, r) => s + r[k], 0);
+        t.rate = t.wins / t.games;
+        el("headline").textContent =
+          num(t.games) +
+          " games in " +
+          visible.length +
+          (visible.length === 1 ? " collection" : " collections");
+        el("metrics").innerHTML = [
+          [num(t.wins), "Wins"],
+          [t.losses, "Losses"],
+          [t.draws, "Draws"],
+          [percent(t.rate), "Win rate"],
+        ]
+          .map(([n, l]) => "<span><b>" + n + "</b><small>" + l + "</small></span>")
+          .join("");
+        el("runs").innerHTML = visible
+          .map(
+            (r) =>
+              '<tr><td><button aria-expanded="false" data-run="' +
+              r.id +
+              '">' +
+              r.name +
+              "</button></td>" +
+              cells(r) +
+              "</tr>",
+          )
+          .join("");
+        el("totals").innerHTML = "<tr><td>Total</td>" + cells(t, true) + "</tr>";
+        el("note").innerHTML =
+          "<b>* " +
+          t.fp +
+          " of " +
+          t.opponents +
+          " opponents who won had accounts closed for fair-play violations.</b> Those opponents accounted for " +
+          t.linked +
+          " of " +
+          t.losses +
+          " losses (" +
+          percent(t.linked / t.losses) +
+          "). Chess.com status checked on " +
+          audit.checked +
+          ". The public profiles give no closure date. A closure alone cannot establish a violation in a specific game. All results stand.";
+      }
+      function explore(button) {
+        const id = Number(button.dataset.run);
+        document.querySelector(".detail")?.remove();
+        document.querySelectorAll("[data-run]").forEach((b) => b.setAttribute("aria-expanded", "false"));
+        if (active === id) {
+          active = null;
+          return;
+        }
+        active = id;
+        button.setAttribute("aria-expanded", "true");
+        const r = stats[id],
+          g = r.g;
+        const tr = document.createElement("tr");
+        tr.className = "detail";
+        tr.innerHTML =
+          '<td colspan="10"><section class="panel"><div class="line"><h3>' +
+          r.name +
+          '</h3><button id="close">Close</button></div>' +
+          '<div class="line"><span class="muted">' +
+          r.clock +
+          " · " +
+          r.games +
+          " games · Rating " +
+          num(r.low) +
+          "–" +
+          num(r.peak) +
+          " · " +
+          g[0][0] +
+          " to " +
+          g.at(-1)[0] +
+          "</span>" +
+          '<span class="muted">' +
+          r.fp +
+          " fair-play closure" +
+          (r.fp === 1 ? "" : "s") +
+          "* · " +
+          r.linked +
+          " of " +
+          r.losses +
+          (r.losses === 1 ? " loss" : " losses") +
+          "</span></div>" +
+          '<svg class="plot" id="plot" role="img" aria-label="Speedrunner rating by game number"></svg>' +
+          '<input type="range" id="seek" aria-label="Choose a game" min="0" value="0">' +
+          '<div class="actions"><select id="outcome" aria-label="Game result"><option value="">All games</option><option value="L">Losses</option><option value="D">Draws</option><option value="W">Wins</option></select>' +
+          '<button id="prev" aria-label="Previous game">←</button><button id="next" aria-label="Next game">→</button><span id="position" class="muted"></span></div>' +
+          '<div class="line"><span id="readout" aria-live="polite"></span><div id="links"></div></div></section></td>';
+        button.closest("tr").after(tr);
+        const seek = el("seek"),
+          sel = el("outcome"),
+          plot = el("plot");
+        const X = (i) => 55 + ((width - 70) * i) / (g.length - 1),
+          Y = (a) => 185 - (165 * (a[2] - r.low)) / (r.peak - r.low);
+        let matches = [],
+          width;
+        function graph() {
+          width = Math.max(255, Math.floor(plot.clientWidth));
+          plot.setAttribute("viewBox", "0 0 " + width + " 208");
+          const points = g.map((a, i) => X(i) + "," + Y(a)).join(" ");
+          plot.innerHTML =
+            [r.low, Math.round((r.low + r.peak) / 2), r.peak]
+              .map(
+                (v, j) =>
+                  '<text x="1" y="' +
+                  (190 - 82.5 * j) +
+                  '" fill="#455f60" font-size="13">' +
+                  num(v) +
+                  '</text><path stroke="#cbd5ca" d="M52 ' +
+                  (185 - 82.5 * j) +
+                  "H" +
+                  width +
+                  '"/>',
+              )
+              .join("") +
+            '<polyline points="' +
+            points +
+            '" fill="none" stroke="#14796d" stroke-width="2.5"/>' +
+            g
+              .map((a, i) =>
+                a[4] === "W"
+                  ? ""
+                  : '<circle cx="' +
+                    X(i) +
+                    '" cy="' +
+                    Y(a) +
+                    '" r="4" fill="' +
+                    colors[a[4]] +
+                    '" stroke="white"/>',
+              )
+              .join("") +
+            '<line id="line" stroke="#102e32" stroke-dasharray="4 3" y1="8" y2="198"/><circle id="dot" r="6" stroke="#102e32" stroke-width="2"/>';
+          update();
+        }
+        function update() {
+          const n = Number(seek.value),
+            i = matches[n],
+            a = g[i];
+          el("position").textContent = n + 1 + " of " + matches.length;
+          el("readout").textContent =
+            "Game " +
+            (i + 1) +
+            " · " +
+            { W: "Win", D: "Draw", L: "Loss" }[a[4]] +
+            " as " +
+            (a[1] === "W" ? "White" : "Black") +
+            " vs " +
+            a[3] +
+            " · " +
+            num(a[2]) +
+            " · " +
+            a[0];
+          seek.setAttribute("aria-valuetext", el("readout").textContent);
+          el("links").innerHTML =
+            '<a class="replay" href="https://lichess.org/study/' +
+            a[5] +
+            '" target="_blank" rel="noopener">Replay on Lichess ↗</a>' +
+            (a[7]
+              ? '<a class="replay" href="' +
+                a[7] +
+                '" target="_blank" rel="noopener">Chess.com record ↗</a>'
+              : "") +
+            (a[5] === "FdcO3nk3/gYRQexpt"
+              ? '<a class="replay" href="https://lichess.org/study/FdcO3nk3/GdoSHrK5" target="_blank" rel="noopener">Move 301 ↗</a>'
+              : "");
+          for (const attr of ["x1", "x2"]) el("line").setAttribute(attr, X(i));
+          el("dot").setAttribute("cx", X(i));
+          el("dot").setAttribute("cy", Y(a));
+          el("dot").setAttribute("fill", colors[a[4]]);
+          el("prev").disabled = n === 0;
+          el("next").disabled = n === matches.length - 1;
+        }
+        function filter() {
+          matches = g.map((_, i) => i).filter((i) => !sel.value || sel.value === g[i][4]);
+          seek.max = matches.length - 1;
+          seek.value = 0;
+          graph();
+        }
+        for (const opt of sel.options) opt.disabled = !!opt.value && !g.some((a) => a[4] === opt.value);
+        seek.oninput = update;
+        sel.onchange = filter;
+        el("prev").onclick = () => {
+          seek.stepDown();
+          update();
+        };
+        el("next").onclick = () => {
+          seek.stepUp();
+          update();
+        };
+        el("close").onclick = () => {
+          explore(button);
+          button.focus();
+        };
+        plot.onclick = (e) => {
+          seek.value = matches.reduce(
+            (best, i, j) =>
+              Math.abs(X(i) - e.offsetX) < Math.abs(X(matches[best]) - e.offsetX) ? j : best,
+            0,
+          );
+          update();
+        };
+        window.onresize = () => {
+          if (tr.isConnected) graph();
+        };
+        filter();
+        tr.scrollIntoView({ block: "nearest" });
+      }
+      el("scope").onclick = (e) => {
+        if (!e.target.dataset.group) return;
+        scope = e.target.dataset.group;
+        for (const b of el("scope").children) b.setAttribute("aria-pressed", b === e.target);
+        if (scope === "habits") el("clock").value = "";
+        for (const o of el("clock").options)
+          o.disabled =
+            !!o.value &&
+            !stats.some(
+              (r) => (scope === "all" || r.habits === (scope === "habits")) && r.clock === o.value,
+            );
+        draw();
+      };
+      el("sort").onchange = el("clock").onchange = draw;
+      el("runs").onclick = (e) => {
+        if (e.target.dataset.run !== undefined) explore(e.target);
+      };
+      draw();
+    </script>
+  </body>
+</html>
