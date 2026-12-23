@@ -1,4 +1,4 @@
-# Chessbrah speedrun results
+# Visual Report
 
 Aman Hambleton and Eric Hansen won **2,382 of 2,765 games (86.1%)** across 17 collections. In the 15 opening collections they won **95.8%**. In Building Habits, where Aman deliberately limited his move choices to teach a set of rules, he won **66.8%**.
 
@@ -6,7 +6,7 @@ Aman Hambleton and Eric Hansen won **2,382 of 2,765 games (86.1%)** across 17 co
 
 On GitHub, download the HTML file and open it in a browser. Sort by win rate, game count, losses, peak rating or fair-play closures. Select a collection to trace the rating history and find a game. The charts work offline. Replay links open Lichess or Chess.com.
 
-![Speedrun results by win rate. Stonewall as White leads with 115 wins from 116 games. The full table follows.](assets/speedrun-results/results.svg)
+![Visual Report by win rate. Stonewall as White leads with 115 wins from 116 games. The full table follows.](assets/speedrun-results/results.svg)
 
 **\* Fair-play closures.** On 23 December 2026, Chess.com listed **17 of the 273 distinct opponents** who beat the speedrunners as closed for fair-play violations (6.2%). Those opponents won **20 of the 276 games the speedrunners lost (7.2%)**. One opponent won three times in Building Habits V1 and another won twice in the English.
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1412" viewBox="0 0 1160 1412" role="img" aria-labelledby="title desc">
-<title id="title">Chessbrah speedrun results</title><desc id="desc">Wins, losses, draws, rating ranges and win rates. The full table follows in the report.</desc>
+<title id="title">Chessbrah Visual Report</title><desc id="desc">Wins, losses, draws, rating ranges and win rates. The full table follows in the report.</desc>
 <style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}.book{font-family:Georgia,"Times New Roman",serif}</style>
 <rect x="0.00" y="0.00" width="1160.00" height="1412.00" fill="#fbf9f2"/>
 <rect x="0.00" y="0.00" width="1160.00" height="233.00" fill="#102e32"/>
@@ -14,7 +14,7 @@
 <rect x="924.00" y="177.00" width="59.00" height="56.00" fill="#1b4143"/>
 <rect x="1042.00" y="177.00" width="59.00" height="56.00" fill="#1b4143"/>
 <g transform="translate(928 24)"><path d="M73 0h14v18h17v13H87v19H73V31H56V18h17Z" fill="#efb959"/><path d="M80 42C63 42 54 62 54 78C16 46 -8 83 9 112L32 149H128L151 112C168 83 144 46 106 78C106 62 97 42 80 42Z" fill="#f7edce"/><path d="M80 42C97 42 106 62 106 78C144 46 168 83 151 112L128 149H80Z" fill="#e8b359"/><path d="M32 139Q80 122 128 139M54 76L68 117M106 76L92 117" fill="none" stroke="#102e32" stroke-width="6"/><path d="M31 157H129L141 178H19Z" fill="#f7edce"/></g>
-<text x="42" y="40" text-anchor="start" font-size="16" fill="#9ee2ca" font-weight="700" letter-spacing="2" class="sans">CHESSBRAH    /    SPEEDRUN RESULTS</text>
+<text x="42" y="40" text-anchor="start" font-size="16" fill="#9ee2ca" font-weight="700" letter-spacing="2" class="sans">CHESSBRAH    /    VISUAL REPORT</text>
 <text x="790" y="40" text-anchor="end" font-size="16" fill="#9ee2ca" font-weight="700" letter-spacing="2" class="sans">2021 – 2026</text>
 <text x="40" y="109" text-anchor="start" font-size="55" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="book">2,765 games in 17 collections</text>
 <text x="44" y="177" text-anchor="start" font-size="42" fill="#83e1c2" font-weight="700" letter-spacing="0" class="sans">2,382</text>
