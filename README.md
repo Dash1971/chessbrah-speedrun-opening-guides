@@ -14,6 +14,7 @@ The aim is not to replace the videos. It is to preserve the teaching framework: 
 - [The Taimanov, as Aman Hambleton Plays It — What Changed in V2?](guides/taimanov-v2-comparison.md)
 - [The London System, as Aman Hambleton Plays It](guides/london-system.md)
 - [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
+- [Building Chess Habits — What Changed in V2?](guides/building-habits-v2-comparison.md)
 - [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
 - [The Ruy López, as Aman Hambleton Plays It — Building Habits Level 4](guides/ruy-lopez.md)
 - [Building Chess Habits V1, as Aman Hambleton Teaches It](guides/building-habits-v1.md)
@@ -55,6 +56,7 @@ These companion guides follow 30 games from the [MVP Chess playlist](https://www
 - [Eric’s Caro-Kann — 22 annotated study chapters](pgn/eric-caro-kann-repertoire.pgn)
 - [Eric’s Caro-Kann source and game index](sources/eric-caro-kann.md)
 - [Eric’s Caro-Kann Stockfish findings and reproducible checks](sources/eric-caro-kann-validation.md)
+- Building Habits V1 and V2 — [ten side-by-side lessons (PDF)](guides/building-habits-v2-comparison.pdf) · [20 replayable positions (PGN)](pgn/building-habits-v2-comparison.pgn)
 - [Building Habits V2 — all 527 games](pgn/building-habits-v2-games.pgn)
 - [Building Habits V2 complete source index](sources/building-habits-v2.md)
 - Ruy López — [one-page cheat sheet](guides/ruy-lopez-cheat-sheet.pdf) · [30 annotated positions](pgn/ruy-lopez-repertoire.pgn) · [26 complete games](pgn/ruy-lopez-games.pgn)
@@ -117,6 +119,8 @@ python3 scripts/build_fischer.py --check
 ```
 
 The Fischer guides use the full game PGNs, position notes and recorded Stockfish searches in this repository. To rebuild their optional print sheets, install `scripts/requirements-fischer.txt` with pip and run `python3 scripts/fischer_sheets.py`. The print layout uses Georgia Bold where available and Times Bold elsewhere.
+
+The Habits comparison uses the same print dependencies. Run `python3 scripts/build_habits_comparison.py` to rebuild the guide, PDF, diagrams and PGN. Add `--check` to verify the files and opening counts against all 921 games.
 
 ## Method
 

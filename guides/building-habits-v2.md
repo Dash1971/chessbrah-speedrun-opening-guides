@@ -4,6 +4,8 @@ Building Habits V2 teaches the same basic idea as V1: use a small set of reliabl
 
 This version is its own course. It runs through 55 full episodes, about 91.6 hours of video, and 527 games. Aman begins near 400 and finishes above 2000. The rules are strict at the start because the aim is not to find the engine's first move. It is to stop losing for simple, repeatable reasons.
 
+[Compare V1 and V2 across ten pairs of positions](building-habits-v2-comparison.md) · [Printable PDF](building-habits-v2-comparison.pdf) · [Practice PGN](../pgn/building-habits-v2-comparison.pgn)
+
 ## Contents
 
 1. [What changed from V1](#1-what-changed-from-v1)
@@ -234,7 +236,8 @@ Aman gives `c3` and `d4` in [Episode 25 at 1:21:08](https://www.youtube.com/watc
 Other openings stay simple:
 
 - Scandinavian: take on d5, develop against the queen, then return to habits;
-- French: use natural development and the Exchange structure when it keeps the game clear;
+- Against the Caro-Kann, Aman plays the Two Knights with `1.e4 c6 2.Nf3 d5 3.Nc3` in all 15 matching games from Level 3 onwards. See [Episode 26 at 56:24](https://youtu.be/MPWq-bRHEn4?t=3384s).
+- Against the French, Aman chooses the Exchange with `1.e4 e6 2.d4 d5 3.exd5` in all 12 matching games from Level 3 onwards. See [Episode 27 at 40:12](https://youtu.be/QNZVGWDI5hI?t=2412s).
 - Queen's Gambit: reinforce the centre rather than grabbing the c-pawn automatically;
 - King's Gambit and other gambits: prefer a solid centre and avoid accepting frightening complications without a prepared answer;
 - Evans Gambit at Level 4: learn one specific response because normal habit moves can fail.

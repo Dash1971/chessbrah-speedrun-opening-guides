@@ -8,6 +8,8 @@ Across 32 full episodes, about 63½ hours of video, and 394 games, Aman starts w
 
 The goal is to play "high percentage moves" often enough that development, king safety, loose pieces, and simple endgames stop consuming all your attention. Each new level adds judgment without throwing away the earlier habits.
 
+[Compare V1 and V2 across ten pairs of positions](building-habits-v2-comparison.md) · [Printable PDF](building-habits-v2-comparison.pdf) · [Practice PGN](../pgn/building-habits-v2-comparison.pgn)
+
 ## Contents
 
 1. [How the habits ladder works](#1-how-the-habits-ladder-works)
@@ -365,7 +367,7 @@ The series builds a compact repertoire rather than trying to memorize everything
 | Caro-Kann | Use the Two Knights; the first Level 3 lesson begins at [Part 17, 13:22](https://www.youtube.com/watch?v=7u8KXf-KzEE&t=802s) |
 | Sicilian | Build `Nf3`, `c3`, and `d4`; Aman states the plan at [Part 19, 47:34](https://www.youtube.com/watch?v=qK0Ds5vLAjE&t=2854s) |
 | Scandinavian | Take on d5, draw Black's queen out, then develop with tempo; [Part 17, 1:08:09](https://www.youtube.com/watch?v=7u8KXf-KzEE&t=4089s) |
-| French | Stop after the game and establish a repeatable system; the first dedicated review begins in [Part 18 at 1:29:31](https://www.youtube.com/watch?v=tOsISkmNwpg&t=5371s) |
+| French | After the [first review](https://www.youtube.com/watch?v=tOsISkmNwpg&t=5371s), learn the Tarrasch with `1.e4 e6 2.d4 d5 3.Nd2` in [Part 18 at 1:49:24](https://youtu.be/tOsISkmNwpg?t=6564s) |
 | London | Study it because it appears often; Aman begins the first dedicated treatment in [Part 18 at 51:50](https://www.youtube.com/watch?v=tOsISkmNwpg&t=3110s) |
 
 ![The recurring c3-d4 Sicilian setup](assets/building-habits-v1/diagram-11-alapin.svg)
