@@ -4,6 +4,10 @@ Practical chess-opening guides distilled from Chessbrah speedruns, supported by 
 
 The aim is not to replace the videos. It is to preserve the teaching framework: recurring structures, decisions, plans, exceptions, and practical move-order rules that players can carry into their own games.
 
+## Speedrun results
+
+[Explore 2,765 games across 17 collections](guides/speedrun-results.md) · Compare win rates, rating ranges and fair-play closures, or replay the 408-move draw that ended Aman's 132-game winning streak in the Polish Opening.
+
 ## Guides
 
 - [The Taimanov, as Aman Hambleton Plays It — V2](guides/taimanov-v2.md)
