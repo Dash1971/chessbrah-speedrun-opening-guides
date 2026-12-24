@@ -135,11 +135,9 @@ The video links start near Aman’s explanation. Each game link goes to the posi
 
 ## PGN provenance
 
-The published PGN contains the same 394 games, in the same order and with the same main lines and results, as the supplied V1 collection. Its enriched headers preserve the existing episode, timestamp, Lichess chapter, and attribution data:
+All 394 games have a timestamp in the opening comment and the `YouTubeURL` header. Of these, 190 use chapter markers and 204 use board-position matches. The original game order, results and main lines are unchanged.
 
-- 190 game links come from verified chapter markers;
-- 202 game links were position-matched to the video;
-- 2 games are shown in an episode but do not have a confident exact start time.
+Part 17 includes an aborted game at 49:06. Game 189 starts at [49:50](https://youtu.be/7u8KXf-KzEE?t=2990s), and game 194 opens [Part 18 at 0:45](https://youtu.be/tOsISkmNwpg?t=45s). Two unmarked games were matched using board positions and commentary, [208 against bldouglas](https://youtu.be/qK0Ds5vLAjE?t=2009s) and [262 against pslots](https://youtu.be/Bk5WJ6_bgW8?t=6134s).
 
 The seven source studies and chapter annotations are credited in the PGN to [SicilianSalad](https://lichess.org/@/SicilianSalad). The game scores themselves are public Chess.com games from the speedrun account.
 

@@ -157,11 +157,9 @@ The published PGN combines two compatible sources:
 
 Player order, result, and every played main-line move agree in 526 games. In game 311, the supplied file continued after `10.Bb5` with a line labelled “A possible continuation,” while the verified Chess.com score ended at `10.Bb5` when Black resigned. The published PGN preserves the actual ten-move game and records the supplied continuation in a clearly labelled analysis note.
 
-Of the 527 games:
+All 527 games have a link in the opening comment and the `YouTubeURL` header. The positions in the video previews were checked against the move sequences for all 55 episodes. The timestamps point to the game or its introduction and can be a few seconds early.
 
-- 413 have VOD timestamps corroborated by an independent board-position match;
-- 102 have timestamps derived from the solved VOD time base;
-- 12 were played by the account between stream windows and are labelled `not-on-stream` rather than being assigned a false episode.
+The audit recovered 12 games previously marked off-stream and corrected episode assignments and timing after breaks in the recording. For example, [game 169](https://youtu.be/PK_FdvtLT-8?t=21s) begins episode 16. [Game 183](https://youtu.be/DYuko8VeFK0?t=1s) begins episode 17, and [game 192](https://youtu.be/1OVRKDpMQko?t=1s) begins episode 18. The `matched` label identifies the 48 revised links.
 
 ## Community comparison supplied for review
 
