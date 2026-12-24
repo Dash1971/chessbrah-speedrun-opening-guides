@@ -135,7 +135,8 @@
             "Be5d4"
           ]
         }
-      ]
+      ],
+      "note": "### Same position, two plans\n\nAfter 6.Be2, [Aman faced exactly this position against Alimousav](kings-indian-defense.md#start). He played **6...Nbd7**. Fischer played **6...e5**. Both opponents castled. Follow the knight that started on b8 and see how its job changes.\n\n| **Aman against Alimousav** | **Fischer against Gligoric** |\n| :---: | :---: |\n| `6...Nbd7 7.O-O` | `6...e5 7.O-O` |\n| <img src=\"assets/kings-indian-defense/diagram-03-break.svg\" width=\"390\" alt=\"Aman has a knight on d7 and is ready to play e5.\"/> | <img src=\"assets/fischer-kings-indian-defense/diagram-05.svg\" width=\"390\" alt=\"Fischer has played e5 and can attack d4 again with Nc6.\"/> |\n| **7...e5 8.dxe5 dxe5.** The knight on d7 supports e5 and stands between the queens. After 9.Qc2, Aman used 9...c6 to keep White’s knight out of d5. | **7...Nc6 8.d5 Ne7.** The knight attacks d4 from c6. Once White pushes past it, the knight heads for e7, ready to take on f5 if White exchanges there. |\n| [Chessbrah · Part 9, 30:16](https://youtu.be/B4CQtns8Vpk?t=1816s) | [MVP Chess · Game 30, 1:02](https://youtu.be/f0EDCb2IJJg?t=62s) |\n\n**What does Fischer allow by playing ...e5 first?** Imagine White takes immediately instead of castling. After `7.dxe5 dxe5 8.Qxd8 Rxd8`, the queens are off and Black has a rook on the open file. With Aman’s knight on d7, White can’t force that trade.\n\nNow try **7.d5** straight away. Where would you put the b8-knight if White already controls c6? [See what Fischer did against Olafsson.](#board-14)"
     },
     {
       "heading": "Which knight should move first?",

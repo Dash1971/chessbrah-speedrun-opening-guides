@@ -51,6 +51,8 @@ Why allow White so much space? Look at the cost of building that centre. White s
   <p><strong>1. After 6.Be2. Why put a knight on d7?</strong> If White takes on e5, the knight will stand between the queens when your d-pawn takes back. <a href="../sources/kings-indian-defense.md#g051">Game 51</a> · <a href="https://youtu.be/B4CQtns8Vpk?t=1792s">Part 9 at 29:52</a></p>
 </div>
 
+Fischer reached the same position against Gligoric and played **6...e5** immediately. [Compare the two plans side by side](fischer-kings-indian-defense.md#same-position-two-plans). Which move order lets White trade queens?
+
 The order of `...d6` and castling depends on e5. Once White has a pawn on e4, Aman likes to have `...dxe5` ready. If White plays g3 instead, there’s time to castle first. [Watch him make that choice against Damah3](https://youtu.be/7DHVs24fjic?t=430s).
 
 <a id="loose-e4"></a>
