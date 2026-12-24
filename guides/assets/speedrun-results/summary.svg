@@ -16,13 +16,13 @@
 <g transform="translate(928 24)"><path d="M73 0h14v18h17v13H87v19H73V31H56V18h17Z" fill="#efb959"/><path d="M80 42C63 42 54 62 54 78C16 46 -8 83 9 112L32 149H128L151 112C168 83 144 46 106 78C106 62 97 42 80 42Z" fill="#f7edce"/><path d="M80 42C97 42 106 62 106 78C144 46 168 83 151 112L128 149H80Z" fill="#e8b359"/><path d="M32 139Q80 122 128 139M54 76L68 117M106 76L92 117" fill="none" stroke="#102e32" stroke-width="6"/><path d="M31 157H129L141 178H19Z" fill="#f7edce"/></g>
 <text x="42" y="40" text-anchor="start" font-size="16" fill="#9ee2ca" font-weight="700" letter-spacing="2" class="sans">CHESSBRAH    /    VISUAL REPORT</text>
 <text x="790" y="40" text-anchor="end" font-size="16" fill="#9ee2ca" font-weight="700" letter-spacing="2" class="sans">2021 – 2026</text>
-<text x="40" y="109" text-anchor="start" font-size="55" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="book">2,765 games in 17 collections</text>
-<text x="44" y="177" text-anchor="start" font-size="42" fill="#83e1c2" font-weight="700" letter-spacing="0" class="sans">2,382</text>
+<text x="40" y="109" text-anchor="start" font-size="55" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="book">3,499 games in 21 collections</text>
+<text x="44" y="177" text-anchor="start" font-size="42" fill="#83e1c2" font-weight="700" letter-spacing="0" class="sans">3,091</text>
 <text x="44" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">WINS</text>
-<text x="251" y="177" text-anchor="start" font-size="42" fill="#ff9c84" font-weight="700" letter-spacing="0" class="sans">276</text>
+<text x="251" y="177" text-anchor="start" font-size="42" fill="#ff9c84" font-weight="700" letter-spacing="0" class="sans">294</text>
 <text x="251" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">LOSSES</text>
-<text x="438" y="177" text-anchor="start" font-size="42" fill="#f4c46a" font-weight="700" letter-spacing="0" class="sans">107</text>
+<text x="438" y="177" text-anchor="start" font-size="42" fill="#f4c46a" font-weight="700" letter-spacing="0" class="sans">114</text>
 <text x="438" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">DRAWS</text>
-<text x="630" y="177" text-anchor="start" font-size="42" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="sans">86.1%</text>
+<text x="630" y="177" text-anchor="start" font-size="42" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="sans">88.3%</text>
 <text x="630" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">WIN RATE</text>
 </svg>

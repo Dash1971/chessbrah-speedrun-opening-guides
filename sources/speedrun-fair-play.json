@@ -1,14 +1,14 @@
 {
-  "checked": "2026-12-23",
-  "accounts": 273,
+  "checked": "2026-12-24",
+  "accounts": 291,
   "status_counts": {
-    "basic": 192,
-    "premium": 51,
-    "closed:abuse": 2,
-    "closed:fair_play_violations": 17,
-    "closed": 11
+    "premium": 59,
+    "basic": 199,
+    "closed": 13,
+    "closed:fair_play_violations": 18,
+    "closed:abuse": 2
   },
-  "losses": 20,
+  "losses": 21,
   "collections": {
     "Building Habits V2": {
       "opponents": 134,
@@ -94,6 +94,26 @@
       "opponents": 1,
       "accounts": 1,
       "losses": 1
+    },
+    "Norwegian Rat": {
+      "opponents": 1,
+      "accounts": 0,
+      "losses": 0
+    },
+    "Colle-Zukertort": {
+      "opponents": 5,
+      "accounts": 0,
+      "losses": 0
+    },
+    "Eric’s Bird’s Opening": {
+      "opponents": 4,
+      "accounts": 1,
+      "losses": 1
+    },
+    "Eric’s Hippo": {
+      "opponents": 8,
+      "accounts": 0,
+      "losses": 0
     }
   }
 }
