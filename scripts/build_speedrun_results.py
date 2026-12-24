@@ -48,7 +48,7 @@ def read_data():
     audit = json.loads((ROOT / "sources/speedrun-fair-play.json").read_text())
     assert set(audit["collections"]) == set(runs)
     total = Counter(g["outcome"] for games in runs.values() for g in games)
-    assert total == Counter(W=2382, L=276, D=107) and len(runs) == 17
+    assert total == Counter(W=3091, L=294, D=114) and len(runs) == 21
     for name, games in runs.items():
         assert (
             len({g["runner"] for g in games}) == len({g["clock"] for g in games}) == 1
@@ -149,7 +149,7 @@ def king():
 def scoreboard(runs, audit, *, summary_only=False):
     all_games = [g for games in runs.values() for g in games]
     s = Figure(
-        233 if summary_only else 1412,
+        233 if summary_only else 511 + 53 * len(runs),
         "Chessbrah Visual Report",
         "Overall wins, losses, draws and win rate across all collections."
         if summary_only
@@ -235,7 +235,7 @@ def scoreboard(runs, audit, *, summary_only=False):
         y += 55
     t(
         42,
-        1345,
+        y + 38,
         f"* FP counts accounts closed for fair-play violations. {audit['losses']} of {loss_count} losses were to these {audit['status_counts']['closed:fair_play_violations']} accounts.",
         19,
         INK,
@@ -243,7 +243,7 @@ def scoreboard(runs, audit, *, summary_only=False):
     )
     t(
         42,
-        1379,
+        y + 72,
         f"Checked {audit['checked']}. A closure alone cannot show whether a particular game was affected.",
         18,
         GRAY,
@@ -399,7 +399,7 @@ def main():
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding="utf-8")
-    print("Verified 17 collections and 2,765 distinct game links.")
+    print(f"Verified {len(runs)} collections and {sum(map(len, runs.values())):,} distinct game links.")
 
 
 if __name__ == "__main__":

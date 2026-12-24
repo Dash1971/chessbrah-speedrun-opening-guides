@@ -1,0 +1,271 @@
+[Event "English Opening | Delay the central decision"]
+[Site "https://www.chess.com/game/live/67287618725"]
+[Date "2023.01.12"]
+[Round "1"]
+[White "sterkurstrakur"]
+[Black "kemalgambit"]
+[Result "*"]
+[FEN "rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq - 0 2"]
+[SetUp "1"]
+[WhiteElo "810"]
+[BlackElo "814"]
+[ChapterName "Delay the central decision"]
+[SourceGame "1"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=rGEFryycmgE&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=80s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/Ew5IQa49"]
+[ChapterMode "gamebook"]
+
+{ Black has played ...e6. Which knight can fight for d4 without getting in the way of the c-pawn? } 2. Nf3 { Nf3 protects d4 and leaves the d-pawn free to move one or two squares. } 2... c6 { Black is building a triangle with ...c6 and ...d5. Where does the light-squared bishop belong? } 3. g3 { g3 prepares Bg2. After ...d5 the bishop will put pressure on the centre as soon as the f3-knight moves.
+
+Aman Hambleton · English Opening · Game 1 · https://www.chess.com/game/live/67287618725 · Video https://www.youtube.com/watch?v=rGEFryycmgE&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=80s } *
+
+[Event "English Opening | A queen in the centre"]
+[Site "https://www.chess.com/game/live/67379547603"]
+[Date "2023.01.13"]
+[Round "2"]
+[White "sterkurstrakur"]
+[Black "drugrr11"]
+[Result "*"]
+[FEN "rnbqkbnr/ppp1pppp/8/3p4/2P5/8/PP1PPPPP/RNBQKBNR w KQkq - 0 2"]
+[SetUp "1"]
+[WhiteElo "1235"]
+[BlackElo "1253"]
+[ChapterName "A queen in the centre"]
+[SourceGame "28"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=a4Vi9lPHszU&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=540s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/yoen4RfY"]
+[ChapterMode "gamebook"]
+
+{ Black has challenged c4 in one move. Can you make the queen do the recapturing? } 2. cxd5 { cxd5 removes the pawn that contested c4. A queen recapture gives you a target. } 2... Qxd5 { Which developing move comes with an attack? } 3. Nc3 { Nc3 hits d5. Black spent two queen moves to trade a central pawn for your c-pawn.
+
+Aman Hambleton · English Opening · Game 28 · https://www.chess.com/game/live/67379547603 · Video https://www.youtube.com/watch?v=a4Vi9lPHszU&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=540s } *
+
+[Event "English Opening | Collect on c4"]
+[Site "https://www.chess.com/game/live/67896919189"]
+[Date "2023.01.19"]
+[Round "3"]
+[White "sterkurstrakur"]
+[Black "gjrodin8427"]
+[Result "*"]
+[FEN "rnbq1rk1/pp2ppbp/2p2np1/3p4/2P5/3P1NP1/PP2PPBP/RNBQ1RK1 w - - 0 7"]
+[SetUp "1"]
+[WhiteElo "1813"]
+[BlackElo "1813"]
+[ChapterName "Collect on c4"]
+[SourceGame "63"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=iLlNoUfSsyo&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=30s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/GzJ5CASn"]
+[ChapterMode "gamebook"]
+
+{ With both kings castled, ...d5 challenges c4. How can the queen insure the pawn from behind? } 7. Qc2 { Qc2 watches c4 along the file. The knight is still on b1, so the path is clear. } 7... dxc4 { Which recapture keeps both centre pawns available? } 8. Qxc4 { Qxc4 restores material and keeps the d3-pawn ready to support e4. Check for ...Be6 with tempo.
+
+Aman Hambleton · English Opening · Game 63 · https://www.chess.com/game/live/67896919189 · Video https://www.youtube.com/watch?v=iLlNoUfSsyo&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=30s } *
+
+[Event "English Opening | Recover a pawn under a pin"]
+[Site "https://www.chess.com/game/live/67295694991"]
+[Date "2023.01.12"]
+[Round "4"]
+[White "sterkurstrakur"]
+[Black "bloodypiker"]
+[Result "*"]
+[FEN "rnbqkbnr/pp2pppp/2p5/8/2p5/5NP1/PP1PPP1P/RNBQKB1R w KQkq - 0 4"]
+[SetUp "1"]
+[WhiteElo "916"]
+[BlackElo "893"]
+[ChapterName "Recover a pawn under a pin"]
+[SourceGame "7"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=mbziK5Xmx-Y&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=20s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/K7Slq8Qh"]
+[ChapterMode "gamebook"]
+
+{ Black took on c4 before you castled. Which queen move attacks that pawn? } 4. Qc2 { Qc2 attacks c4. The c-file is a useful route while the b1-knight is still at home. } 4... Bg4 { The bishop on g4 eyes f3. Which knight move attacks both c4 and that bishop? } 5. Ne5 { Ne5 doubles the attack on c4 and hits g4. Here the queen has already vacated d1, so moving the knight is legal and practical.
+
+Aman Hambleton · English Opening · Game 7 · https://www.chess.com/game/live/67295694991 · Video https://www.youtube.com/watch?v=mbziK5Xmx-Y&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=20s } *
+
+[Event "English Opening | Question the bishop"]
+[Site "https://www.chess.com/game/live/67381254341"]
+[Date "2023.01.13"]
+[Round "5"]
+[White "sterkurstrakur"]
+[Black "jefren2"]
+[Result "*"]
+[FEN "rnbqk2r/pppp1ppp/5n2/4p3/1bP5/6P1/PP1PPPBP/RNBQK1NR w KQkq - 3 4"]
+[SetUp "1"]
+[WhiteElo "1254"]
+[BlackElo "1116"]
+[ChapterName "Question the bishop"]
+[SourceGame "29"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=a4Vi9lPHszU&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=1110s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/uIkLW0P3"]
+[ChapterMode "gamebook"]
+
+{ The bishop arrived on b4 before your knight reached c3. How can you ask it to decide now? } 4. a3 { a3 attacks the bishop. The same pawn can later support b4. } 4... Bc5 { On c5 the bishop looks at f2. Which pawn move shuts the diagonal and prepares d4? } 5. e3 { e3 blocks the line to f2 and gives the d-pawn a partner. Watch the dark squares while the c1-bishop is still at home.
+
+Aman Hambleton · English Opening · Game 29 · https://www.chess.com/game/live/67381254341 · Video https://www.youtube.com/watch?v=a4Vi9lPHszU&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=1110s } *
+
+[Event "English Opening | Hit the bishop with a pawn"]
+[Site "https://www.chess.com/game/live/68080986365"]
+[Date "2023.01.21"]
+[Round "6"]
+[White "sterkurstrakur"]
+[Black "AMLegendre"]
+[Result "*"]
+[FEN "r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2P5/2N1PNP1/PP1P1PBP/R1BQK2R w KQ - 1 7"]
+[SetUp "1"]
+[WhiteElo "2189"]
+[BlackElo "2127"]
+[ChapterName "Hit the bishop with a pawn"]
+[SourceGame "91"]
+[Orientation "white"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/eEaCdXuQ"]
+[ChapterMode "gamebook"]
+
+{ The e3-pawn supports d4. How can you put the king away before opening the centre? } 7. O-O { O-O brings the rook into play and gets the king off the e-file. } 7... a6 { Black has spent a tempo on ...a6. Which central break makes the c5-bishop move? } 8. d4 { d4 hits the bishop and the e5-pawn together. This is a reason to choose e3 over d3.
+
+Aman Hambleton · English Opening · Game 91 · https://www.chess.com/game/live/68080986365 } *
+
+[Event "English Opening | Put the rook behind the break"]
+[Site "https://www.chess.com/game/live/67560860055"]
+[Date "2023.01.15"]
+[Round "7"]
+[White "sterkurstrakur"]
+[Black "Leochess2021"]
+[Result "*"]
+[FEN "rn1q1rk1/pb2bppp/1ppp1n2/4p1B1/2P5/2NP1NP1/PP2PPBP/R2Q1RK1 w - - 2 9"]
+[SetUp "1"]
+[WhiteElo "1476"]
+[BlackElo "1529"]
+[ChapterName "Put the rook behind the break"]
+[SourceGame "42"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=9iGcLxsvFyE&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=1550s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/Gvig1Tkk"]
+[ChapterMode "gamebook"]
+
+{ With d3 and c4 set, where can the a1-rook support an expansion? } 9. Rb1 { Rb1 adds a defender to b4. The b1-knight has already gone to c3. } 9... Qc7 { Which two-square push gains space and prepares to chase a future knight on c6? } 10. b4 { b4 threatens to advance again. If the b-file opens, the rook is already on it. Check ...d5 before spending another tempo on the wing.
+
+Aman Hambleton · English Opening · Game 42 · https://www.chess.com/game/live/67560860055 · Video https://www.youtube.com/watch?v=9iGcLxsvFyE&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=1550s } *
+
+[Event "English Opening | Chase a knight with the centre"]
+[Site "https://www.chess.com/game/live/67670435027"]
+[Date "2023.01.17"]
+[Round "8"]
+[White "sterkurstrakur"]
+[Black "Artak1954"]
+[Result "*"]
+[FEN "r2qk2r/pbppbppp/1pn1pn2/8/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 7 7"]
+[SetUp "1"]
+[WhiteElo "1691"]
+[BlackElo "1689"]
+[ChapterName "Chase a knight with the centre"]
+[SourceGame "56"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=hSU-pC_3CgQ&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=2390s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/NKNAmjkZ"]
+[ChapterMode "gamebook"]
+
+{ The knight on c6 sits in front of the c-pawn. How can White prepare to drive it back? } 7. d4 { d4 claims space. The knight on f3 supports the advance to d4. } 7... O-O { Black castled. Which advance blocks the b7-bishop and attacks c6? } 8. d5 { d5 drives the knight back to b8 in the game. If Black exchanges on d5, count the c4-pawn as a recapturing piece.
+
+Aman Hambleton · English Opening · Game 56 · https://www.chess.com/game/live/67670435027 · Video https://www.youtube.com/watch?v=hSU-pC_3CgQ&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=2390s } *
+
+[Event "English Opening | Keep the long diagonal clear"]
+[Site "https://www.chess.com/game/live/68518286303"]
+[Date "2023.01.27"]
+[Round "9"]
+[White "sterkurstrakur"]
+[Black "olderryuk"]
+[Result "*"]
+[FEN "rnbqk2r/ppp1b1pp/3p1n2/4pp2/2P5/2N1P1P1/PP1P1PBP/R1BQK1NR w KQkq - 1 6"]
+[SetUp "1"]
+[WhiteElo "2314"]
+[BlackElo "2298"]
+[ChapterName "Keep the long diagonal clear"]
+[SourceGame "106"]
+[Orientation "white"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/C05SUh6k"]
+[ChapterMode "gamebook"]
+
+{ After e3 against ...f5, where can the g1-knight help d4 and leave the bishop unobstructed? } 6. Nge2 { Nge2 adds control of d4 without sitting on f3. Both knights could go to e2. } 6... O-O { How do you contest e5 before Black gets a free kingside attack? } 7. d4 { d4 attacks e5. After an exchange on d4 either the e3-pawn or e2-knight can recapture, depending on the tactics.
+
+Aman Hambleton · English Opening · Game 106 · https://www.chess.com/game/live/68518286303 } *
+
+[Event "English Opening | Break the symmetry"]
+[Site "https://www.chess.com/game/live/67985105069"]
+[Date "2023.01.20"]
+[Round "10"]
+[White "sterkurstrakur"]
+[Black "sandiphanguly"]
+[Result "*"]
+[FEN "rnbq1rk1/pp2ppbp/3p1np1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 w - - 0 7"]
+[SetUp "1"]
+[WhiteElo "2013"]
+[BlackElo "1908"]
+[ChapterName "Break the symmetry"]
+[SourceGame "77"]
+[Orientation "white"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/VMBlS81U"]
+[ChapterMode "gamebook"]
+
+{ Both sides have castled. Which two-square break trades a centre pawn for the c5-pawn? } 7. d4 { d4 challenges c5. White can use the f3-knight to centralize if Black trades. } 7... cxd4 { How can you recover the pawn and uncover the bishop on g2? } 8. Nxd4 { Nxd4 clears f3, centralizes a piece and keeps the e-pawn flexible. The c4-pawn still controls d5.
+
+Aman Hambleton · English Opening · Game 77 · https://www.chess.com/game/live/67985105069 } *
+
+[Event "English Opening | Line up on the queen"]
+[Site "https://www.chess.com/game/live/67985105069"]
+[Date "2023.01.20"]
+[Round "11"]
+[White "sterkurstrakur"]
+[Black "sandiphanguly"]
+[Result "*"]
+[FEN "rnb2rk1/1pq1ppbp/p2p1np1/8/2PN4/1PN3P1/PB2PPBP/R2Q1RK1 w - - 3 11"]
+[SetUp "1"]
+[WhiteElo "2013"]
+[BlackElo "1908"]
+[ChapterName "Line up on the queen"]
+[SourceGame "77"]
+[Orientation "white"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/S2EHKmPy"]
+[ChapterMode "gamebook"]
+
+{ Black put the queen on c7. Where can the a1-rook make a future knight move more awkward? } 11. Rc1 { Rc1 lines up with the queen. For now the c3-knight and c4-pawn interrupt the file. } 11... Nc6 { Which knight can attack the queen from a square supported by a pawn? } 12. Nd5 { Nd5 from c3 hits c7. The c4-pawn supports the knight, so ...Nxd5 can be met by cxd5, clearing the file.
+
+Aman Hambleton · English Opening · Game 77 · https://www.chess.com/game/live/67985105069 } *
+
+[Event "English Opening | The rook on a8"]
+[Site "https://www.chess.com/game/live/67383829275"]
+[Date "2023.01.13"]
+[Round "12"]
+[White "sterkurstrakur"]
+[Black "brumlle"]
+[Result "*"]
+[FEN "rnbqkb1r/p2ppp1p/1p3np1/2p5/2P5/5NP1/PP1PPPBP/RNBQK2R w KQkq - 0 5"]
+[SetUp "1"]
+[WhiteElo "1304"]
+[BlackElo "1263"]
+[ChapterName "The rook on a8"]
+[SourceGame "32"]
+[Orientation "white"]
+[YouTubeURL "https://www.youtube.com/watch?v=a4Vi9lPHszU&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=2510s"]
+[StudyName "Chessbrah English Opening | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/vFUk6YMu/u2PIeP9F"]
+[ChapterMode "gamebook"]
+
+{ Black just moved the b7-pawn. Which knight jump opens the line from g2 and attacks f7? } 5. Ne5 { Ne5 uncovers the g2-bishop. Trace the diagonal all the way to a8 before calculating. } 5... Nc6 { Black blocks with ...Nc6. Which exchange can turn the next bishop capture into check? } 6. Nxc6 { Nxc6! The game continued ...dxc6, Bxc6+ Nd7, Bxa8. The check bought time to take the rook.
+
+Aman Hambleton · English Opening · Game 32 · https://www.chess.com/game/live/67383829275 · Video https://www.youtube.com/watch?v=a4Vi9lPHszU&list=PLUjxDD7HNNTgFhixLDC8ZbTyLaqZZ-oyu&t=2510s } *

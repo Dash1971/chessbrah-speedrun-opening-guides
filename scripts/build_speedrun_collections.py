@@ -17,13 +17,17 @@ ARCHIVE = PGN / "chessbrah-speedruns.zip"
 COLLECTIONS = {
     "Building Habits V1": "building-habits-v1",
     "Building Habits V2": "building-habits-v2",
+    "Colle-Zukertort": "colle-zukertort",
     "English": "english-opening",
     "Eric’s 1.e4": "eric-e4",
+    "Eric’s Bird’s Opening": "eric-bird",
     "Eric’s Caro-Kann": "eric-caro-kann",
+    "Eric’s Hippo": "eric-hippo",
     "French Defense": "french-defense",
     "King’s Indian Attack": "kings-indian-attack",
     "King’s Indian Defense": "kings-indian-defense",
     "London System": "london-system",
+    "Norwegian Rat": "norwegian-rat",
     "Philidor as Black": "philidor-black",
     "Philidor as White": "philidor-white",
     "Polish / Orangutan": "polish-opening",
@@ -54,7 +58,12 @@ def check_game(game, row):
         expected["W"], expected["L"] = expected["L"], expected["W"]
     assert h["Result"] == expected[row["outcome"]], where
     moves = tuple(game.mainline_moves())
-    assert moves and game.board() == chess.Board(), where
+    assert game.board() == chess.Board(), where
+    # Chess.com recorded White resigning before either side played a move.
+    if where == ("Norwegian Rat", "3"):
+        assert not moves and h["Termination"] == "dennorskrotte won by resignation"
+    else:
+        assert moves, where
     return h["Date"], h["White"].casefold(), h["Black"].casefold(), moves
 
 
@@ -79,7 +88,7 @@ def main():
                 assert key not in seen, (name, row["game"])
                 seen.add(key)
             assert chess.pgn.read_game(stream) is None, name
-    assert len(seen) == 2765
+    assert len(seen) == 3499
     if not args.check:
         with ZipFile(ARCHIVE, "w") as archive:
             for path in files:

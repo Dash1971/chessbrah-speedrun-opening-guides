@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1412" viewBox="0 0 1160 1412" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1624" viewBox="0 0 1160 1624" role="img" aria-labelledby="title desc">
 <title id="title">Chessbrah Visual Report</title><desc id="desc">Wins, losses, draws, rating ranges and win rates. The full table follows in the report.</desc>
 <style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}.book{font-family:Georgia,"Times New Roman",serif}</style>
-<rect x="0.00" y="0.00" width="1160.00" height="1412.00" fill="#fbf9f2"/>
+<rect x="0.00" y="0.00" width="1160.00" height="1624.00" fill="#fbf9f2"/>
 <rect x="0.00" y="0.00" width="1160.00" height="233.00" fill="#102e32"/>
 <rect x="865.00" y="0.00" width="59.00" height="59.00" fill="#1b4143"/>
 <rect x="983.00" y="0.00" width="59.00" height="59.00" fill="#1b4143"/>
@@ -16,14 +16,14 @@
 <g transform="translate(928 24)"><path d="M73 0h14v18h17v13H87v19H73V31H56V18h17Z" fill="#efb959"/><path d="M80 42C63 42 54 62 54 78C16 46 -8 83 9 112L32 149H128L151 112C168 83 144 46 106 78C106 62 97 42 80 42Z" fill="#f7edce"/><path d="M80 42C97 42 106 62 106 78C144 46 168 83 151 112L128 149H80Z" fill="#e8b359"/><path d="M32 139Q80 122 128 139M54 76L68 117M106 76L92 117" fill="none" stroke="#102e32" stroke-width="6"/><path d="M31 157H129L141 178H19Z" fill="#f7edce"/></g>
 <text x="42" y="40" text-anchor="start" font-size="16" fill="#9ee2ca" font-weight="700" letter-spacing="2" class="sans">CHESSBRAH    /    VISUAL REPORT</text>
 <text x="790" y="40" text-anchor="end" font-size="16" fill="#9ee2ca" font-weight="700" letter-spacing="2" class="sans">2021 – 2026</text>
-<text x="40" y="109" text-anchor="start" font-size="55" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="book">2,765 games in 17 collections</text>
-<text x="44" y="177" text-anchor="start" font-size="42" fill="#83e1c2" font-weight="700" letter-spacing="0" class="sans">2,382</text>
+<text x="40" y="109" text-anchor="start" font-size="55" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="book">3,499 games in 21 collections</text>
+<text x="44" y="177" text-anchor="start" font-size="42" fill="#83e1c2" font-weight="700" letter-spacing="0" class="sans">3,091</text>
 <text x="44" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">WINS</text>
-<text x="251" y="177" text-anchor="start" font-size="42" fill="#ff9c84" font-weight="700" letter-spacing="0" class="sans">276</text>
+<text x="251" y="177" text-anchor="start" font-size="42" fill="#ff9c84" font-weight="700" letter-spacing="0" class="sans">294</text>
 <text x="251" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">LOSSES</text>
-<text x="438" y="177" text-anchor="start" font-size="42" fill="#f4c46a" font-weight="700" letter-spacing="0" class="sans">107</text>
+<text x="438" y="177" text-anchor="start" font-size="42" fill="#f4c46a" font-weight="700" letter-spacing="0" class="sans">114</text>
 <text x="438" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">DRAWS</text>
-<text x="630" y="177" text-anchor="start" font-size="42" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="sans">86.1%</text>
+<text x="630" y="177" text-anchor="start" font-size="42" fill="#fbf9f2" font-weight="700" letter-spacing="0" class="sans">88.3%</text>
 <text x="630" y="206" text-anchor="start" font-size="15" fill="#fbf9f2" font-weight="700" letter-spacing="2" class="sans">WIN RATE</text>
 <text x="42" y="276" text-anchor="start" font-size="16" fill="#455f60" font-weight="700" letter-spacing="1" class="sans">COLLECTION</text>
 <text x="332" y="276" text-anchor="end" font-size="16" fill="#455f60" font-weight="700" letter-spacing="1" class="sans">CLOCK</text>
@@ -74,207 +74,258 @@
 <text x="1035" y="436" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">97.7%</text>
 <text x="1118" y="436" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="507.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="489" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Polish / Orangutan</text>
+<text x="42" y="489" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Eric’s Bird’s Opening</text>
 <text x="332" y="489" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="489" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">330–2,700</text>
-<text x="600" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">183</text>
-<text x="677" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">178</text>
-<text x="737" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
-<text x="797" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
-<rect x="823.00" y="474.00" width="118.67" height="16.00" fill="#14796d"/>
-<rect x="941.67" y="474.00" width="2.00" height="16.00" fill="#cc493e"/>
-<rect x="943.67" y="474.00" width="1.33" height="16.00" fill="#e1a233"/>
+<text x="502" y="489" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">419–2,614</text>
+<text x="600" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">149</text>
+<text x="677" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">145</text>
+<text x="737" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">4</text>
+<text x="797" y="489" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
+<rect x="823.00" y="474.00" width="118.72" height="16.00" fill="#14796d"/>
+<rect x="941.72" y="474.00" width="3.28" height="16.00" fill="#cc493e"/>
 <text x="1035" y="489" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">97.3%</text>
 <text x="1118" y="489" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
 <rect x="40.00" y="560.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="542" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">French Defense</text>
-<text x="332" y="542" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
-<text x="502" y="542" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">818–2,297</text>
-<text x="600" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">61</text>
-<text x="677" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">59</text>
-<text x="737" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">1</text>
-<text x="797" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">1</text>
-<rect x="823.00" y="527.00" width="118.00" height="16.00" fill="#14796d"/>
-<rect x="941.00" y="527.00" width="2.00" height="16.00" fill="#cc493e"/>
-<rect x="943.00" y="527.00" width="2.00" height="16.00" fill="#e1a233"/>
-<text x="1035" y="542" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.7%</text>
+<text x="42" y="542" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Polish / Orangutan</text>
+<text x="332" y="542" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
+<text x="502" y="542" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">330–2,700</text>
+<text x="600" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">183</text>
+<text x="677" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">178</text>
+<text x="737" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
+<text x="797" y="542" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<rect x="823.00" y="527.00" width="118.67" height="16.00" fill="#14796d"/>
+<rect x="941.67" y="527.00" width="2.00" height="16.00" fill="#cc493e"/>
+<rect x="943.67" y="527.00" width="1.33" height="16.00" fill="#e1a233"/>
+<text x="1035" y="542" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">97.3%</text>
 <text x="1118" y="542" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
 <rect x="40.00" y="613.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="595" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Taimanov V2</text>
+<text x="42" y="595" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Colle-Zukertort</text>
 <text x="332" y="595" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="595" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">409–2,498</text>
-<text x="600" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">113</text>
-<text x="677" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">109</text>
-<text x="737" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
-<text x="797" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
-<rect x="823.00" y="580.00" width="117.68" height="16.00" fill="#14796d"/>
-<rect x="940.68" y="580.00" width="2.16" height="16.00" fill="#cc493e"/>
-<rect x="942.84" y="580.00" width="2.16" height="16.00" fill="#e1a233"/>
-<text x="1035" y="595" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.5%</text>
+<text x="502" y="595" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">416–2,502</text>
+<text x="600" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">199</text>
+<text x="677" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">193</text>
+<text x="737" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">5</text>
+<text x="797" y="595" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">1</text>
+<rect x="823.00" y="580.00" width="118.32" height="16.00" fill="#14796d"/>
+<rect x="941.32" y="580.00" width="3.07" height="16.00" fill="#cc493e"/>
+<rect x="944.39" y="580.00" width="0.61" height="16.00" fill="#e1a233"/>
+<text x="1035" y="595" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">97.0%</text>
 <text x="1118" y="595" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="666.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="648" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Taimanov V1</text>
-<text x="332" y="648" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="648" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">413–2,361</text>
-<text x="600" y="648" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">84</text>
-<text x="677" y="648" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">81</text>
-<text x="737" y="648" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<text x="42" y="648" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">French Defense</text>
+<text x="332" y="648" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
+<text x="502" y="648" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">818–2,297</text>
+<text x="600" y="648" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">61</text>
+<text x="677" y="648" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">59</text>
+<text x="737" y="648" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">1</text>
 <text x="797" y="648" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">1</text>
-<rect x="823.00" y="633.00" width="117.64" height="16.00" fill="#14796d"/>
-<rect x="940.64" y="633.00" width="2.90" height="16.00" fill="#cc493e"/>
-<rect x="943.55" y="633.00" width="1.45" height="16.00" fill="#e1a233"/>
-<text x="1035" y="648" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.4%</text>
-<text x="1118" y="648" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
+<rect x="823.00" y="633.00" width="118.00" height="16.00" fill="#14796d"/>
+<rect x="941.00" y="633.00" width="2.00" height="16.00" fill="#cc493e"/>
+<rect x="943.00" y="633.00" width="2.00" height="16.00" fill="#e1a233"/>
+<text x="1035" y="648" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.7%</text>
+<text x="1118" y="648" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
 <rect x="40.00" y="719.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="701" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Philidor as White</text>
+<text x="42" y="701" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Norwegian Rat</text>
 <text x="332" y="701" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="701" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">408–2,480</text>
-<text x="600" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">146</text>
-<text x="677" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">140</text>
-<text x="737" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
-<text x="797" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
-<rect x="823.00" y="686.00" width="116.99" height="16.00" fill="#14796d"/>
-<rect x="939.99" y="686.00" width="2.51" height="16.00" fill="#cc493e"/>
-<rect x="942.49" y="686.00" width="2.51" height="16.00" fill="#e1a233"/>
-<text x="1035" y="701" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.9%</text>
-<text x="1118" y="701" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
+<text x="502" y="701" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">408–2,485</text>
+<text x="600" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">143</text>
+<text x="677" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">138</text>
+<text x="737" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">1</text>
+<text x="797" y="701" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">4</text>
+<rect x="823.00" y="686.00" width="117.73" height="16.00" fill="#14796d"/>
+<rect x="940.73" y="686.00" width="0.85" height="16.00" fill="#cc493e"/>
+<rect x="941.59" y="686.00" width="3.41" height="16.00" fill="#e1a233"/>
+<text x="1035" y="701" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.5%</text>
+<text x="1118" y="701" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="772.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="754" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Philidor as Black</text>
+<text x="42" y="754" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Taimanov V2</text>
 <text x="332" y="754" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="754" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">424–2,501</text>
-<text x="600" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">146</text>
-<text x="677" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">140</text>
-<text x="737" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
-<text x="797" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
-<rect x="823.00" y="739.00" width="116.99" height="16.00" fill="#14796d"/>
-<rect x="939.99" y="739.00" width="2.51" height="16.00" fill="#cc493e"/>
-<rect x="942.49" y="739.00" width="2.51" height="16.00" fill="#e1a233"/>
-<text x="1035" y="754" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.9%</text>
+<text x="502" y="754" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">409–2,498</text>
+<text x="600" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">113</text>
+<text x="677" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">109</text>
+<text x="737" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<text x="797" y="754" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<rect x="823.00" y="739.00" width="117.68" height="16.00" fill="#14796d"/>
+<rect x="940.68" y="739.00" width="2.16" height="16.00" fill="#cc493e"/>
+<rect x="942.84" y="739.00" width="2.16" height="16.00" fill="#e1a233"/>
+<text x="1035" y="754" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.5%</text>
 <text x="1118" y="754" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="825.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="807" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">King’s Indian Attack</text>
-<text x="332" y="807" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
-<text x="502" y="807" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">812–2,201</text>
-<text x="600" y="807" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">88</text>
-<text x="677" y="807" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">84</text>
+<text x="42" y="807" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Taimanov V1</text>
+<text x="332" y="807" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
+<text x="502" y="807" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">413–2,361</text>
+<text x="600" y="807" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">84</text>
+<text x="677" y="807" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">81</text>
 <text x="737" y="807" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
-<text x="797" y="807" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
-<rect x="823.00" y="792.00" width="116.45" height="16.00" fill="#14796d"/>
-<rect x="939.45" y="792.00" width="2.77" height="16.00" fill="#cc493e"/>
-<rect x="942.23" y="792.00" width="2.77" height="16.00" fill="#e1a233"/>
-<text x="1035" y="807" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.5%</text>
+<text x="797" y="807" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">1</text>
+<rect x="823.00" y="792.00" width="117.64" height="16.00" fill="#14796d"/>
+<rect x="940.64" y="792.00" width="2.90" height="16.00" fill="#cc493e"/>
+<rect x="943.55" y="792.00" width="1.45" height="16.00" fill="#e1a233"/>
+<text x="1035" y="807" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.4%</text>
 <text x="1118" y="807" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="878.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="860" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Eric’s 1.e4</text>
+<text x="42" y="860" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Philidor as White</text>
 <text x="332" y="860" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="860" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">427–2,689</text>
-<text x="600" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">172</text>
-<text x="677" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">164</text>
-<text x="737" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">6</text>
-<text x="797" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
-<rect x="823.00" y="845.00" width="116.33" height="16.00" fill="#14796d"/>
-<rect x="939.33" y="845.00" width="4.26" height="16.00" fill="#cc493e"/>
-<rect x="943.58" y="845.00" width="1.42" height="16.00" fill="#e1a233"/>
-<text x="1035" y="860" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.3%</text>
-<text x="1118" y="860" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
+<text x="502" y="860" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">408–2,480</text>
+<text x="600" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">146</text>
+<text x="677" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">140</text>
+<text x="737" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
+<text x="797" y="860" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
+<rect x="823.00" y="845.00" width="116.99" height="16.00" fill="#14796d"/>
+<rect x="939.99" y="845.00" width="2.51" height="16.00" fill="#cc493e"/>
+<rect x="942.49" y="845.00" width="2.51" height="16.00" fill="#e1a233"/>
+<text x="1035" y="860" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.9%</text>
+<text x="1118" y="860" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
 <rect x="40.00" y="931.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="913" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Eric’s Caro-Kann</text>
+<text x="42" y="913" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Philidor as Black</text>
 <text x="332" y="913" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="913" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">436–2,621</text>
-<text x="600" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">148</text>
-<text x="677" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">141</text>
-<text x="737" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">7</text>
-<text x="797" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
-<rect x="823.00" y="898.00" width="116.23" height="16.00" fill="#14796d"/>
-<rect x="939.23" y="898.00" width="5.77" height="16.00" fill="#cc493e"/>
-<text x="1035" y="913" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.3%</text>
-<text x="1118" y="913" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">2</text>
+<text x="502" y="913" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">424–2,501</text>
+<text x="600" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">146</text>
+<text x="677" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">140</text>
+<text x="737" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
+<text x="797" y="913" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
+<rect x="823.00" y="898.00" width="116.99" height="16.00" fill="#14796d"/>
+<rect x="939.99" y="898.00" width="2.51" height="16.00" fill="#cc493e"/>
+<rect x="942.49" y="898.00" width="2.51" height="16.00" fill="#e1a233"/>
+<text x="1035" y="913" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.9%</text>
+<text x="1118" y="913" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="984.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="966" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Queen’s Gambit</text>
+<text x="42" y="966" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Eric’s Hippo</text>
 <text x="332" y="966" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
-<text x="502" y="966" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">417–2,602</text>
-<text x="600" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">159</text>
-<text x="677" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">149</text>
-<text x="737" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">7</text>
-<text x="797" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
-<rect x="823.00" y="951.00" width="114.33" height="16.00" fill="#14796d"/>
-<rect x="937.33" y="951.00" width="5.37" height="16.00" fill="#cc493e"/>
-<rect x="942.70" y="951.00" width="2.30" height="16.00" fill="#e1a233"/>
-<text x="1035" y="966" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">93.7%</text>
+<text x="502" y="966" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">815–2,503</text>
+<text x="600" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">243</text>
+<text x="677" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">233</text>
+<text x="737" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">8</text>
+<text x="797" y="966" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<rect x="823.00" y="951.00" width="116.98" height="16.00" fill="#14796d"/>
+<rect x="939.98" y="951.00" width="4.02" height="16.00" fill="#cc493e"/>
+<rect x="944.00" y="951.00" width="1.00" height="16.00" fill="#e1a233"/>
+<text x="1035" y="966" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.9%</text>
 <text x="1118" y="966" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="1037.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="1019" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">English</text>
+<text x="42" y="1019" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">King’s Indian Attack</text>
 <text x="332" y="1019" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
-<text x="502" y="1019" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">810–2,325</text>
-<text x="600" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">111</text>
-<text x="677" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">104</text>
-<text x="737" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">7</text>
-<text x="797" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
-<rect x="823.00" y="1004.00" width="114.31" height="16.00" fill="#14796d"/>
-<rect x="937.31" y="1004.00" width="7.69" height="16.00" fill="#cc493e"/>
-<text x="1035" y="1019" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">93.7%</text>
-<text x="1118" y="1019" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">2</text>
+<text x="502" y="1019" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">812–2,201</text>
+<text x="600" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">88</text>
+<text x="677" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">84</text>
+<text x="737" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<text x="797" y="1019" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<rect x="823.00" y="1004.00" width="116.45" height="16.00" fill="#14796d"/>
+<rect x="939.45" y="1004.00" width="2.77" height="16.00" fill="#cc493e"/>
+<rect x="942.23" y="1004.00" width="2.77" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1019" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.5%</text>
+<text x="1118" y="1019" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
 <rect x="40.00" y="1090.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="1072" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">London System</text>
-<text x="332" y="1072" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
-<text x="502" y="1072" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">830–2,498</text>
-<text x="600" y="1072" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">130</text>
-<text x="677" y="1072" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">120</text>
-<text x="737" y="1072" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">8</text>
+<text x="42" y="1072" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Eric’s 1.e4</text>
+<text x="332" y="1072" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
+<text x="502" y="1072" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">427–2,689</text>
+<text x="600" y="1072" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">172</text>
+<text x="677" y="1072" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">164</text>
+<text x="737" y="1072" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">6</text>
 <text x="797" y="1072" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
-<rect x="823.00" y="1057.00" width="112.62" height="16.00" fill="#14796d"/>
-<rect x="935.62" y="1057.00" width="7.51" height="16.00" fill="#cc493e"/>
-<rect x="943.12" y="1057.00" width="1.88" height="16.00" fill="#e1a233"/>
-<text x="1035" y="1072" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">92.3%</text>
-<text x="1118" y="1072" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
-<rect x="0.00" y="1091.00" width="1160.00" height="55.00" fill="#dfebe3"/>
-<text x="42" y="1125" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Opening collections</text>
-<text x="600" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1,844</text>
-<text x="677" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1,767</text>
-<text x="737" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">54</text>
-<text x="797" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">23</text>
-<rect x="823.00" y="1110.00" width="116.91" height="16.00" fill="#14796d"/>
-<rect x="939.91" y="1110.00" width="3.57" height="16.00" fill="#cc493e"/>
-<rect x="943.48" y="1110.00" width="1.52" height="16.00" fill="#e1a233"/>
-<text x="1035" y="1125" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.8%</text>
-<text x="1118" y="1125" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">8</text>
-<rect x="40.00" y="1198.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="1180" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Building Habits V1</text>
-<text x="332" y="1180" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
-<text x="502" y="1180" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">392–1,900</text>
-<text x="600" y="1180" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">394</text>
-<text x="677" y="1180" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">278</text>
-<text x="737" y="1180" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">88</text>
-<text x="797" y="1180" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">28</text>
-<rect x="823.00" y="1165.00" width="86.08" height="16.00" fill="#14796d"/>
-<rect x="909.08" y="1165.00" width="27.25" height="16.00" fill="#cc493e"/>
-<rect x="936.33" y="1165.00" width="8.67" height="16.00" fill="#e1a233"/>
-<text x="1035" y="1180" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">70.6%</text>
-<text x="1118" y="1180" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">8</text>
-<rect x="40.00" y="1251.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
-<text x="42" y="1233" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Building Habits V2</text>
-<text x="332" y="1233" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
-<text x="502" y="1233" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">393–2,004</text>
-<text x="600" y="1233" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">527</text>
-<text x="677" y="1233" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">337</text>
-<text x="737" y="1233" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">134</text>
-<text x="797" y="1233" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">56</text>
-<rect x="823.00" y="1218.00" width="78.02" height="16.00" fill="#14796d"/>
-<rect x="901.02" y="1218.00" width="31.02" height="16.00" fill="#cc493e"/>
-<rect x="932.04" y="1218.00" width="12.96" height="16.00" fill="#e1a233"/>
-<text x="1035" y="1233" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">63.9%</text>
-<text x="1118" y="1233" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
-<rect x="0.00" y="1252.00" width="1160.00" height="55.00" fill="#dfebe3"/>
-<text x="42" y="1286" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Building Habits</text>
-<text x="600" y="1286" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">921</text>
-<text x="677" y="1286" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">615</text>
-<text x="737" y="1286" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">222</text>
-<text x="797" y="1286" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">84</text>
-<rect x="823.00" y="1271.00" width="81.47" height="16.00" fill="#14796d"/>
-<rect x="904.47" y="1271.00" width="29.41" height="16.00" fill="#cc493e"/>
-<rect x="933.87" y="1271.00" width="11.13" height="16.00" fill="#e1a233"/>
-<text x="1035" y="1286" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">66.8%</text>
-<text x="1118" y="1286" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">9</text>
-<text x="42" y="1345" text-anchor="start" font-size="19" fill="#123337" font-weight="700" letter-spacing="0" class="sans">* FP counts accounts closed for fair-play violations. 20 of 276 losses were to these 17 accounts.</text>
-<text x="42" y="1379" text-anchor="start" font-size="18" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">Checked 2026-12-23. A closure alone cannot show whether a particular game was affected.</text>
+<rect x="823.00" y="1057.00" width="116.33" height="16.00" fill="#14796d"/>
+<rect x="939.33" y="1057.00" width="4.26" height="16.00" fill="#cc493e"/>
+<rect x="943.58" y="1057.00" width="1.42" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1072" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.3%</text>
+<text x="1118" y="1072" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
+<rect x="40.00" y="1143.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
+<text x="42" y="1125" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Eric’s Caro-Kann</text>
+<text x="332" y="1125" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
+<text x="502" y="1125" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">436–2,621</text>
+<text x="600" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">148</text>
+<text x="677" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">141</text>
+<text x="737" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">7</text>
+<text x="797" y="1125" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
+<rect x="823.00" y="1110.00" width="116.23" height="16.00" fill="#14796d"/>
+<rect x="939.23" y="1110.00" width="5.77" height="16.00" fill="#cc493e"/>
+<text x="1035" y="1125" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">95.3%</text>
+<text x="1118" y="1125" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">2</text>
+<rect x="40.00" y="1196.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
+<text x="42" y="1178" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Queen’s Gambit</text>
+<text x="332" y="1178" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">3+0</text>
+<text x="502" y="1178" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">417–2,602</text>
+<text x="600" y="1178" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">159</text>
+<text x="677" y="1178" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">149</text>
+<text x="737" y="1178" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">7</text>
+<text x="797" y="1178" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">3</text>
+<rect x="823.00" y="1163.00" width="114.33" height="16.00" fill="#14796d"/>
+<rect x="937.33" y="1163.00" width="5.37" height="16.00" fill="#cc493e"/>
+<rect x="942.70" y="1163.00" width="2.30" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1178" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">93.7%</text>
+<text x="1118" y="1178" text-anchor="end" font-size="20" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
+<rect x="40.00" y="1249.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
+<text x="42" y="1231" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">English</text>
+<text x="332" y="1231" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
+<text x="502" y="1231" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">810–2,325</text>
+<text x="600" y="1231" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">111</text>
+<text x="677" y="1231" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">104</text>
+<text x="737" y="1231" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">7</text>
+<text x="797" y="1231" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">0</text>
+<rect x="823.00" y="1216.00" width="114.31" height="16.00" fill="#14796d"/>
+<rect x="937.31" y="1216.00" width="7.69" height="16.00" fill="#cc493e"/>
+<text x="1035" y="1231" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">93.7%</text>
+<text x="1118" y="1231" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">2</text>
+<rect x="40.00" y="1302.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
+<text x="42" y="1284" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">London System</text>
+<text x="332" y="1284" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
+<text x="502" y="1284" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">830–2,498</text>
+<text x="600" y="1284" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">130</text>
+<text x="677" y="1284" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">120</text>
+<text x="737" y="1284" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">8</text>
+<text x="797" y="1284" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">2</text>
+<rect x="823.00" y="1269.00" width="112.62" height="16.00" fill="#14796d"/>
+<rect x="935.62" y="1269.00" width="7.51" height="16.00" fill="#cc493e"/>
+<rect x="943.12" y="1269.00" width="1.88" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1284" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">92.3%</text>
+<text x="1118" y="1284" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
+<rect x="0.00" y="1303.00" width="1160.00" height="55.00" fill="#dfebe3"/>
+<text x="42" y="1337" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Opening collections</text>
+<text x="600" y="1337" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">2,578</text>
+<text x="677" y="1337" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">2,476</text>
+<text x="737" y="1337" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">72</text>
+<text x="797" y="1337" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">30</text>
+<rect x="823.00" y="1322.00" width="117.17" height="16.00" fill="#14796d"/>
+<rect x="940.17" y="1322.00" width="3.41" height="16.00" fill="#cc493e"/>
+<rect x="943.58" y="1322.00" width="1.42" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1337" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">96.0%</text>
+<text x="1118" y="1337" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">9</text>
+<rect x="40.00" y="1410.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
+<text x="42" y="1392" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Building Habits V1</text>
+<text x="332" y="1392" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
+<text x="502" y="1392" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">392–1,900</text>
+<text x="600" y="1392" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">394</text>
+<text x="677" y="1392" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">278</text>
+<text x="737" y="1392" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">88</text>
+<text x="797" y="1392" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">28</text>
+<rect x="823.00" y="1377.00" width="86.08" height="16.00" fill="#14796d"/>
+<rect x="909.08" y="1377.00" width="27.25" height="16.00" fill="#cc493e"/>
+<rect x="936.33" y="1377.00" width="8.67" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1392" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">70.6%</text>
+<text x="1118" y="1392" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">8</text>
+<rect x="40.00" y="1463.00" width="1080.00" height="1.00" fill="#d8dcd3"/>
+<text x="42" y="1445" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Building Habits V2</text>
+<text x="332" y="1445" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">5+0</text>
+<text x="502" y="1445" text-anchor="end" font-size="19" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">393–2,004</text>
+<text x="600" y="1445" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">527</text>
+<text x="677" y="1445" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">337</text>
+<text x="737" y="1445" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">134</text>
+<text x="797" y="1445" text-anchor="end" font-size="21" fill="#123337" font-weight="400" letter-spacing="0" class="sans">56</text>
+<rect x="823.00" y="1430.00" width="78.02" height="16.00" fill="#14796d"/>
+<rect x="901.02" y="1430.00" width="31.02" height="16.00" fill="#cc493e"/>
+<rect x="932.04" y="1430.00" width="12.96" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1445" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">63.9%</text>
+<text x="1118" y="1445" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">1</text>
+<rect x="0.00" y="1464.00" width="1160.00" height="55.00" fill="#dfebe3"/>
+<text x="42" y="1498" text-anchor="start" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">Building Habits</text>
+<text x="600" y="1498" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">921</text>
+<text x="677" y="1498" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">615</text>
+<text x="737" y="1498" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">222</text>
+<text x="797" y="1498" text-anchor="end" font-size="21" fill="#123337" font-weight="700" letter-spacing="0" class="sans">84</text>
+<rect x="823.00" y="1483.00" width="81.47" height="16.00" fill="#14796d"/>
+<rect x="904.47" y="1483.00" width="29.41" height="16.00" fill="#cc493e"/>
+<rect x="933.87" y="1483.00" width="11.13" height="16.00" fill="#e1a233"/>
+<text x="1035" y="1498" text-anchor="end" font-size="22" fill="#14796d" font-weight="700" letter-spacing="0" class="sans">66.8%</text>
+<text x="1118" y="1498" text-anchor="end" font-size="20" fill="#123337" font-weight="700" letter-spacing="0" class="sans">9</text>
+<text x="42" y="1557" text-anchor="start" font-size="19" fill="#123337" font-weight="700" letter-spacing="0" class="sans">* FP counts accounts closed for fair-play violations. 21 of 294 losses were to these 18 accounts.</text>
+<text x="42" y="1591" text-anchor="start" font-size="18" fill="#455f60" font-weight="400" letter-spacing="0" class="sans">Checked 2026-12-24. A closure alone cannot show whether a particular game was affected.</text>
 </svg>

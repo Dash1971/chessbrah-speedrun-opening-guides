@@ -1,0 +1,273 @@
+[Event "Norwegian Rat | Count the defenders of e4"]
+[Site "https://www.chess.com/game/live/138632835798"]
+[Date "2025.05.19"]
+[Round "1"]
+[White "7melli"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkbnr/pppppp1p/6p1/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2"]
+[SetUp "1"]
+[WhiteElo "403"]
+[BlackElo "408"]
+[ChapterName "Count the defenders of e4"]
+[SourceGame "1"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/QpBbEkBQCVk?t=90s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/mJtRI6e9"]
+[ChapterMode "gamebook"]
+
+{ White developed a knight to f3. Which move attacks the central pawn straight away? } 2... Nf6 { Nf6 attacks e4. The f3-knight only looks as if it protects the pawn. } 3. Bc4 { White played Bc4. Which pawn is still loose? } 3... Nxe4 { Nxe4 takes the pawn. Check the threats against f7 before deciding how long to keep the knight there.
+
+Aman Hambleton · Norwegian Rat · Game 1 · https://www.chess.com/game/live/138632835798 · Video https://youtu.be/QpBbEkBQCVk?t=90s } *
+
+[Event "Norwegian Rat | Build a base for d5"]
+[Site "https://www.chess.com/game/live/138636212982"]
+[Date "2025.05.19"]
+[Round "2"]
+[White "jchlan2"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkb1r/pppppp1p/5np1/8/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 3 3"]
+[SetUp "1"]
+[WhiteElo "545"]
+[BlackElo "548"]
+[ChapterName "Build a base for d5"]
+[SourceGame "10"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/hI2dHFBC7XI?t=540s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/21MF8SSY"]
+[ChapterMode "gamebook"]
+
+{ White has defended e4 with Nc3. Which pawn move supports d5 while keeping the e-pawn back? } 3... c6 { c6 makes a pawn recapture possible on d5. It also takes c6 away from the b8-knight. } 4. d4 { White has built the full centre. Where do you challenge it? } 4... d5 { d5 attacks e4 a second time. Decide on a retreat for the f6-knight before inviting e5.
+
+Aman Hambleton · Norwegian Rat · Game 10 · https://www.chess.com/game/live/138636212982 · Video https://youtu.be/hI2dHFBC7XI?t=540s } *
+
+[Event "Norwegian Rat | Leave f6 with a route in mind"]
+[Site "https://www.chess.com/game/live/138715041314"]
+[Date "2025.05.21"]
+[Round "3"]
+[White "Falc001"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkb1r/pppppp1p/5np1/4P3/8/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 3"]
+[SetUp "1"]
+[WhiteElo "802"]
+[BlackElo "839"]
+[ChapterName "Leave f6 with a route in mind"]
+[SourceGame "28"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/VhSt6HjQg08?t=60s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/57rn8cUF"]
+[ChapterMode "gamebook"]
+
+{ The pawn on e5 attacks the knight. Which rim square is protected by the g6-pawn? } 3... Nh5 { Nh5 keeps the knight on the board and clears f6. Its escape square g7 explains why Black has delayed ...Bg7. } 4. d4 { White built a chain. How can you stop the base on d4 from advancing? } 4... d5 { d5 fixes d4 and claims e4. The alternatives include ...d6 to question the head of the chain.
+
+Aman Hambleton · Norwegian Rat · Game 28 · https://www.chess.com/game/live/138715041314 · Video https://youtu.be/VhSt6HjQg08?t=60s } *
+
+[Event "Norwegian Rat | Use the empty g7-square"]
+[Site "https://www.chess.com/game/live/138636212982"]
+[Date "2025.05.19"]
+[Round "4"]
+[White "jchlan2"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkb1r/pp2pp1p/2p3p1/3pP2n/3P4/2N2N1P/PPP2PP1/R1BQKB1R b KQkq - 0 6"]
+[SetUp "1"]
+[WhiteElo "545"]
+[BlackElo "548"]
+[ChapterName "Use the empty g7-square"]
+[SourceGame "10"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/hI2dHFBC7XI?t=540s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/VrkoyLwb"]
+[ChapterMode "gamebook"]
+
+{ The knight is on h5. Where can it regroup towards f5 without retreating to the back rank? } 6... Ng7 { Ng7 uses the square normally occupied by the bishop. From here the knight can challenge d4 via f5. } 7. Be2 { Which rook-pawn move controls g4 and makes it harder to chase a future knight from f5? } 7... h5 { h5 restrains g4. This costs time, so check if White can open the centre before you develop.
+
+Aman Hambleton · Norwegian Rat · Game 10 · https://www.chess.com/game/live/138636212982 · Video https://youtu.be/hI2dHFBC7XI?t=540s } *
+
+[Event "Norwegian Rat | Recapture and interpose"]
+[Site "https://www.chess.com/game/live/138715470564"]
+[Date "2025.05.21"]
+[Round "5"]
+[White "s83ah"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkb1r/pp2pp1p/2p2np1/3P4/8/P1N2N2/1PPP1PPP/R1BQKB1R b KQkq - 0 5"]
+[SetUp "1"]
+[WhiteElo "830"]
+[BlackElo "863"]
+[ChapterName "Recapture and interpose"]
+[SourceGame "30"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/VhSt6HjQg08?t=690s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/MvXko5b7"]
+[ChapterMode "gamebook"]
+
+{ White exchanged on d5. How do you keep a pawn in the centre? } 5... cxd5 { cxd5 keeps a pawn on d5 and clears the diagonal from b5 to e8. } 6. Bb5+ { White checks on b5. Which bishop can develop and offer a trade? } 6... Bd7 { Bd7 blocks the check. After Bxd7+ the b8-knight can recapture and develop.
+
+Aman Hambleton · Norwegian Rat · Game 30 · https://www.chess.com/game/live/138715470564 · Video https://youtu.be/VhSt6HjQg08?t=690s } *
+
+[Event "Norwegian Rat | Trade before closing the door"]
+[Site "https://www.chess.com/game/live/138751962564"]
+[Date "2025.05.22"]
+[Round "6"]
+[White "huraabel"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkb1r/pp2pp1p/2p3p1/3pP2n/3P4/2N2N2/PPP1BPPP/R1BQK2R b KQkq - 2 6"]
+[SetUp "1"]
+[WhiteElo "1001"]
+[BlackElo "1020"]
+[ChapterName "Trade before closing the door"]
+[SourceGame "40"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/N3e0WOd4Ccg?t=40s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/TyYLxGA4"]
+[ChapterMode "gamebook"]
+
+{ The knight has gone to h5. Which bishop can attack a defender of d4 before ...e6? } 6... Bg4 { Bg4 brings the c8-bishop outside the pawn chain and attacks f3. } 7. Be3 { How can you remove the knight before it jumps to g5 or e5 later? } 7... Bxf3 { Bxf3 gives up a bishop to weaken White’s grip on d4. White has the bishop pair, so consider keeping the centre closed.
+
+Aman Hambleton · Norwegian Rat · Game 40 · https://www.chess.com/game/live/138751962564 · Video https://youtu.be/N3e0WOd4Ccg?t=40s } *
+
+[Event "Norwegian Rat | Make room for the e-pawn"]
+[Site "https://www.chess.com/game/live/139397843274"]
+[Date "2025.06.09"]
+[Round "7"]
+[White "Twixer"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rn1qkb1r/pp2ppn1/2p3p1/3pP2p/3P2b1/3B1NNP/PPP2PP1/R1BQK2R b KQkq - 0 9"]
+[SetUp "1"]
+[WhiteElo "2270"]
+[BlackElo "2305"]
+[ChapterName "Make room for the e-pawn"]
+[SourceGame "130"]
+[Orientation "black"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/t8NGctBB"]
+[ChapterMode "gamebook"]
+
+{ White asked the bishop a question with h3. How can you remove a central defender? } 9... Bxf3 { Bxf3 takes away the knight that guards d4 and makes the queen spend a move recapturing. } 10. Qxf3 { Which one-square push reinforces d5 and frees the f8-bishop? } 10... e6 { e6 secures d5. The c8-bishop has already done its job, so the pawn no longer boxes it in.
+
+Aman Hambleton · Norwegian Rat · Game 130 · https://www.chess.com/game/live/139397843274 } *
+
+[Event "Norwegian Rat | When the bishop gets g7"]
+[Site "https://www.chess.com/game/live/138897977756"]
+[Date "2025.05.26"]
+[Round "8"]
+[White "luffylandooo"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkb1r/pp2pp1p/2p2np1/3p4/3P4/4PN2/PPP1BPPP/RNBQ1RK1 b kq - 1 5"]
+[SetUp "1"]
+[WhiteElo "1480"]
+[BlackElo "1513"]
+[ChapterName "When the bishop gets g7"]
+[SourceGame "70"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/P9eVoALK8oY?t=10s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/ioc1VUb0"]
+[ChapterMode "gamebook"]
+
+{ White chose e3. There is no pawn on e5 to chase your knight. Where can you develop the f8-bishop? } 5... Bg7 { Bg7 is natural here. The f6-knight does not need its escape route yet. } 6. Nbd2 { Which move puts the king away before White attacks d5 with c4? } 6... O-O { O-O finishes kingside development. Now a trade on d5 need not expose a king on e8.
+
+Aman Hambleton · Norwegian Rat · Game 70 · https://www.chess.com/game/live/138897977756 · Video https://youtu.be/P9eVoALK8oY?t=10s } *
+
+[Event "Norwegian Rat | Hunt a London bishop"]
+[Site "https://www.chess.com/game/live/138971332698"]
+[Date "2025.05.28"]
+[Round "9"]
+[White "FeelGoodKenny"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqk2r/pp2ppbp/2p2np1/3p4/3P1B2/2P1PN2/PP1N1PPP/R2QKB1R b KQkq - 0 6"]
+[SetUp "1"]
+[WhiteElo "1705"]
+[BlackElo "1736"]
+[ChapterName "Hunt a London bishop"]
+[SourceGame "90"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/EkqGMM-EOyA?t=590s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/FlIzbhaQ"]
+[ChapterMode "gamebook"]
+
+{ White has a bishop on f4 instead of a pawn on e4. Which knight move attacks it? } 6... Nh5 { Nh5 hits f4. The knight has a concrete target even without an e5-pawn chasing it. } 7. Be5 { The bishop attacked g7 from e5. How can a pawn hit it and block the diagonal? } 7... f6 { f6 attacks e5 and cuts off the bishop’s view of g7. Watch the weakened e6-square afterward.
+
+Aman Hambleton · Norwegian Rat · Game 90 · https://www.chess.com/game/live/138971332698 · Video https://youtu.be/EkqGMM-EOyA?t=590s } *
+
+[Event "Norwegian Rat | Meet a pawn chase"]
+[Site "https://www.chess.com/game/live/139210755064"]
+[Date "2025.06.04"]
+[Round "10"]
+[White "Lrd_Kryfon"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rnbqkb1r/pppppp1p/6p1/4P2n/3P2P1/8/PPP2P1P/RNBQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[WhiteElo "1970"]
+[BlackElo "2054"]
+[ChapterName "Meet a pawn chase"]
+[SourceGame "110"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/aTpzlqBPdR0?t=700s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/abEuLItn"]
+[ChapterMode "gamebook"]
+
+{ White attacked the h5-knight with g4. Which safe square has Black reserved? } 4... Ng7 { Ng7 saves the knight. Black has kept the f8-bishop at home precisely long enough. } 5. h4 { White adds h4. Which move prevents h5 and challenges g4? } 5... h5 { h5 contests g4. If White closes with g5, look for play against the centre before moving more kingside pawns.
+
+Aman Hambleton · Norwegian Rat · Game 110 · https://www.chess.com/game/live/139210755064 · Video https://youtu.be/aTpzlqBPdR0?t=700s } *
+
+[Event "Norwegian Rat | Counterattack the queen"]
+[Site "https://www.chess.com/game/live/139290244548"]
+[Date "2025.06.06"]
+[Round "11"]
+[White "lorien"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "r2qkb1r/pp1n1pnp/2p1p1pB/3pP3/P2P4/2NB1Q1P/1PP2PP1/R4RK1 b kq - 2 11"]
+[SetUp "1"]
+[WhiteElo "2156"]
+[BlackElo "2189"]
+[ChapterName "Counterattack the queen"]
+[SourceGame "120"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/HOStyVs1J7w?t=1940s"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/QriDDHU0"]
+[ChapterMode "gamebook"]
+
+{ The bishop on h6 attacks g7. Which queen move attacks that bishop along the h-file? } 11... Qh4 { Qh4 attacks h6 and brings the queen close to the white king. The e7, f6 and g5 squares are clear. } 12. Qe3 { White defended the bishop with Qe3. Where does the knight escape with a fork? } 12... Nf5 { Nf5 attacks both e3 and h6. The knight route has paid off with tempo.
+
+Aman Hambleton · Norwegian Rat · Game 120 · https://www.chess.com/game/live/139290244548 · Video https://youtu.be/HOStyVs1J7w?t=1940s } *
+
+[Event "Norwegian Rat | Attack the base"]
+[Site "https://www.chess.com/game/live/139523208718"]
+[Date "2025.06.12"]
+[Round "12"]
+[White "ACA_IN_DUBAI"]
+[Black "dennorskrotte"]
+[Result "*"]
+[FEN "rn2k2r/pp3pbp/1qp1p1p1/3pP3/3P4/1P1B1Q1P/P1P1NPP1/R3K2R b KQkq - 0 12"]
+[SetUp "1"]
+[WhiteElo "2365"]
+[BlackElo "2485"]
+[ChapterName "Attack the base"]
+[SourceGame "143"]
+[Orientation "black"]
+[StudyName "Chessbrah Norwegian Rat | Aman Hambleton"]
+[ChapterURL "https://lichess.org/study/EdatJaTN/mifWruat"]
+[ChapterMode "gamebook"]
+
+{ The queen is on b6 and White has a pawn chain from d4 to e5. Which pawn break targets the base? } 12... c5 { c5 increases the pressure on d4. The bishop on g7 also looks at d4 through f6 and e5 once the e5-pawn moves. } 13. c3 { White reinforces with c3. How can Black get rid of the c-pawn and change the target? } 13... cxd4 { cxd4 invites cxd4. The new d4-pawn no longer has a neighbouring c-pawn to support it.
+
+Aman Hambleton · Norwegian Rat · Game 143 · https://www.chess.com/game/live/139523208718 } *

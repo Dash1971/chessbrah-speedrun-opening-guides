@@ -2,18 +2,23 @@
 
 ## [Visual Report](guides/speedrun-results.md)
 
-[![2,765 games across 17 collections · 2,382 wins, 276 losses, 107 draws · 86.1% win rate](guides/assets/speedrun-results/summary.svg)](guides/speedrun-results.md)
+[![3,499 games across 21 collections · 3,091 wins, 294 losses, 114 draws · 88.3% win rate](guides/assets/speedrun-results/summary.svg)](guides/speedrun-results.md)
 
 ## Guides
 
 - [Building Chess Habits V1, as Aman Hambleton Teaches It](guides/building-habits-v1.md)
 - [Building Chess Habits V2, as Aman Hambleton Teaches It](guides/building-habits-v2.md)
+- [Bird’s Opening, as Eric Hansen Plays It](guides/eric-bird.md)
 - [The Caro-Kann, as Eric Hansen Plays It](guides/eric-caro-kann.md)
+- [The Colle-Zukertort, as Aman Hambleton Plays It](guides/colle-zukertort.md)
+- [The English Opening, as Aman Hambleton Plays It](guides/english-opening.md)
 - [The French Defense, as Aman Hambleton Plays It](guides/french-speedrun.md)
+- [The Hippo, as Eric Hansen Plays It](guides/eric-hippo.md)
 - [The King's Indian Attack, as Aman Hambleton Plays It](guides/kings-indian-attack.md)
 - [The King's Indian Defense, as Aman Hambleton Plays It](guides/kings-indian-defense.md)
 - [The London System, as Aman Hambleton Plays It](guides/london-system.md)
 - [The Nimzo-Indian, as Aman Hambleton Plays It — Building Habits Level 4](guides/nimzo-indian.md)
+- [The Norwegian Rat, as Aman Hambleton Plays It](guides/norwegian-rat.md)
 - [The Orangutan, as Aman Hambleton Plays It](guides/orangutan.md)
 - [The Queen's Gambit, as Aman Hambleton Plays It](guides/queens-gambit.md)
 - [The Ruy López, as Aman Hambleton Plays It — Building Habits Level 4](guides/ruy-lopez.md)
@@ -28,19 +33,23 @@
 
 ## Full PGNs
 
-**[Download all 17 PGNs · 2,765 games](pgn/chessbrah-speedruns.zip?raw=1)**
+**[Download all 21 PGNs · 3,499 games](pgn/chessbrah-speedruns.zip?raw=1)**
 
 | Speedrun | Games | PGN |
 | :--- | ---: | :--- |
 | Building Habits V1 | 394 | [Download PGN](pgn/building-habits-v1-games.pgn?raw=1) |
 | Building Habits V2 | 527 | [Download PGN](pgn/building-habits-v2-games.pgn?raw=1) |
+| Colle-Zukertort | 199 | [Download PGN](pgn/colle-zukertort-games.pgn?raw=1) |
 | English | 111 | [Download PGN](pgn/english-opening-games.pgn?raw=1) |
 | Eric’s 1.e4 | 172 | [Download PGN](pgn/eric-e4-games.pgn?raw=1) |
+| Eric’s Bird’s Opening | 149 | [Download PGN](pgn/eric-bird-games.pgn?raw=1) |
 | Eric’s Caro-Kann | 148 | [Download PGN](pgn/eric-caro-kann-games.pgn?raw=1) |
+| Eric’s Hippo | 243 | [Download PGN](pgn/eric-hippo-games.pgn?raw=1) |
 | French Defense | 61 | [Download PGN](pgn/french-defense-games.pgn?raw=1) |
 | King’s Indian Attack | 88 | [Download PGN](pgn/kings-indian-attack-games.pgn?raw=1) |
 | King’s Indian Defense | 86 | [Download PGN](pgn/kings-indian-defense-games.pgn?raw=1) |
 | London System | 130 | [Download PGN](pgn/london-system-games.pgn?raw=1) |
+| Norwegian Rat | 143 | [Download PGN](pgn/norwegian-rat-games.pgn?raw=1) |
 | Philidor as Black | 146 | [Download PGN](pgn/philidor-black-games.pgn?raw=1) |
 | Philidor as White | 146 | [Download PGN](pgn/philidor-white-games.pgn?raw=1) |
 | Polish / Orangutan | 183 | [Download PGN](pgn/polish-opening-games.pgn?raw=1) |

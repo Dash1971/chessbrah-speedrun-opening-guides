@@ -1,0 +1,275 @@
+[Event "Hippo | Build the second wing"]
+[Site "https://www.chess.com/game/live/47892622165"]
+[Date "2022.06.02"]
+[Round "1"]
+[White "Hippopotamus"]
+[Black "CherryHiccup"]
+[Result "*"]
+[FEN "rnbqkb1r/pppppp1p/5np1/8/8/1P6/PBPPPPPP/RN1QKBNR w KQkq - 2 3"]
+[SetUp "1"]
+[WhiteElo "965"]
+[BlackElo "855"]
+[ChapterName "Build the second wing"]
+[SourceGame "17"]
+[Orientation "white"]
+[YouTubeURL "https://youtu.be/UqL2jmfKAZU?t=1540s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/QpCFjuQV"]
+[ChapterMode "gamebook"]
+
+{ One bishop has reached b2. Which pawn move prepares a matching post on the other wing? } 3. g3 { g3 opens g2. Check whether the b2-bishop has any loose central pawns to take before continuing. } 3... Bg7 { Black has developed to g7. Where can you put the second bishop to attack d5? } 4. Bg2 { Bg2 bears on d5. The bishops cover different central squares, so try to keep both diagonals clear.
+
+Eric Hansen · Hippo · Game 17 · https://www.chess.com/game/live/47892622165 · Video https://youtu.be/UqL2jmfKAZU?t=1540s } *
+
+[Event "Hippo | Leave the diagonals open"]
+[Site "https://www.chess.com/game/live/48222539655"]
+[Date "2022.06.06"]
+[Round "2"]
+[White "Hippopotamus"]
+[Black "foxwyzard"]
+[Result "*"]
+[FEN "r1bq1rk1/pppn1ppp/3b1n2/3pp3/8/1P1PP1P1/PBP2PBP/RN1QK1NR w KQ - 1 7"]
+[SetUp "1"]
+[WhiteElo "1339"]
+[BlackElo "1322"]
+[ChapterName "Leave the diagonals open"]
+[SourceGame "68"]
+[Orientation "white"]
+[YouTubeURL "https://youtu.be/Wa8S1D8Ovjg?t=970s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/du7EnB3T"]
+[ChapterMode "gamebook"]
+
+{ White has bishops on b2 and g2 and pawns on e3 and d3. Which square lets the queen’s knight support e4 without blocking b2? } 7. Nd2 { Nd2 keeps c3 clear and gives the knight a choice of c4 or e4 later. } 7... c6 { Where can the other knight go to support d4 without blocking g2? } 8. Ne2 { Ne2 leaves f3 free and can reach g3. Both knights have room because the centre pawns went only one step.
+
+Eric Hansen · Hippo · Game 68 · https://www.chess.com/game/live/48222539655 · Video https://youtu.be/Wa8S1D8Ovjg?t=970s } *
+
+[Event "Hippo | Limit the minor pieces"]
+[Site "https://www.chess.com/game/live/48222539655"]
+[Date "2022.06.06"]
+[Round "3"]
+[White "Hippopotamus"]
+[Black "foxwyzard"]
+[Result "*"]
+[FEN "r1b2rk1/pp1nqppp/2pb1n2/3pp3/8/1P1PP1P1/PBPNNPBP/R2QK2R w KQ - 2 9"]
+[SetUp "1"]
+[WhiteElo "1339"]
+[BlackElo "1322"]
+[ChapterName "Limit the minor pieces"]
+[SourceGame "68"]
+[Orientation "white"]
+[YouTubeURL "https://youtu.be/Wa8S1D8Ovjg?t=970s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/x7BJpOM5"]
+[ChapterMode "gamebook"]
+
+{ Black has ...c6, ...Bd6 and ...Qe7. Which rook-pawn move rules out a bishop check on b4? } 9. a3 { a3 covers b4 and prepares b4 if White later wants queenside space. } 9... Re8 { Which corresponding move takes g4 away from a knight or bishop? } 10. h3 { h3 covers g4 and supports a possible pawn advance there. White still has to decide where to put the king.
+
+Eric Hansen · Hippo · Game 68 · https://www.chess.com/game/live/48222539655 · Video https://youtu.be/Wa8S1D8Ovjg?t=970s } *
+
+[Event "Hippo | Interrupt the routine"]
+[Site "https://www.chess.com/game/live/48215381085"]
+[Date "2022.06.06"]
+[Round "4"]
+[White "Hippopotamus"]
+[Black "novas123"]
+[Result "*"]
+[FEN "rn1qkb1r/ppp2ppp/5n2/3ppb2/8/1P4P1/PBPPPPBP/RN1QK1NR w KQkq - 0 5"]
+[SetUp "1"]
+[WhiteElo "1213"]
+[BlackElo "1191"]
+[ChapterName "Interrupt the routine"]
+[SourceGame "51"]
+[Orientation "white"]
+[YouTubeURL "https://youtu.be/NTZH7BNWToE?t=690s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/1kPquHpP"]
+[ChapterMode "gamebook"]
+
+{ Black has pushed both central pawns. Which one can the b2-bishop win immediately? } 5. Bxe5 { Bxe5 takes a loose pawn. The d5-pawn blocks the black queen’s view down the d-file. } 5... Bd6 { Black develops with an attack on e5. How can the bishop keep its long diagonal? } 6. Bb2 { Bb2 retreats with a pawn in hand. Now the other bishop on g2 is looking at d5.
+
+Eric Hansen · Hippo · Game 51 · https://www.chess.com/game/live/48215381085 · Video https://youtu.be/NTZH7BNWToE?t=690s } *
+
+[Event "Hippo | Develop out of check"]
+[Site "https://www.chess.com/game/live/49785554925"]
+[Date "2022.06.24"]
+[Round "5"]
+[White "Hippopotamus"]
+[Black "Oloringreyhame"]
+[Result "*"]
+[FEN "r1bqk2r/ppp2ppp/2n2n2/3pp3/1b6/1P1P2P1/PBP1PPBP/RN1QK1NR w KQkq - 1 6"]
+[SetUp "1"]
+[WhiteElo "1469"]
+[BlackElo "1412"]
+[ChapterName "Develop out of check"]
+[SourceGame "85"]
+[Orientation "white"]
+[YouTubeURL "https://youtu.be/6nHIh4frcuo?t=1730s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/rX6UmONX"]
+[ChapterMode "gamebook"]
+
+{ The bishop checks from b4. How can the b1-knight interpose without blocking the b2-bishop? } 6. Nd2 { Nd2 blocks the check on the square the knight wanted anyway. For the moment it is pinned. } 6... O-O { Which pawn move challenges the pinning piece and covers b4? } 7. a3 { a3 makes the bishop choose. If it retreats to a5 the pin persists along a5–b4–c3–d2–e1. Get the king off e1 before moving that knight.
+
+Eric Hansen · Hippo · Game 85 · https://www.chess.com/game/live/49785554925 · Video https://youtu.be/6nHIh4frcuo?t=1730s } *
+
+[Event "Hippo | Make a knight retreat"]
+[Site "https://www.chess.com/game/live/49844982375"]
+[Date "2022.06.24"]
+[Round "6"]
+[White "Hippopotamus"]
+[Black "Miguel_Aroca"]
+[Result "*"]
+[FEN "r1q2rk1/pppb1pbp/2np1np1/4p3/8/PP1PP1PP/1BPNNPB1/R2QK2R w KQ - 1 11"]
+[SetUp "1"]
+[WhiteElo "1737"]
+[BlackElo "1758"]
+[ChapterName "Make a knight retreat"]
+[SourceGame "119"]
+[Orientation "white"]
+[YouTubeURL "https://youtu.be/7f5d7VdInT8?t=320s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/Nuhg1PwM"]
+[ChapterMode "gamebook"]
+
+{ The bishop on d7 and queen on c8 point at h3. Which supported pawn thrust attacks f5 and takes space? } 11. g4 { g4 is supported by h3. White has kept the king in the centre, so calculate any immediate central break. } 11... Ne7 { Black has moved the knight to e7. Which white knight move takes advantage of the empty g3-square? } 12. Ng3 { Ng3 heads towards f5 or h5. The h3-pawn still needs attention from the bishop and queen battery.
+
+Eric Hansen · Hippo · Game 119 · https://www.chess.com/game/live/49844982375 · Video https://youtu.be/7f5d7VdInT8?t=320s } *
+
+[Event "Hippo | Probe the dark squares"]
+[Site "https://www.chess.com/game/live/49880387795"]
+[Date "2022.06.25"]
+[Round "7"]
+[White "Hippopotamus"]
+[Black "lux1200"]
+[Result "*"]
+[FEN "r4rk1/1pqnn1pp/2pbbp2/p2pp3/6P1/PP1PP2P/1BPNNPB1/R2QK2R w KQ - 0 12"]
+[SetUp "1"]
+[WhiteElo "1846"]
+[BlackElo "1878"]
+[ChapterName "Probe the dark squares"]
+[SourceGame "136"]
+[Orientation "white"]
+[YouTubeURL "https://youtu.be/Ic0Y7ZyxUE0?t=1270s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/9pVWDMx0"]
+[ChapterMode "gamebook"]
+
+{ White has pushed g4 and Black has played ...a5. Which square brings the e2-knight closer to the king? } 12. Ng3 { Ng3 adds pressure to e4 and gives the knight access to h5. } 12... e4 { Black has advanced ...e4. Which knight jump attacks f6 and invites a pawn weakness? } 13. Nh5 { Nh5 eyes f6 and provoked ...g6 in the game. Calculate the attack on d3 before assuming the wing attack is free.
+
+Eric Hansen · Hippo · Game 136 · https://www.chess.com/game/live/49880387795 · Video https://youtu.be/Ic0Y7ZyxUE0?t=1270s } *
+
+[Event "Hippo | Build the black centre"]
+[Site "https://www.chess.com/game/live/49795201491"]
+[Date "2022.06.24"]
+[Round "8"]
+[White "M4ndr4315"]
+[Black "Hippopotamus"]
+[Result "*"]
+[FEN "rn1qk1nr/pbppppbp/1p4p1/8/3PP3/3B1N2/PPP2PPP/RNBQ1RK1 b kq - 3 5"]
+[SetUp "1"]
+[WhiteElo "1627"]
+[BlackElo "1605"]
+[ChapterName "Build the black centre"]
+[SourceGame "102"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/SOJUoAY2liQ?t=2580s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/jGfNVrg6"]
+[ChapterMode "gamebook"]
+
+{ Black has two bishops on the long diagonals. Which move makes room for the g8-knight on e7? } 5... e6 { e6 controls d5 and f5 and leaves the g7-bishop free to act against d4. } 6. Nbd2 { White developed the b1-knight. Which pawn move makes a matching square for the other knight? } 6... d6 { d6 vacates d7 and controls e5. Watch the e-file now that White can bring a rook to e1.
+
+Eric Hansen · Hippo · Game 102 · https://www.chess.com/game/live/49795201491 · Video https://youtu.be/SOJUoAY2liQ?t=2580s } *
+
+[Event "Hippo | Watch the h-pawn"]
+[Site "https://www.chess.com/game/live/50048331327"]
+[Date "2022.06.27"]
+[Round "9"]
+[White "cfayne"]
+[Black "Hippopotamus"]
+[Result "*"]
+[FEN "rn1qk1nr/pbpp1pbp/1p2p1p1/8/3PP2P/2NBB3/PPP2PP1/R2QK1NR b KQkq - 0 6"]
+[SetUp "1"]
+[WhiteElo "2152"]
+[BlackElo "2183"]
+[ChapterName "Watch the h-pawn"]
+[SourceGame "187"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/apw4WcQJ3FM?t=1670s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/vU4YJHNp"]
+[ChapterMode "gamebook"]
+
+{ White has played h4 against the g6-pawn. How do you prepare to close the wing if h5 comes? } 6... h6 { h6 provides support for a future ...g5. It also keeps a piece off g5 for now. } 7. Qd2 { White plays Qd2 instead. How do you complete the pair of short central pawn moves? } 7... d6 { d6 controls e5 and prepares ...Nd7. Watch what the queen and bishop can do against h6.
+
+Eric Hansen · Hippo · Game 187 · https://www.chess.com/game/live/50048331327 · Video https://youtu.be/apw4WcQJ3FM?t=1670s } *
+
+[Event "Hippo | Close the wing"]
+[Site "https://www.chess.com/game/live/51060649403"]
+[Date "2022.07.08"]
+[Round "10"]
+[White "Robot99mt"]
+[Black "Hippopotamus"]
+[Result "*"]
+[FEN "rnbqk1nr/p1ppppbp/1p4p1/8/2PP3P/2N5/PP2PPP1/R1BQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[WhiteElo "2389"]
+[BlackElo "2404"]
+[ChapterName "Close the wing"]
+[SourceGame "221"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/tKyG3KRYoXg?t=3560s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/Zii0X6qk"]
+[ChapterMode "gamebook"]
+
+{ White threatens h5 before your queenside bishop has moved. Which pawn can be used to back up ...g5? } 4... h6 { h6 defends g5. Now check whether advancing the g-pawn would leave a hole on f5. } 5. h5 { White has played h5. How can you keep the h-file closed? } 5... g5 { g5 locks the h-pawns against each other. Expect White to turn to the centre with e4.
+
+Eric Hansen · Hippo · Game 221 · https://www.chess.com/game/live/51060649403 · Video https://youtu.be/tKyG3KRYoXg?t=3560s } *
+
+[Event "Hippo | Break the formation early"]
+[Site "https://www.chess.com/game/live/50054983091"]
+[Date "2022.06.27"]
+[Round "11"]
+[White "rakeshkaddi"]
+[Black "Hippopotamus"]
+[Result "*"]
+[FEN "rn1qk2r/pbppnpbp/1p2p1p1/8/3PPP2/2PB1N2/PP2Q1PP/RNB1K2R b KQkq - 2 7"]
+[SetUp "1"]
+[WhiteElo "2160"]
+[BlackElo "2294"]
+[ChapterName "Break the formation early"]
+[SourceGame "204"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/tK5cHJloqbU?t=3470s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/Xvb31JD2"]
+[ChapterMode "gamebook"]
+
+{ White has built a broad e4, d4 and f4 centre. Which c-pawn thrust attacks its base immediately? } 7... c5 { c5 attacks d4 with the help of the g7-bishop. The position rewards action before finishing the setup. } 8. Be3 { White added a defender with Be3. Which exchange removes the c3-pawn from its supporting role? } 8... cxd4 { cxd4 draws c3 to d4. The new pawn is still a target for the bishop on g7 and a knight coming to c6.
+
+Eric Hansen · Hippo · Game 204 · https://www.chess.com/game/live/50054983091 · Video https://youtu.be/tK5cHJloqbU?t=3470s } *
+
+[Event "Hippo | Open a square for a knight"]
+[Site "https://www.chess.com/game/live/47899194069"]
+[Date "2022.06.02"]
+[Round "12"]
+[White "HustlingVivaldi"]
+[Black "Hippopotamus"]
+[Result "*"]
+[FEN "r2q1rk1/pbpnnpb1/1p1pp1pp/4P3/2PP1B2/3B1N2/PP1N1PPP/R2QR1K1 b - - 0 11"]
+[SetUp "1"]
+[WhiteElo "1076"]
+[BlackElo "1100"]
+[ChapterName "Open a square for a knight"]
+[SourceGame "34"]
+[Orientation "black"]
+[YouTubeURL "https://youtu.be/hjvKcTGJMag?t=2540s"]
+[StudyName "Chessbrah Hippo | Eric Hansen"]
+[ChapterURL "https://lichess.org/study/1cngwVPj/GsnE9LkD"]
+[ChapterMode "gamebook"]
+
+{ White has pushed e5 against the compact centre. Which capture invites the d4-pawn forward? } 11... dxe5 { dxe5 tempts dxe5, taking away the pawn that controlled c5. } 12. dxe5 { White recaptured with the d-pawn. How can you use the new square to attack the bishop on d3? } 12... Nc5 { Nc5 attacks d3 with tempo. The knight also eyes e4 and b3. The change in pawn structure decided its route.
+
+Eric Hansen · Hippo · Game 34 · https://www.chess.com/game/live/47899194069 · Video https://youtu.be/hjvKcTGJMag?t=2540s } *
