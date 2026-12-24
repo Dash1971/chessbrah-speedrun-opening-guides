@@ -6,6 +6,7 @@ Run from any directory. --engine-suite does not overwrite the published report.
 """
 import argparse
 import hashlib
+import re
 import json
 from pathlib import Path
 
@@ -18,7 +19,14 @@ SOURCE_SHA = "8a54549471ce5bfd55cbd9db4b04fe922be8237769df6c44fbc4340732d02778"
 
 def validate():
     corpus = ROOT / "pgn/eric-caro-kann-games.pgn"
-    assert hashlib.sha256(corpus.read_bytes()).hexdigest() == SOURCE_SHA
+    # Remove only the new video references before checking the supplied PGN.
+    original = re.sub(rb'(?m)^\[YouTubeURL "https://youtu\.be/[\w-]{11}\?t=\d+s"\]\n', b'', corpus.read_bytes())
+    original = original.replace(
+        " The video resumes with this game already in progress · https://youtu.be/wNuYG9_1uf4?t=11s\n\nSuperseded source note ·".encode(),
+        b"",
+        1,
+    )
+    assert hashlib.sha256(original).hexdigest() == SOURCE_SHA
     total, moves = 0, 0
     counts = {}
     for path in sorted((ROOT / "pgn").glob("*.pgn")):

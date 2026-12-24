@@ -4,7 +4,7 @@
 
 Primary source: [Aman's Orangutan / `1.b4` Speedrun](https://www.youtube.com/playlist?list=PLUjxDD7HNNTgZKIFKmMYmmsEYPBkuC_Wh), 22 episodes covering the 400–500 through 2500–2600 rating bands.
 
-The videos remain authoritative. The supplied PGN contains 183 legal games; 153 link back to an episode, many with exact timestamps. The remaining games were matched by episode order, rating band, and move sequence. English auto-generated captions were checked against the PGN because notation can be misheard.
+The PGN contains all 183 games. Of those, 150 have a game-specific timestamp. Games 1–20 and 171–183 have no confirmed match in the published videos. The first recorded game is [game 21](https://youtu.be/Ew6wrQsz9BQ?t=51s). The last confirmed match is [game 170](https://youtu.be/jLDE-YqgkRk?t=3310s).
 
 ## Representative teaching moments
 

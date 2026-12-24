@@ -6,7 +6,7 @@ Review date: **2026-11-15**.
 
 ## What was checked
 
-- The 148-game published corpus has the same SHA-256 as the supplied PGN: `8a54549471ce5bfd55cbd9db4b04fe922be8237769df6c44fbc4340732d02778`.
+- After removing the added `YouTubeURL` headers and the correction before the original comment on game 127, the 148-game corpus has the original SHA-256 checksum of `8a54549471ce5bfd55cbd9db4b04fe922be8237769df6c44fbc4340732d02778`.
 - All **1,428 games/study chapters across the repository's 11 PGNs** parsed without errors. All **109,673 moves**, including variations, were legal from their parent positions; all visited boards passed `board.is_valid()`.
 - The 22 new study chapters preserve their specified source-game prefixes. Editorial branches are labelled separately, and study results are `*` because these are excerpts.
 - All 22 diagram FENs match their specified source game and ply. All SVGs were rendered and visually inspected in contact sheets for orientation, piece placement, arrows, coordinates, and legibility. They use the existing python-chess/Cburnett convention and retain component notices.

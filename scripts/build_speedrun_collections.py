@@ -2,6 +2,7 @@
 """Check the full games against the results report and package one PGN per run."""
 
 import argparse
+import re
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
@@ -37,6 +38,23 @@ COLLECTIONS = {
     "Taimanov V1": "taimanov-v1",
     "Taimanov V2": "taimanov-v2",
 }
+
+
+VIDEO_TIME = re.compile(
+    r"(?:youtu\.be/|youtube\.com/watch\?v=)([\w-]{11})"
+    r"[^\s]*?[?&]t=(\d+)s?\b"
+)
+
+
+def check_video(game, where):
+    """The header is for PGN readers. Lichess displays the opening comment."""
+    header = VIDEO_TIME.search(game.headers.get("YouTubeURL", ""))
+    comment = VIDEO_TIME.search(game.comment)
+    if header or comment:
+        assert header and comment and header.groups() == comment.groups(), where
+    if where[0] in {"Building Habits V1", "Building Habits V2"}:
+        assert header, where
+    return bool(header)
 
 
 def check_game(game, row):
@@ -75,6 +93,7 @@ def main():
     assert runs.keys() == COLLECTIONS.keys()
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     files, seen = [], set()
+    timed = 0
     for name, slug in COLLECTIONS.items():
         path = PGN / f"{slug}-games.pgn"
         files.append(path)
@@ -84,11 +103,14 @@ def main():
         ), name
         with path.open(encoding="utf-8-sig") as stream:
             for row in runs[name]:
-                key = check_game(chess.pgn.read_game(stream), row)
+                game = chess.pgn.read_game(stream)
+                key = check_game(game, row)
+                timed += check_video(game, (name, row["game"]))
                 assert key not in seen, (name, row["game"])
                 seen.add(key)
             assert chess.pgn.read_game(stream) is None, name
     assert len(seen) == 3499
+    print(f"{timed:,} games have matching timestamps in the header and opening comment.")
     if not args.check:
         with ZipFile(ARCHIVE, "w") as archive:
             for path in files:

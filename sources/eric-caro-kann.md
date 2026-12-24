@@ -6,14 +6,14 @@
 
 The teacher is **Eric Hansen**, with Chessbrah. This series is not Aman Hambleton's repertoire. Original videos remain the authority for spoken explanations. The written guide and study annotations are editorial paraphrases and position-based analysis, not quotations or an official Chessbrah publication.
 
-The 148-game user-supplied PGN is preserved byte-for-byte, including comments, clock annotations, game order, names, results, and source-link precision. No analysis is inserted into that file. The separate 22-chapter PGN is a study: it stops source games early, uses `Result "*"`, and labels editorial continuations and corrections. Its `SourceGame` tag refers to the one-based game number in the complete corpus.
+The 148-game PGN includes 139 timestamped opening comments and corresponding `YouTubeURL` headers. Removing these headers and the correction before the original note on game 127 reproduces the supplied file byte for byte.
 
 - Account: `PoojaFan69`, Black in all 148 games.
 - Dates: 2023-05-09 through 2023-07-25; all games have `TimeControl "180"` (three-minute games).
 - Recorded Black ratings: 436–2621. These are PGN values, not a claim that every rating was shown in a video.
 - Results: 141 Black wins, seven White wins. This describes a grandmaster's speedrun sample, not the opening's expected score at equal strength.
 - Source checksum (SHA-256): `8a54549471ce5bfd55cbd9db4b04fe922be8237769df6c44fbc4340732d02778`.
-- 138 games have supplied approximate video start links. Game 127 has only a playlist link and a disputed off-camera note. Games 140–148 are labelled by the supplier as beyond the series endpoint and have only playlist links.
+- 138 games have supplied approximate video start links. Game 127 has a link to the first available footage. Games 140–148 are labelled by the supplier as beyond the series endpoint and have only playlist links.
 - The supplied ECO headers divide into 89 B-code, 43 D-code, and 16 A-code games. These are header counts, not an independent classification of all transpositions.
 
 ## Playlist and caption inventory
@@ -39,7 +39,7 @@ English auto-caption tracks were recovered directly with youtube-transcript-api 
 
 ## Provenance correction: game 127
 
-The source comment says Hollywood_Chess–PoojaFan69 was played off camera between the last two rating bands. The opening of the 2400–2600 video instead resumes a game after a glitch and mentions **Hollywood Chess at about 1:04**, describing a Slav position. This strongly suggests that the game is **partially shown**, not wholly off camera. The supplied comment remains unchanged so the original evidence is preserved. No exact start timestamp or independent frame match is asserted. [Caption passage](https://www.youtube.com/watch?v=wNuYG9_1uf4&t=11s).
+The original comment labels Hollywood_Chess–PoojaFan69 as off camera. The [2400–2600 video](https://youtu.be/wNuYG9_1uf4?t=11s) resumes with this game already underway. The board matches the PGN, and Eric names Hollywood Chess at about 1:04. The new link points to the resumption.
 
 ## Teaching passages used
 
@@ -214,7 +214,7 @@ The source opening names are copied from `Event` and may be coarse; move sequenc
 | <a id="game-124"></a>124 | 1italianiluca | 2389 | 0-1 | Slav Defense: Exchange Variation...6.e3 a6 7.Bd3 Bg4 8.f3 | [about 37:50](https://www.youtube.com/watch?v=FmT5SkOnEHE&list=PLUjxDD7HNNTjVEZ_1I8E28uav9t_ltDKX&t=2270s) |
 | <a id="game-125"></a>125 | kaznelra | 2383 | 1-0 | Caro-Kann Defense: Karpov Variation...7.Bc4 Bf5 8.O O e6 | [about 43:40](https://www.youtube.com/watch?v=FmT5SkOnEHE&list=PLUjxDD7HNNTjVEZ_1I8E28uav9t_ltDKX&t=2620s) |
 | <a id="game-126"></a>126 | JustAnotherPepega | 2392 | 0-1 | Caro-Kann Defense: Advance Short Variation with 4 Nf3...e6 5.Be2 h6 6.O O | [about 50:30](https://www.youtube.com/watch?v=FmT5SkOnEHE&list=PLUjxDD7HNNTjVEZ_1I8E28uav9t_ltDKX&t=3030s) |
-| <a id="game-127"></a>127 | Hollywood_Chess | 2408 | 0-1 | English Opening: Caro-Kann Defensive System...4.Nc3 e6 5.b3 Bd6 6.Bb2 | Supplier: off camera; captions suggest partially shown (see correction above) |
+| <a id="game-127"></a>127 | Hollywood_Chess | 2408 | 0-1 | English Opening: Caro-Kann Defensive System...4.Nc3 e6 5.b3 Bd6 6.Bb2 | [In progress at 0:11](https://youtu.be/wNuYG9_1uf4?t=11s) |
 | <a id="game-128"></a>128 | vahid_ka65 | 2435 | 0-1 | Caro-Kann Defense: Karpov Kasparov Attack 6...e6 7.Bd3 | [about 4:30](https://www.youtube.com/watch?v=wNuYG9_1uf4&list=PLUjxDD7HNNTjVEZ_1I8E28uav9t_ltDKX&t=270s) |
 | <a id="game-129"></a>129 | brt6209 | 2451 | 0-1 | Caro-Kann Defense...3.e5: c5 4.d4 Nc6 5.c3 | [about 7:40](https://www.youtube.com/watch?v=wNuYG9_1uf4&list=PLUjxDD7HNNTjVEZ_1I8E28uav9t_ltDKX&t=460s) |
 | <a id="game-130"></a>130 | misterlamine | 2467 | 0-1 | Queens Pawn Opening: Zukertort Variation 2...c6 3.g3 Bf5 4.Bg2 | [about 12:50](https://www.youtube.com/watch?v=wNuYG9_1uf4&list=PLUjxDD7HNNTjVEZ_1I8E28uav9t_ltDKX&t=770s) |
