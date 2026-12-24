@@ -64,6 +64,11 @@
 
 ## Bobby Fischer PGNs
 
+**My 60 Memorable Games** · [Download all 60 annotated games (PGN)](pgn/fischer-60-memorable-games.pgn?raw=1)
+
+- [**Quiz on Lichess**](https://lichess.org/study/xdvtTRDh) — Pause at each question and choose Fischer’s move before revealing the answer.
+- [**Analysis on Lichess**](https://lichess.org/study/1l5svmo2) — Follow the annotated PGN with playable variations, MVP Chess video links and a pinned opening index.
+
 | Opening | Games | PGN |
 | :--- | ---: | :--- |
 | King’s Indian Defense | 8 | [Download PGN](pgn/fischer-kings-indian-defense-games.pgn?raw=1) |
