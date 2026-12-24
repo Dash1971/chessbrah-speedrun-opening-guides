@@ -10,7 +10,9 @@ The project intentionally permits compatible Lichess-derived components. Lichess
 
 ## Bobby Fischer guides
 
-These companion guides use original questions and analysis of historical games. The game scores were checked against the [PGN Mentor Fischer archive](https://www.pgnmentor.com/files.html). The [MVP Chess presentations](https://www.youtube.com/playlist?list=PLkxRMn8Tms4v5j4hyw6xTHWxJuaU3ADiZ) supply the playlist order and video links. The repository does not include the videos, transcripts or annotations from the book. The repository license covers the contributors’ work and leaves third-party rights unchanged.
+These companion guides use original questions and analysis of historical games. The game scores were checked against the [PGN Mentor Fischer archive](https://www.pgnmentor.com/files.html). The [MVP Chess presentations](https://www.youtube.com/playlist?list=PLkxRMn8Tms4v5j4hyw6xTHWxJuaU3ADiZ) supply the playlist order and video links. The videos and transcripts are not included.
+
+The [annotated collection](pgn/fischer-60-memorable-games.pgn) follows the [Lichess analysis study](https://lichess.org/study/1l5svmo2). **NNA** credits [NoseKnowsAll’s study](https://lichess.org/study/miI3fn8S). **MVP** identifies explanations based on MVP Chess. **Fischer** marks short quotations, and **Fischer’s notes** marks summaries of analysis from *My 60 Memorable Games*. The note on 1.e4 in Game 45 cites *Chess Life*, December 1963. **Editor** identifies explanations written by ChatGPT, and **Stockfish** identifies engine analysis. The repository license covers the contributors’ work and leaves third-party rights unchanged.
 
 ## Publication status
 
